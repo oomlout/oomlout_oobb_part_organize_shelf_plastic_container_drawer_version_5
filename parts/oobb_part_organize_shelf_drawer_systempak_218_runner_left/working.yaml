@@ -36,13 +36,14 @@ bip_39_full_no_space: tomatogossipvacuumticketengagehatsurprisesportbalanceintos
 bip_39_full_space: tomato gossip vacuum ticket engage hat surprise sport balance into
     silk jealous
 bip_39_full_underscore: tomato_gossip_vacuum_ticket_engage_hat_surprise_sport_balance_into_silk_jealous
-build_note: Test two countersinks with the actual wood screws. Check for splitting,
-    tip clearance and creep with a loaded tub.
+build_note: Fit on the left as seen from the front. Check that the rear rim passes
+    above the stop, both screw heads seat flush and the lid finishes at the back of
+    the board.
 directory: parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left
 hand: left
 hole_centres_from_front_mm: &id001
-- 28
-- 103
+- 30
+- 150
 id: oobb_part_organize_shelf_drawer_systempak_218_runner_left
 id_no_class: oobb_part_organize_shelf_drawer_systempak_218_runner_left
 id_no_size: oobb_part_organize_shelf_drawer_systempak_218_runner_left
@@ -68,8 +69,9 @@ name_proper: Oobb Part Organize Shelf Drawer Systempak 218 Runner Left
 name_space: oobb part organize shelf drawer systempak 218 runner left
 name_upper: OOBB PART ORGANIZE SHELF DRAWER SYSTEMPAK 218 RUNNER LEFT
 oobb_details:
-    build_note: Test two countersinks with the actual wood screws. Check for splitting,
-        tip clearance and creep with a loaded tub.
+    build_note: Fit on the left as seen from the front. Check that the rear rim passes
+        above the stop, both screw heads seat flush and the lid finishes at the back
+        of the board.
     hand: left
     hole_centres_from_front_mm: *id001
     oobb_type: drawer_runner
@@ -77,27 +79,35 @@ oobb_details:
     run_solidcraft: false
     runner: &id004
         bore_mm: 3.5
-        evidence: Base support avoids depending on the estimated collar. Screw positions
-            are staggered across each divider on 75 mm centres.
-        front_mm: 4
+        corner_radius_mm: 2
+        evidence: The 195 mm lid overhangs the estimated rear body wall by 0.5 mm
+            plus a 5.7 mm shoulder inset at 0.75 mm below the bearing. The stop reaches
+            past the rear corner radius to the straight wall. Its upper contact edge
+            stays square. Confirm closure on a real 218. The two holes are eight 15
+            mm OOBB intervals apart, offset 15 mm from the right runner.
+        front_mm: 0
         head_max_mm: 7.4
         height_mm: 10
+        hole_axis_mm: 5
         included_angle_deg: 90
         material: PETG, prototype
-        projection_mm: 23
-        screw_length_mm: 35
+        projection_mm: 6.375
+        sample_length_mm: 34
+        screw_length_mm: 20
         screw_mm: 3.5
         sink_mm: 7.8
         stock_mm: 18
-        stop_face_mm: 126
-        stop_rise_mm: 15
+        stop_drop_mm: 0.75
+        stop_face_mm: 188.8
+        stop_projection_mm: 22
+        stop_radius_mm: 1.5
         stop_thickness_mm: 6
     taxonomy_1: oobb
     taxonomy_2: part
     taxonomy_3: organize_shelf_drawer
     taxonomy_4: systempak_218
     taxonomy_5: runner_left
-    title: Left runner with rear stop
+    title: Left lip runner with under-lip stop
 oobb_type: drawer_runner
 oomlout_ai_roboclick_1:
     action_name: step_0_jinja_template_label_oomp.svg
@@ -108,13 +118,14 @@ oomlout_ai_roboclick_1:
         dict_data:
             bip_39_4_word_space: tomato gossip vacuum ticket
             bip_39_4_word_underscore: tomato_gossip_vacuum_ticket
-            build_note: Test two countersinks with the actual wood screws. Check for
-                splitting, tip clearance and creep with a loaded tub.
+            build_note: Fit on the left as seen from the front. Check that the rear
+                rim passes above the stop, both screw heads seat flush and the lid
+                finishes at the back of the board.
             directory: parts\oobb_part_organize_shelf_drawer_systempak_218_runner_left
             hand: left
             hole_centres_from_front_mm: &id002
-            - 28
-            - 103
+            - 30
+            - 150
             md5: e40c9fc270d4a4d3369e9511aebb223b
             md5_6_alpha: 8wbz3p
             md5_6_alpha_legacy: 8wbz3
@@ -124,8 +135,9 @@ oomlout_ai_roboclick_1:
             name_space: oobb part organize shelf drawer systempak 218 runner left
             name_upper: OOBB PART ORGANIZE SHELF DRAWER SYSTEMPAK 218 RUNNER LEFT
             oobb_details:
-                build_note: Test two countersinks with the actual wood screws. Check
-                    for splitting, tip clearance and creep with a loaded tub.
+                build_note: Fit on the left as seen from the front. Check that the
+                    rear rim passes above the stop, both screw heads seat flush and
+                    the lid finishes at the back of the board.
                 hand: left
                 hole_centres_from_front_mm: *id002
                 oobb_type: drawer_runner
@@ -133,28 +145,36 @@ oomlout_ai_roboclick_1:
                 run_solidcraft: false
                 runner: &id003
                     bore_mm: 3.5
-                    evidence: Base support avoids depending on the estimated collar.
-                        Screw positions are staggered across each divider on 75 mm
-                        centres.
-                    front_mm: 4
+                    corner_radius_mm: 2
+                    evidence: The 195 mm lid overhangs the estimated rear body wall
+                        by 0.5 mm plus a 5.7 mm shoulder inset at 0.75 mm below the
+                        bearing. The stop reaches past the rear corner radius to the
+                        straight wall. Its upper contact edge stays square. Confirm
+                        closure on a real 218. The two holes are eight 15 mm OOBB
+                        intervals apart, offset 15 mm from the right runner.
+                    front_mm: 0
                     head_max_mm: 7.4
                     height_mm: 10
+                    hole_axis_mm: 5
                     included_angle_deg: 90
                     material: PETG, prototype
-                    projection_mm: 23
-                    screw_length_mm: 35
+                    projection_mm: 6.375
+                    sample_length_mm: 34
+                    screw_length_mm: 20
                     screw_mm: 3.5
                     sink_mm: 7.8
                     stock_mm: 18
-                    stop_face_mm: 126
-                    stop_rise_mm: 15
+                    stop_drop_mm: 0.75
+                    stop_face_mm: 188.8
+                    stop_projection_mm: 22
+                    stop_radius_mm: 1.5
                     stop_thickness_mm: 6
                 taxonomy_1: oobb
                 taxonomy_2: part
                 taxonomy_3: organize_shelf_drawer
                 taxonomy_4: systempak_218
                 taxonomy_5: runner_left
-                title: Left runner with rear stop
+                title: Left lip runner with under-lip stop
             oobb_type: drawer_runner
             run_scad: true
             run_solidcraft: false
@@ -174,7 +194,7 @@ oomlout_ai_roboclick_1:
             taxonomy_7: ''
             taxonomy_8: ''
             taxonomy_9: ''
-            title: Left runner with rear stop
+            title: Left lip runner with under-lip stop
             url_chat: ''
         dict_data_files: {}
         dict_data_files_exists: {}
@@ -184,6 +204,7 @@ oomlout_ai_roboclick_1:
     file_test: label_oomp.pdf
     retries_until_complete: 0
 oomp_key: oomp_oobb_part_organize_shelf_drawer_systempak_218_runner_left
+render_blender: true
 run_scad: true
 run_solidcraft: false
 runner: *id004
@@ -272,5 +293,5 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-title: Left runner with rear stop
+title: Left lip runner with under-lip stop
 url_chat: ''

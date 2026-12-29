@@ -36,42 +36,45 @@ bip_39_full_no_space: swearborrowreplaceweaselbananavillagereplacevoyagenegative
 bip_39_full_space: swear borrow replace weasel banana village replace voyage negative
     myself know hurdle
 bip_39_full_underscore: swear_borrow_replace_weasel_banana_village_replace_voyage_negative_myself_know_hurdle
-build_note: Verify the short bridges and that both keys slide freely. Check cumulative
-    pitch against the row schedule.
+build_note: Keep the bottom ledge behind the projecting front fence. Remove it after
+    the first rail. Audit accumulated pitch before final assembly.
 directory: parts/oobb_part_organize_shelf_drawer_systempak_218_height_spacer
 gauge: &id001
-    evidence: Four mm per side around the 190 mm lid. The tips also act as the bottom
-        stops in the height gauge.
-    extension_mm: 20
+    corner_radius_mm: 4
+    evidence: 605 mm cap minus five 18 mm uprights divided by four. Print at full
+        size and measure against the cut panels.
     material: PLA or PETG
     quantity: 2
     rim_mm: 6
-    span_mm: 198
+    span_mm: 128.75
     thickness_mm: 8
-    tongue_mm: 16
     width_mm: 32
+    window_radius_mm: 6
 gauge_source: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
 id: oobb_part_organize_shelf_drawer_systempak_218_height_spacer
 id_no_class: oobb_part_organize_shelf_drawer_systempak_218_height_spacer
 id_no_size: oobb_part_organize_shelf_drawer_systempak_218_height_spacer
 id_no_type: oobb_part_organize_shelf_drawer_systempak_218_height_spacer
 jig: &id002
-    evidence: Both faces index on the front edge. Use the upper slot pair first, then
-        remove both keys and use the full span.
+    corner_radius_mm: 4
+    evidence: Print flat with fence upwards. Press the raised face against the board.
+        Turn end for end on opposite faces. Full straight contact between the corner
+        radii sets the clear gap. The nose remains square at the runner datum.
     fence_mm: 5
-    first_gap_mm: 18
+    fence_radius_mm: 2
     front_lip_mm: 7
-    key_centres_mm:
-    - 24
-    - 88
-    key_slack_mm: 0.4
     material: PLA or PETG
     nose_mm: 6
-    pitch_mm: 148
+    pitch_evidence: "Spread six rows over the 914.5 mm uprights with one gauge for\
+        \ the first and repeated runners. Equal end gaps give (914.5 + 2 \xD7 123.3\
+        \ - 134) / 7, rounded to 0.1 mm. The 136.7 mm gauge span plus 10 mm runner\
+        \ gives 12.7 mm between 134 mm pots. Bottom gap 23.4 mm, top 23.6 mm."
+    pitch_mm: 146.7
     quantity: 1
-    reach_mm: 112
+    reach_mm: 175
     rim_mm: 10
     web_mm: 6
+    window_radius_mm: 9
 link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_height_spacer
 link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_height_spacer
 link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_height_spacer
@@ -93,8 +96,8 @@ name_proper: Oobb Part Organize Shelf Drawer Systempak 218 Height Spacer
 name_space: oobb part organize shelf drawer systempak 218 height spacer
 name_upper: OOBB PART ORGANIZE SHELF DRAWER SYSTEMPAK 218 HEIGHT SPACER
 oobb_details:
-    build_note: Verify the short bridges and that both keys slide freely. Check cumulative
-        pitch against the row schedule.
+    build_note: Keep the bottom ledge behind the projecting front fence. Remove it
+        after the first rail. Audit accumulated pitch before final assembly.
     gauge: *id001
     gauge_source: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
     jig: *id002
@@ -103,20 +106,28 @@ oobb_details:
     run_solidcraft: false
     runner: &id006
         bore_mm: 3.5
-        evidence: Base support avoids depending on the estimated collar. Screw positions
-            are staggered across each divider on 75 mm centres.
-        front_mm: 4
+        corner_radius_mm: 2
+        evidence: The 195 mm lid overhangs the estimated rear body wall by 0.5 mm
+            plus a 5.7 mm shoulder inset at 0.75 mm below the bearing. The stop reaches
+            past the rear corner radius to the straight wall. Its upper contact edge
+            stays square. Confirm closure on a real 218. The two holes are eight 15
+            mm OOBB intervals apart, offset 15 mm from the right runner.
+        front_mm: 0
         head_max_mm: 7.4
         height_mm: 10
+        hole_axis_mm: 5
         included_angle_deg: 90
         material: PETG, prototype
-        projection_mm: 23
-        screw_length_mm: 35
+        projection_mm: 6.375
+        sample_length_mm: 34
+        screw_length_mm: 20
         screw_mm: 3.5
         sink_mm: 7.8
         stock_mm: 18
-        stop_face_mm: 126
-        stop_rise_mm: 15
+        stop_drop_mm: 0.75
+        stop_face_mm: 188.8
+        stop_projection_mm: 22
+        stop_radius_mm: 1.5
         stop_thickness_mm: 6
     runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
     taxonomy_1: oobb
@@ -124,7 +135,7 @@ oobb_details:
     taxonomy_3: organize_shelf_drawer
     taxonomy_4: systempak_218
     taxonomy_5: height_spacer
-    title: Reversible front and height gauge
+    title: Flat-print front and height gauge
 oobb_type: drawer_height
 oomlout_ai_roboclick_1:
     action_name: step_0_jinja_template_label_oomp.svg
@@ -135,38 +146,43 @@ oomlout_ai_roboclick_1:
         dict_data:
             bip_39_4_word_space: swear borrow replace weasel
             bip_39_4_word_underscore: swear_borrow_replace_weasel
-            build_note: Verify the short bridges and that both keys slide freely.
-                Check cumulative pitch against the row schedule.
+            build_note: Keep the bottom ledge behind the projecting front fence. Remove
+                it after the first rail. Audit accumulated pitch before final assembly.
             directory: parts\oobb_part_organize_shelf_drawer_systempak_218_height_spacer
             gauge: &id003
-                evidence: Four mm per side around the 190 mm lid. The tips also act
-                    as the bottom stops in the height gauge.
-                extension_mm: 20
+                corner_radius_mm: 4
+                evidence: 605 mm cap minus five 18 mm uprights divided by four. Print
+                    at full size and measure against the cut panels.
                 material: PLA or PETG
                 quantity: 2
                 rim_mm: 6
-                span_mm: 198
+                span_mm: 128.75
                 thickness_mm: 8
-                tongue_mm: 16
                 width_mm: 32
+                window_radius_mm: 6
             gauge_source: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
             jig: &id004
-                evidence: Both faces index on the front edge. Use the upper slot pair
-                    first, then remove both keys and use the full span.
+                corner_radius_mm: 4
+                evidence: Print flat with fence upwards. Press the raised face against
+                    the board. Turn end for end on opposite faces. Full straight contact
+                    between the corner radii sets the clear gap. The nose remains
+                    square at the runner datum.
                 fence_mm: 5
-                first_gap_mm: 18
+                fence_radius_mm: 2
                 front_lip_mm: 7
-                key_centres_mm:
-                - 24
-                - 88
-                key_slack_mm: 0.4
                 material: PLA or PETG
                 nose_mm: 6
-                pitch_mm: 148
+                pitch_evidence: "Spread six rows over the 914.5 mm uprights with one\
+                    \ gauge for the first and repeated runners. Equal end gaps give\
+                    \ (914.5 + 2 \xD7 123.3 - 134) / 7, rounded to 0.1 mm. The 136.7\
+                    \ mm gauge span plus 10 mm runner gives 12.7 mm between 134 mm\
+                    \ pots. Bottom gap 23.4 mm, top 23.6 mm."
+                pitch_mm: 146.7
                 quantity: 1
-                reach_mm: 112
+                reach_mm: 175
                 rim_mm: 10
                 web_mm: 6
+                window_radius_mm: 9
             md5: db8342db7c4123e82db7b093f249efb7
             md5_6_alpha: 8kcaqr
             md5_6_alpha_legacy: 8kcaq
@@ -176,8 +192,9 @@ oomlout_ai_roboclick_1:
             name_space: oobb part organize shelf drawer systempak 218 height spacer
             name_upper: OOBB PART ORGANIZE SHELF DRAWER SYSTEMPAK 218 HEIGHT SPACER
             oobb_details:
-                build_note: Verify the short bridges and that both keys slide freely.
-                    Check cumulative pitch against the row schedule.
+                build_note: Keep the bottom ledge behind the projecting front fence.
+                    Remove it after the first rail. Audit accumulated pitch before
+                    final assembly.
                 gauge: *id003
                 gauge_source: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
                 jig: *id004
@@ -186,21 +203,29 @@ oomlout_ai_roboclick_1:
                 run_solidcraft: false
                 runner: &id005
                     bore_mm: 3.5
-                    evidence: Base support avoids depending on the estimated collar.
-                        Screw positions are staggered across each divider on 75 mm
-                        centres.
-                    front_mm: 4
+                    corner_radius_mm: 2
+                    evidence: The 195 mm lid overhangs the estimated rear body wall
+                        by 0.5 mm plus a 5.7 mm shoulder inset at 0.75 mm below the
+                        bearing. The stop reaches past the rear corner radius to the
+                        straight wall. Its upper contact edge stays square. Confirm
+                        closure on a real 218. The two holes are eight 15 mm OOBB
+                        intervals apart, offset 15 mm from the right runner.
+                    front_mm: 0
                     head_max_mm: 7.4
                     height_mm: 10
+                    hole_axis_mm: 5
                     included_angle_deg: 90
                     material: PETG, prototype
-                    projection_mm: 23
-                    screw_length_mm: 35
+                    projection_mm: 6.375
+                    sample_length_mm: 34
+                    screw_length_mm: 20
                     screw_mm: 3.5
                     sink_mm: 7.8
                     stock_mm: 18
-                    stop_face_mm: 126
-                    stop_rise_mm: 15
+                    stop_drop_mm: 0.75
+                    stop_face_mm: 188.8
+                    stop_projection_mm: 22
+                    stop_radius_mm: 1.5
                     stop_thickness_mm: 6
                 runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
                 taxonomy_1: oobb
@@ -208,7 +233,7 @@ oomlout_ai_roboclick_1:
                 taxonomy_3: organize_shelf_drawer
                 taxonomy_4: systempak_218
                 taxonomy_5: height_spacer
-                title: Reversible front and height gauge
+                title: Flat-print front and height gauge
             oobb_type: drawer_height
             run_scad: true
             run_solidcraft: false
@@ -229,7 +254,7 @@ oomlout_ai_roboclick_1:
             taxonomy_7: ''
             taxonomy_8: ''
             taxonomy_9: ''
-            title: Reversible front and height gauge
+            title: Flat-print front and height gauge
             url_chat: ''
         dict_data_files: {}
         dict_data_files_exists: {}
@@ -239,6 +264,7 @@ oomlout_ai_roboclick_1:
     file_test: label_oomp.pdf
     retries_until_complete: 0
 oomp_key: oomp_oobb_part_organize_shelf_drawer_systempak_218_height_spacer
+render_blender: true
 run_scad: true
 run_solidcraft: false
 runner: *id006
@@ -328,5 +354,5 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-title: Reversible front and height gauge
+title: Flat-print front and height gauge
 url_chat: ''

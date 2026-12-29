@@ -2,6 +2,8 @@
 from hashlib import sha256
 from html import escape
 from pathlib import Path
+import csv
+import json
 import subprocess
 import sys
 from urllib.parse import quote
@@ -38,6 +40,61 @@ def plain(value):
     return escape(" ".join(str(value).split())).replace("[", "&#91;").replace("]", "&#93;")
 
 
+def cabinet_notes(folder, prefix=""):
+    data = yaml.safe_load((folder/"working.yaml").read_bytes())["oobb_details"]
+    p = data["layout"]
+    saw = p["saw"]
+    n = p["bays"]+1
+    cap_blank = p["width_mm"]
+    start,end = p["offcut"][0],p["offcut"][-1]
+    runner, jig, gauge = data["runner"],data["jig"],data["gauge"]
+    gaps = json.loads((folder/"checks.json").read_bytes())["clearance_mm"]
+    lines = []
+    lines.append(f'**{p["capacity"]} containers · {p["bays"]} bays × {p["rows"]} rows**  \n'
+                 f'{p["width_mm"]} × {p["height_mm"]} × {p["depth_mm"]} mm MDF frame before brackets. '
+                 f'Cut two {p["width_mm"]} mm caps and {p["bays"]+1} identical {p["upright_mm"]} mm uprights. '
+                 f'All seven panels are {p["depth_mm"]} mm deep and {runner["stock_mm"]} mm thick.')
+    lines.append(f'**One full sheet makes two sets.** Set the saw to {p["depth_mm"]} mm for {n} full-length rips. '
+                 f'Set {p["upright_mm"]} mm for {2*n} crosscuts, two on each strip. The [saw order]({prefix}saw.csv) '
+                 f'allows {data["stock"]["kerf_mm"]} mm per cut. The agreed strips are narrower than '
+                 f'[B&Q’s published minimum]({data["stock"]["source"]}).')
+    lines.append(f'Each strip leaves a finished {cap_blank} × {p["depth_mm"]} mm panel. '
+                 'Use four for two tops and two bottoms. Keep K02 as a spare.')
+    lines.append(f'For cuts {start["step"]}–{end["step"]}, **set the workshop saw to {start["setting_mm"]} mm**. '
+                 f'Cut the {start["source_w_mm"]} × {start["span_mm"]} mm wide offcut into {len(p["offcut"])} equal pieces '
+                 f'of {start["setting_mm"]} × {start["span_mm"]} mm. The last cut leaves {end["remainder_mm"]} mm waste.')
+    lines.append(f'**Print one shelf** with [working.3mf]({prefix}working.3mf) and the [plate list]({prefix}plates.yaml). '
+                 'Reuse the gauges from plate 1 on the second cabinet. Repeat plates 2 to 9 without the two fit samples. '
+                 'Use the supplied flat orientation and check the gauge after cooling.')
+    lines.append(" · ".join(f'[Plate {i}]({prefix}print_plate_{i:02}.png)' for i in range(1,10)))
+    lines.append(f'The {data["container"]["deep_mm"]} mm pot sits flush with both MDF edges. '
+                 f'The stops catch the body {runner["stop_drop_mm"]} mm below the lip. '
+                 f'The left holes are at {data["left_holes_mm"]} mm and the right holes at {data["right_holes_mm"]} mm from the front.')
+    lines.append(f'The {gauge["span_mm"]} mm bays leave {gaps["lip_per_side"]} mm of estimated lip support '
+                 f'and {gaps["neck_per_side"]} mm neck clearance on each side. '
+                 f'The {jig["pitch_mm"]} mm pitch leaves {gaps["between_tubs"]} mm between tubs. '
+                 f'The first pot sits {gaps["under_base"]} mm above the bottom with {gaps["above_lid"]} mm above the top pot. '
+                 'Check a real loaded pair before printing the batch. Support the tub during withdrawal.')
+    hw = data["hardware"]
+    lines.append(f'Plate 8 carries the full-grip {hw["fastener"]} corners and tees. '
+                 f'Use one flat adapter and one cap from plate 9 per fixing. '
+                 f'The {hw["screw_diameter_mm"]} × {hw["screw_length_mm"]} mm Confirmat screws are bought separately. '
+                 'Check the pilot and edge joint on scrap MDF.')
+    lines.append("### Assembly for one shelf")
+    lines.append("\n".join(f'{i}. {step["text"]}' for i,step in enumerate(data["assembly_steps"],1)))
+    table = ["Per shelf | Individual file or item | Use", "---:|---|---"]
+    with (folder/"bom.csv").open(encoding="utf-8") as stream:
+        for row in csv.DictReader(stream):
+            link = row["item"]
+            if row["file"]:
+                path = (folder/row["file"]).resolve()
+                target = path.relative_to(folder.parents[1]).as_posix() if prefix else row["file"]
+                link = f'[{link}]({target})'
+            table.append(f'{row["quantity"]} | {link} | {row["note"]}')
+    lines.append("\n".join(table))
+    return "\n\n".join(lines)
+
+
 def part_pages(folder, source, data):
     title = plain(data.get("title") or data.get("name_proper") or folder.name.replace("_", " ").capitalize())
     norm = folder/"oomp_normalized"
@@ -46,7 +103,7 @@ def part_pages(folder, source, data):
     cad = prefix+"oomp/"
     hero = next((p for p in (pres+"contact_sheet.png", pres+"images/pcb_studio.png",
                               pres+"images/pcb_3d_populated.png", pres+"images/pcb_isometric.png",
-                              "true.png", "3dpr.png", "working.png") if (folder/p).is_file()), None)
+                              "true.png", "3dpr.png", "working.png", "working.jpg") if (folder/p).is_file()), None)
     human = [f"# {title}", NOTICE, "[AI notes](README_AI.md) · [Project overview](../../README.md)"]
     tech = [f"# {title} · AI notes", f"Part ID `{folder.name}`",
             "[Part overview](README.md) · [Project workflow](../../README_AI.md)"]
@@ -63,6 +120,24 @@ def part_pages(folder, source, data):
         tech.append("The source hash differs from the build record. Regenerate before relying on the outputs.")
     if data.get("variant"):
         human.append(plain(data["variant"]))
+    if data.get("oobb_type","").startswith("drawer_"):
+        resolved = yaml.safe_load((folder/"working.yaml").read_bytes())["oobb_details"]
+        for key, value in resolved.items():
+            if key.endswith("_source") and isinstance(value,str):
+                tech.append(f'[{key}](../../config/part_details/{value}/working.yaml)')
+        if data["oobb_type"]=="drawer_cabinet":
+            human.append(cabinet_notes(folder))
+            box, hw = resolved["container"],resolved["hardware"]
+            tech.append(f'[Container reference]({box["source"]}) · [Supplier listing]({box["listing"]}) · '
+                        f'[Technical sheet]({box["technical_sheet"]}) · [Brackets]({hw["source"]}) · '
+                        f'[Adapters and caps]({hw["cosmetic_source"]}) · [Confirmat screws]({hw["screw_source"]}) · [Restraint guidance]({resolved["stock"]["anchorage_reference"]})')
+            tech.append(box["profile_note"])
+            tech.append(box["depth_evidence"])
+        if data["oobb_type"]=="drawer_runner":
+            rail = resolved["runner"]
+            human.append(f'Use two {rail["screw_mm"]} × {rail["screw_length_mm"]} mm wood screws. '
+                         f'Centres from the front are {data["hole_centres_from_front_mm"]} mm. '
+                         f'The {rail["bore_mm"]} mm holes have {rail["sink_mm"]} mm, {rail["included_angle_deg"]}° countersinks.')
     if (norm/"oomp/interface.step").is_file():
         human.append("This model shows the board outline and headers only. Verify the mounting pattern and pinout on a sample before use.")
     if norm.is_dir():
@@ -70,7 +145,7 @@ def part_pages(folder, source, data):
     else:
         previews = []
         for file in sorted(folder.iterdir()):
-            if file.is_file() and file.suffix.lower() in {".png",".jpg",".jpeg",".webp",".svg",".gif"}:
+            if file.is_file() and not file.name.startswith("print_plate_") and file.suffix.lower() in {".png",".jpg",".jpeg",".webp",".svg",".gif"}:
                 url = quote(file.name)
                 caption = plain(file.stem.replace("_"," ")).replace("|","&#124;")
                 previews.append((caption, f'<a href="{url}"><img src="{url}" width="245" alt="{caption}"></a>'))
@@ -117,6 +192,14 @@ def part_pages(folder, source, data):
 
 
 def generate(root=ROOT, only=None, *, render=False):
+    # Generate previews before scanning the folder on a clean checkout.
+    if render and (root/"showcase/brief.json").is_file():
+        command = json.loads((root/"showcase/brief.json").read_bytes()).get("render")
+        if command:
+            if (root/"showcase/prepare.py").exists():
+                subprocess.run([sys.executable, "-B", "showcase/prepare.py"], cwd=root, check=True)
+            subprocess.run(command, cwd=root, check=True)
+            render = False
     entries = []
     for path in sorted((root/"parts").glob("*/working.yaml")):
         folder = path.parent
@@ -134,6 +217,10 @@ def generate(root=ROOT, only=None, *, render=False):
     landing = root/"README.md"
     if landing.is_file() and START in landing.read_text(encoding="utf-8"):
         overview = []
+        for folder,title,hero in entries:
+            if (folder/"bom.csv").exists() and (folder/"saw.csv").exists():
+                overview.append(cabinet_notes(folder, "parts/"+folder.name+"/"))
+                overview.append("## Individual designs")
         for folder, title, hero in entries:
             rel = "parts/"+quote(folder.name)+"/"
             line = f"[{title}]({rel}README.md)"

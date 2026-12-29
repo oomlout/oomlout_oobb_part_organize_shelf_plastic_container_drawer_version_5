@@ -1,7 +1,15 @@
 {
   "home": "README.md",
   "mode": "starter",
-  "render": [],
+  "render": [
+    "blender",
+    "--background",
+    "--factory-startup",
+    "--python-exit-code",
+    "1",
+    "--python",
+    "showcase/studio.py"
+  ],
   "extra": [],
   "exclude": []
 }

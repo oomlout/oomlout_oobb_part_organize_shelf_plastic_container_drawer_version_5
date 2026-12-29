@@ -5,49 +5,175 @@ taxonomy_4: systempak_218
 taxonomy_5: half_sheet
 run_scad: true
 run_solidcraft: false
-title: Half sheet cabinet
+title: Half-height cabinet
 oobb_type: drawer_cabinet
 runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
-opposite_source: oobb_part_organize_shelf_drawer_systempak_218_runner_right
+right_source: oobb_part_organize_shelf_drawer_systempak_218_runner_right
 gauge_source: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
 jig_source: oobb_part_organize_shelf_drawer_systempak_218_height_spacer
-sheet_fraction: 0.5
+sheet_fraction: 1
 stock:
   material: MDF
-  depth_mm: 149
-  sheet_mm: [1220, 2440]
-  kerf_mm: 3.2
-  top_gap_mm: 18
-  edge_allowance_mm: 0
-  evidence: User specified 18 mm MDF. Half is one equal crosscut including kerf. Square factory edges assumed. Confirm actual saw and stock.
+  sheet_mm:
+  - 1220
+  - 2440
+  kerf_mm: 3
+  min_panel_mm:
+  - 500
+  - 230
+  max_panel_mm:
+  - 3300
+  - 2160
+  - 80
+  approved_strip_mm: 195
+  source: https://www.diy.com/services/timber-cutting
+  evidence: The published B&Q minimum remains 500 × 230 mm. The builder confirmed 195 mm
+    strips locally. Cut five full-length strips first, then crosscut two uprights per strip.
+    Each strip yields two 914.5 mm uprights and an exact 605 mm remainder with two 3 mm kerfs.
+    The builder selected half-millimetre uprights for this exact fit. Verify actual length and kerf.
+    Use four remainders for two tops and two bottoms. Save the fifth as K02. Divide the 230 mm
+    wide offcut into four equal workshop pieces.
+  min_bracket_gap_mm: 3
+  anchorage_reference: https://professionals.lincolnshire.gov.uk/downloads/file/1071/hsb152-fitted-fixed-and-fastened
+  depth_mm: 195
+  cap_mm: 605
+  upright_mm: 914.5
+  upright_increment_mm: 0.5
+  preferred_increment_mm: 5
 container:
   sku: '218'
   capacity_ml: 2200
-  across_mm: 190
-  deep_mm: 125
+  across_mm: 125
+  deep_mm: 195
+  reference_depth_mm: 190
+  depth_evidence: User reports 195 mm. The OOMP lid reference is 190 mm deep. Extend the body and lid
+    by the difference for the fit check, preserving the reference wall, collar and end profiles.
+    Seat the rear body below its rim at the stop. The lid reaches the back and front MDF edges.
+    The corner profile and taper are estimates. Check with one real lidded pot before batch printing.
   high_mm: 134
-  estimated_foot_inset_mm: 10
   source: https://github.com/oomlout/oomp_packaging_version_5/tree/4b4921a7bb42cd18f77734df0e49eff0766c1824/parts/packaging_takeaway_container_rectangle_2200_ml_capacity_190_mm_width_125_mm_height_134_mm_depth_tamper_evident_systempak_218
   listing: https://systempak.net/product/2200ml-rectangular-tamper-evident-containers-and-lids/
-  evidence: The supplied OOMP systempak_model.json and supplier size use 134 mm vertically. Local SCAD estimates the taper, tab and lid. The long edge faces forward.
+  evidence: Short end and intact tamper tab face forward. Long side lips carry the tub. SKU 218 supplier listing
+    and OOMP model use 134 mm vertically.
+  lip_height_mm: 123.3
+  lip_bearing_width_mm: 123.7
+  neck_width_mm: 114.3
+  tab_removed: false
+  technical_sheet: https://systempak.net/wp-content/uploads/2025/02/TDS-218-2200ML.pdf
+  profile_note: OOMP estimates a 125 mm wide body, 132 mm rim, 8.7 mm collar, 0.65 mm underside inset and 5.35
+    mm neck inset each side. The 218C PDF confirms the envelope only, calls its photo approximate and lists
+    1300 ml in conflict with the 2200 ml listing. Measure the actual moulding.
+  material: Clear polypropylene tub and lid
 hardware:
-  source: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5/tree/4c70880a7eb8e290c12dce9fbc5447d5e4dcb6a8
-  cosmetic_source: https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/a0496896ebda6a2dbbd020133e179c3aa012e6b3
-  corner: oobb_part_organize_shelf_bracket_corner_l_18_mm_stock_m6_19_mm_depth
-  tee: oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_m6_19_mm_depth
-  cross: oobb_part_organize_shelf_bracket_cross_18_mm_stock_m6_19_mm_depth
-  seat: oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_7_2_mm_depth_to_m6
-  cap: oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_m6
+  source: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5
+  cosmetic_source: https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/0a796c099cbdbc52c32564ef57ad13948472860a
+  screw_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/7df478f50cf92084d5dbda9fcf0860dd3f27233a
+  fastener: M7 Confirmat
+  corner: oobb_part_organize_shelf_bracket_corner_l_18_mm_stock_confirmat_m7_19_mm_depth
+  tee: oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_19_mm_depth
+  cross: oobb_part_organize_shelf_bracket_cross_18_mm_stock_confirmat_m7_19_mm_depth
+  seat: oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat
+  cap: oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat
+  screw: hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m7_diameter_50_mm_length
   grip_mm: 15
   plate_mm: 4
   channel_mm: 18.2
   wall_mm: 1.5
   offset_mm: 15
-  bore_mm: 6.6
-  seat_height_mm: 4.2
-  cap_height_mm: 5.2
+  bore_mm: 7.6
+  seat_height_mm: 2.6
+  seat_diameter_mm: 12
+  seat_bore_mm: 7.4
+  seat_mouth_mm: 10.4
+  seat_mouth_depth_mm: 0.8
+  cap_height_mm: 3.6
   cap_diameter_mm: 14
-  screw_length_mm: 25
-  evidence: Full channels front and rear. Cross only at a four-way node. No intermediate shelf crosses these uprights. Use the cosmetic inserts for wood screws.
-build_note: Dry-fit an actual lidded container, verify both diagonals, MDF edge screw holding, bracing and anchorage. No load rating or tested print profile.
-
+  cap_roof_mm: 1
+  cap_fit_taper_mm: 0.075
+  screw_diameter_mm: 7
+  screw_length_mm: 50
+  screw_head_mm: 10
+  screw_rim_mm: 0.6
+  countersink_deg: 120
+  hex_key_mm: 4
+  evidence: Full-grip 18 mm standard short brackets from the local shelf repo's Confirmat library
+    (config/brackets/stock.yaml, local additions after 4c70880). The 7.6 mm holes retain the 15 mm
+    offsets. No four-way joint in this build. Use the cosmetic repo's flat M7 Confirmat adapter
+    against the outer face of each bracket, then the screw and matching push-on cap. The cap taper
+    is an intentional interference fit. The 50 mm example comes from the adapter usage record.
+    Confirm the pilot, actual screw length, head seating, cap retention and MDF edge joint on scrap.
+    Source STL snapshots in source_file/hardware are pinned below for offline builds.
+  source_sha256:
+    corner: a76a0cd1567dad85ae087ec93555bc196131637f53e820d643ad8d8096891f72
+    tee: ffa56374b21d502b7da1ddd6a29fb25e919a98caacd7ad68d04f5fb5528fd16a
+    cross: f0394f976abea19cc0bb07be941298720b072233b22cb79a01b29509d4959e6a
+    seat: 9c1c0bf4410da4f77d22e27e98234836f9979ed91eb710b3cc84f03154e9c573
+    cap: 51fb0326408e25d4d25177048ff6526aca9074039e1066abc1a17f8f855a47cd
+    screw: e77b4962b4530ecc2ed501878bce97e5176603c6c47589ab1bda537840441738
+build_note: Check the intact tab, neck, lip and loaded slide. Verify actual MDF, edge fastenings, bracing and
+  wall restraint. No load rating or tested print profile.
+printing:
+  template: source_file/print_profiles/default.3mf
+  printer: Bambu Lab P1S 0.4 nozzle
+  usable_mm:
+  - 240
+  - 222
+  gap_mm: 4
+  pairs_per_plate: 4
+  include_fit_samples: true
+  slots:
+    rails: 4
+    gauges: 3
+    brackets: 2
+    cosmetics: 3
+  evidence: OOBB base P1S profile. Black PETG for rails and fit samples, teal PLA brackets, sunflower PLA gauges,
+    M7 Confirmat adapters and caps. Print in supplied orientation. Verify lip fit, material creep and the flat gauge and raised
+    fence before production.
+  rail_zone_mm:
+  - 220
+  - 220
+saw_guide:
+  reference: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5/blob/4c70880a7eb8e290c12dce9fbc5447d5e4dcb6a8/working_cutting_pdf.py
+  store: B&Q
+  sheet: S01
+  sets: [A, B]
+  panel_roles:
+    C01: Bottom
+    C02: Top
+  finishing_station: Workshop
+  wide_offcut:
+    source: K01
+    quantity: 4
+    evidence: Divide the 2440 × 230 mm offcut into four equal pieces. The largest 5 mm setting that
+      fits is 605 mm. Use four cuts at 3 mm kerf and leave 8 mm waste. K02 is the separate spare.
+  note: Rip the five long strips first. Then crosscut each twice at the upright setting.
+    The 605 mm remainders are finished panels. Keep K02 as a spare. Set the workshop saw to
+    605 mm for cuts 16 to 19 on the wide K01 offcut only.
+assembly_steps:
+- action: test
+  text: Check the lip on two test pieces. Clamp the width gauge to the bottom of a loose upright as a ledge.
+- action: first
+  text: Hook the gauge over the front. Fit the left runner flush at the front of U01, stop at the rear.
+    Seat both screws in their countersinks.
+- action: repeat
+  text: Remove the ledge. Rest the gauge on the last rail and repeat up each working face. Use the matching
+    hand on each side of the bay. Check the drill chart.
+- action: frame
+  text: Enclose U01 and U05 between C01 and C02. Square the frame. Fit corners front and rear with flat
+    Confirmat adapters, screws and caps.
+- action: divider
+  upright: U02
+  text: Slide U02 in from the front. Space it from U01 with both gauges. Remove them and fit four tees with
+    their fixings.
+- action: divider
+  upright: U03
+  text: Slide U03 in from the front. Space it from U02 with both gauges. Remove them and fit four tees with
+    their fixings.
+- action: divider
+  upright: U04
+  text: Slide U04 in from the front. Space it from U03 with both gauges. Remove them and fit four tees with
+    their fixings.
+- action: load
+  text: Brace the frame and secure against tipping before loading. Check one tub with the tab forward, then
+    fill the bays. Support each tub during withdrawal.
+project_url: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_plastic_container_drawer_version_5

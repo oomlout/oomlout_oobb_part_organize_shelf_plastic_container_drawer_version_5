@@ -1,61 +1,88 @@
-"""Search straight rips with arbitrary crosscuts, all dimensions in mm."""
-from math import floor
+"""Nest two matching short cabinets. Blade travel and labels come from OOBB base."""
+from math import floor, isclose
+from presentation.scripts.lib.panel_saw import eligible as check_panel, outputs, schedule
 
 
 def layout(**kwargs):
     stock = kwargs.get("stock", {})
-    fraction = kwargs.get("sheet_fraction", 1)
+    guide = kwargs.get("saw_guide", {})
     jig = kwargs.get("jig", {})
     runner = kwargs.get("runner", {})
     gauge = kwargs.get("gauge", {})
     tub = kwargs.get("container", {})
-    a, b = stock["sheet_mm"]
-    k, d = stock["kerf_mm"], stock["depth_mm"]
-    if fraction == 0.5:
-        b = (b-k)/2
-    elif fraction != 1:
-        raise ValueError("Select a whole sheet or one equal crosscut half")
-    t, span = runner["stock_mm"], gauge["span_mm"]
-    start = jig["first_gap_mm"] + runner["height_mm"]
-    end = start + tub["high_mm"] + stock["top_gap_mm"]
+    hw = kwargs.get("hardware", {})
+    width,length = stock["sheet_mm"]
+    k,t = stock["kerf_mm"], runner["stock_mm"]
+    cap,u,d = stock["cap_mm"],stock["upright_mm"],stock["depth_mm"]
+    sets = guide["sets"]
     pitch = jig["pitch_mm"]
-    trim = stock["edge_allowance_mm"]
-    best = None
-    ddict_trials = []
-    for length, width in ((a,b), (b,a)):
-        usable = length - 2*trim
-        strips = floor((width-2*trim+k)/(d+k))
-        for rows in range(1, 2 + floor((usable-end)/pitch)):
-            h = end + (rows-1)*pitch
-            for bays in range(1, 1+floor((usable-t)/(span+t))):
-                w = bays*(span+t)+t
-                # Exactly two caps, either together or on separate strips.
-                for caps in ([2], [1,1]):
-                    if len(caps) > strips or max(caps)*(w+k)-k > usable:
-                        continue
-                    runs = []
-                    remaining = bays+1
-                    for count in caps + [0]*(strips-len(caps)):
-                        posts = min(remaining, floor((usable+k-count*(w+k))/(h+k)))
-                        remaining -= posts
-                        if posts+count:
-                            runs.append("C"*count + "U"*posts)
-                    if remaining:
-                        continue
-                    area = d*(w*2+h*(bays+1))
-                    rank = (bays*rows, area, -len(runs), usable)
-                    ddict_trials.append(dict(bays=bays, rows=rows, capacity=bays*rows,
-                                             rip_length_mm=length, used_strips=len(runs)))
-                    if best is None or rank > best:
-                        best = rank
-                        result = dict(bays=bays, rows=rows, capacity=bays*rows,
-                                      width_mm=w, height_mm=h+2*t, upright_mm=h,
-                                      length_mm=length, width_stock_mm=width, strips=runs,
-                                      yield_percent=round(100*area/(length*width),2),
-                                      centres_mm=[t/2+n*(span+t) for n in range(bays+1)],
-                                      bearing_mm=[start+n*pitch for n in range(rows)])
-    if best is None:
-        raise ValueError("No complete frame fits this stock")
-    result["feasible_patterns"] = len(ddict_trials)
-    return result
+    count = round((cap+gauge["span_mm"])/(t+gauge["span_mm"]))
+    bays = count-1
+    if len(sets)!=2 or not isclose(bays*gauge["span_mm"]+count*t,cap,abs_tol=1e-5):
+        raise ValueError("Check the two sets, gauge span and stock thickness")
+    if not isclose(len(sets)*(u+k)+cap,length,abs_tol=1e-6):
+        raise ValueError("Two upright cuts must leave the exact top or bottom length")
+    if u%stock["upright_increment_mm"] or any(v%stock["preferred_increment_mm"] for v in (d,cap)):
+        raise ValueError("Off-grid saw setting or workshop target")
+    reach = hw["offset_mm"] + hw["channel_mm"]/2 + hw["wall_mm"] - t/2
+    headroom = tub["high_mm"]-tub["lip_height_mm"]+reach+stock["min_bracket_gap_mm"]
+    rows = floor((u-headroom)/pitch)
+    if rows<1 or d<runner["stop_face_mm"]+runner["stop_thickness_mm"]:
+        raise ValueError("Check runner and container clearance")
+    ddict_sheets = []
+    ddict_sheets.append(dict(id=guide["sheet"],w=length,h=width,thickness=t))
+    ddict_splits = []
+    targets = {}
+    src = guide["sheet"]
+    roles = guide["panel_roles"]
+    caps = [f"{unit}-{panel}" for unit in sets for panel in roles]
+    for i in range(count):
+        strip = f"R{i+1:02}"
+        rem = f"R{i+count+1:02}" if i<count-1 else "K01"
+        ddict_splits.append(dict(source=src,axis="y",setting_mm=d,first=strip,second=rem,operation="Long rip"))
+        src = rem
+        tail = f"R{2*count+i:02}"
+        for j,unit in enumerate(sets):
+            key = f"{unit}-U{i+1:02}"
+            end = caps[i] if i<len(caps) else "K02"
+            ddict_splits.append(dict(source=strip if j==0 else tail,axis="x",setting_mm=u,first=key,
+                                     second=tail if j==0 else end,operation="Crosscut"))
+            targets[key] = [u,d]
+        if i<len(caps):
+            targets[end] = [cap,d]
+    # This order has a confirmed local strip exception. Retain the published limits in stock.
+    if d!=stock["approved_strip_mm"]:
+        raise ValueError("Check local strip agreement")
+    local = dict(stock,min_panel_mm=[stock["min_panel_mm"][0],d])
+    saw = schedule(stock=local,sheets=ddict_sheets,splits=ddict_splits,integer=False)
+    for row in saw:
+        row["station"] = guide["store"]
+        for key,w,h,_ in outputs(row):
+            if key in targets and [w,h]!=targets[key]:
+                raise ValueError("Check finished panel "+key)
+    # Cut the remaining wide strip separately, leaving the narrow waste in the workshop.
+    wide = guide["wide_offcut"]
+    pieces = wide["quantity"]
+    src = wide["source"]
+    w,h = next((w,h) for row in saw for key,w,h,_ in outputs(row) if key==src)
+    increment = stock["preferred_increment_mm"]
+    setting = floor((w/pieces-k)/increment)*increment
+    if setting<=0:
+        raise ValueError("Check stock and workshop trim allowances")
+    ddict_offcut = []
+    for i in range(pieces):
+        step = len(saw)+i+1
+        last = i==pieces-1
+        rem = "W01" if last else f"KR{i+1:02}"
+        ddict_offcut.append(dict(step=step,station=guide["finishing_station"],operation="Wide offcut",
+            sheet=guide["sheet"],stock_mm=t,source=src,source_w_mm=w,source_h_mm=h,
+            setting_mm=setting,datum="left",divide_mm=w,other_mm=h,span_mm=h,
+            first=f'{wide["source"]}-{i+1:02}',first_mm=setting,kerf_mm=k,second=rem,remainder_mm=w-setting-k,
+            first_next_step=None,second_next_step=None if last else step+1))
+        src,w = rem,w-setting-k
+    return dict(bays=bays,rows=rows,capacity=bays*rows,width_mm=cap,height_mm=u+2*t,upright_mm=u,
+                depth_mm=d,length_mm=length,width_stock_mm=width,sets=sets,saw=saw,offcut=ddict_offcut,finish_mm={},
+                yield_percent=round(100*(len(sets)*(count*u+2*cap)*d+pieces*setting*h)/(width*length),2),
+                centres_mm=[t/2+n*(gauge["span_mm"]+t) for n in range(count)],
+                bearing_mm=[round(pitch*n,5) for n in range(1,rows+1)])
 

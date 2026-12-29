@@ -28,7 +28,9 @@ def main(**kwargs):
     from helper._framework.documentation import generate_documentation
     generate_documentation(ROOT)
     from action_generate_readmes import generate
-    generate(ROOT, render=kwargs.get("render_blender", True))
+    # Drawer book illustrations are rendered in the guide stage, before PDF export.
+    drawer = any((ROOT/"config/part_details").glob("*_half_sheet/working.yaml"))
+    generate(ROOT, render=kwargs.get("render_blender", True) and not drawer)
 
 if __name__ == '__main__':
     kwargs = {}

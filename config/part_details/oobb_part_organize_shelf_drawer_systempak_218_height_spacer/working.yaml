@@ -5,23 +5,28 @@ taxonomy_4: systempak_218
 taxonomy_5: height_spacer
 run_scad: true
 run_solidcraft: false
-title: Reversible front and height gauge
+title: Flat-print front and height gauge
 oobb_type: drawer_height
 runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
 gauge_source: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
 jig:
-  first_gap_mm: 18
-  pitch_mm: 148
-  reach_mm: 112
+  pitch_mm: 146.7
+  pitch_evidence: Spread six rows over the 914.5 mm uprights with one gauge for the first and repeated
+    runners. Equal end gaps give (914.5 + 2 × 123.3 - 134) / 7, rounded to 0.1 mm. The 136.7 mm
+    gauge span plus 10 mm runner gives 12.7 mm between 134 mm pots. Bottom gap 23.4 mm, top 23.6 mm.
+  reach_mm: 175
   web_mm: 6
   front_lip_mm: 7
   fence_mm: 5
   nose_mm: 6
-  key_centres_mm: [24, 88]
-  key_slack_mm: 0.4
   rim_mm: 10
   quantity: 1
   material: PLA or PETG
-  evidence: Both faces index on the front edge. Use the upper slot pair first, then remove both keys and use the full span.
-build_note: Verify the short bridges and that both keys slide freely. Check cumulative pitch against the row schedule.
-
+  evidence: Print flat with fence upwards. Press the raised face against the board. Turn end for end on opposite
+    faces. Full straight contact between the corner radii sets the clear gap. The nose remains square at the
+    runner datum.
+  corner_radius_mm: 4
+  window_radius_mm: 9
+  fence_radius_mm: 2
+build_note: Keep the bottom ledge behind the projecting front fence. Remove it after the first rail. Audit accumulated
+  pitch before final assembly.

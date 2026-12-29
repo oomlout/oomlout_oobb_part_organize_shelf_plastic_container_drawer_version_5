@@ -26,6 +26,9 @@ def run_entry(filename, **kwargs):
         return SimpleNamespace(main=lambda **options: calls.append((name, options)))
     modules = {name: record(name) for name in BACKENDS}
     modules["working"] = load("working.py")
+    # Entry-point tests must not publish or start a real Blender render.
+    modules["action_generate_readmes"] = SimpleNamespace(generate=lambda *a, **k: None)
+    modules["helper._framework.documentation"] = SimpleNamespace(generate_documentation=lambda root: None)
     with patch.dict(sys.modules, modules):
         load(filename).main(**kwargs)
     return calls

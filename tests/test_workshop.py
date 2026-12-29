@@ -25,6 +25,9 @@ class WorkshopTests(unittest.TestCase):
             shutil.copyfile(SOURCE / name, dest)
         shutil.copytree(SOURCE / "showcase", self.root / "showcase")
         self.settings = self.root / "working_ai.yaml"
+        # Exercise the generic starter with its original example settings.
+        shutil.copyfile(SOURCE / "template/examples/starter_ai.yaml", self.settings)
+        shutil.copyfile(SOURCE / "template/examples/starter_brief.json", self.root / "showcase/brief.json")
         self.cfg = yaml.safe_load(self.settings.read_bytes())
 
     def run_docs(self, *args, ok=True):

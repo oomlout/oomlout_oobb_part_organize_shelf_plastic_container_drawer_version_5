@@ -36,20 +36,20 @@ bip_39_full_no_space: liveinvestsafecategoryshipwhaleangryincludetrafficcallkitt
 bip_39_full_space: live invest safe category ship whale angry include traffic call
     kitten bonus
 bip_39_full_underscore: live_invest_safe_category_ship_whale_angry_include_traffic_call_kitten_bonus
-build_note: Measure both spans after cooling. Use between bare board faces above the
-    fitted rails.
+build_note: Check both cooled lengths. Place one low and one high between bare faces,
+    on the runners above the bottom joint and below the top joint.
 directory: parts/oobb_part_organize_shelf_drawer_systempak_218_width_spacer
 gauge: &id001
-    evidence: Four mm per side around the 190 mm lid. The tips also act as the bottom
-        stops in the height gauge.
-    extension_mm: 20
+    corner_radius_mm: 4
+    evidence: 605 mm cap minus five 18 mm uprights divided by four. Print at full
+        size and measure against the cut panels.
     material: PLA or PETG
     quantity: 2
     rim_mm: 6
-    span_mm: 198
+    span_mm: 128.75
     thickness_mm: 8
-    tongue_mm: 16
     width_mm: 32
+    window_radius_mm: 6
 id: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
 id_no_class: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
 id_no_size: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
@@ -75,8 +75,8 @@ name_proper: Oobb Part Organize Shelf Drawer Systempak 218 Width Spacer
 name_space: oobb part organize shelf drawer systempak 218 width spacer
 name_upper: OOBB PART ORGANIZE SHELF DRAWER SYSTEMPAK 218 WIDTH SPACER
 oobb_details:
-    build_note: Measure both spans after cooling. Use between bare board faces above
-        the fitted rails.
+    build_note: Check both cooled lengths. Place one low and one high between bare
+        faces, on the runners above the bottom joint and below the top joint.
     gauge: *id001
     oobb_type: drawer_width
     run_scad: true
@@ -86,7 +86,7 @@ oobb_details:
     taxonomy_3: organize_shelf_drawer
     taxonomy_4: systempak_218
     taxonomy_5: width_spacer
-    title: Bay width spacer and bottom key
+    title: Bay width spacer
 oobb_type: drawer_width
 oomlout_ai_roboclick_1:
     action_name: step_0_jinja_template_label_oomp.svg
@@ -97,20 +97,21 @@ oomlout_ai_roboclick_1:
         dict_data:
             bip_39_4_word_space: live invest safe category
             bip_39_4_word_underscore: live_invest_safe_category
-            build_note: Measure both spans after cooling. Use between bare board faces
-                above the fitted rails.
+            build_note: Check both cooled lengths. Place one low and one high between
+                bare faces, on the runners above the bottom joint and below the top
+                joint.
             directory: parts\oobb_part_organize_shelf_drawer_systempak_218_width_spacer
             gauge: &id002
-                evidence: Four mm per side around the 190 mm lid. The tips also act
-                    as the bottom stops in the height gauge.
-                extension_mm: 20
+                corner_radius_mm: 4
+                evidence: 605 mm cap minus five 18 mm uprights divided by four. Print
+                    at full size and measure against the cut panels.
                 material: PLA or PETG
                 quantity: 2
                 rim_mm: 6
-                span_mm: 198
+                span_mm: 128.75
                 thickness_mm: 8
-                tongue_mm: 16
                 width_mm: 32
+                window_radius_mm: 6
             md5: 82aebef8121c61f3423b93e6c40ded0c
             md5_6_alpha: 53kcei
             md5_6_alpha_legacy: 53kce
@@ -120,8 +121,9 @@ oomlout_ai_roboclick_1:
             name_space: oobb part organize shelf drawer systempak 218 width spacer
             name_upper: OOBB PART ORGANIZE SHELF DRAWER SYSTEMPAK 218 WIDTH SPACER
             oobb_details:
-                build_note: Measure both spans after cooling. Use between bare board
-                    faces above the fitted rails.
+                build_note: Check both cooled lengths. Place one low and one high
+                    between bare faces, on the runners above the bottom joint and
+                    below the top joint.
                 gauge: *id002
                 oobb_type: drawer_width
                 run_scad: true
@@ -131,7 +133,7 @@ oomlout_ai_roboclick_1:
                 taxonomy_3: organize_shelf_drawer
                 taxonomy_4: systempak_218
                 taxonomy_5: width_spacer
-                title: Bay width spacer and bottom key
+                title: Bay width spacer
             oobb_type: drawer_width
             run_scad: true
             run_solidcraft: false
@@ -150,7 +152,7 @@ oomlout_ai_roboclick_1:
             taxonomy_7: ''
             taxonomy_8: ''
             taxonomy_9: ''
-            title: Bay width spacer and bottom key
+            title: Bay width spacer
             url_chat: ''
         dict_data_files: {}
         dict_data_files_exists: {}
@@ -160,6 +162,7 @@ oomlout_ai_roboclick_1:
     file_test: label_oomp.pdf
     retries_until_complete: 0
 oomp_key: oomp_oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+render_blender: true
 run_scad: true
 run_solidcraft: false
 taxonomy_1: oobb
@@ -247,5 +250,5 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-title: Bay width spacer and bottom key
+title: Bay width spacer
 url_chat: ''

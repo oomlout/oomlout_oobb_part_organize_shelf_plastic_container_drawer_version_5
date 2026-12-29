@@ -213,6 +213,17 @@ def example(folder, brief, data, record, pieces, instructions):
                   'subprocess.run([sys.executable, "action_export_native.py", "--design", str(design),',
                   '                "--output", str(output / uuid4().hex)], check=True)']
         run = instructions["gearbox"]
+    elif data.get("oobb_type") == "drawer_cabinet":
+        run = instructions["record"]
+        lines += ["import csv, json, yaml",
+                  'd = yaml.safe_load((part / "working.yaml").read_bytes())["oobb_details"]',
+                  'check = json.loads((part / "checks.json").read_bytes())',
+                  'assert d["layout"] == check["layout"]',
+                  'assert min(check["clearance_mm"].values()) > 0',
+                  'for row in csv.DictReader((part / "bom.csv").read_text().splitlines()):',
+                  '    if row["file"]:',
+                  '        assert (part / row["file"]).is_file()',
+                  'print(d["layout"]["capacity"], check["clearance_mm"])']
     elif mode == "starter" and not (folder/"3dpr.scad").is_file():
         run = instructions["record"]
         lines += ["import yaml",

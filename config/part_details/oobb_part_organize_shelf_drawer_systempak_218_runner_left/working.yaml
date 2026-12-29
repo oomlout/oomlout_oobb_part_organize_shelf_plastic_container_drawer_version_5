@@ -5,25 +5,35 @@ taxonomy_4: systempak_218
 taxonomy_5: runner_left
 run_scad: true
 run_solidcraft: false
-title: Left runner with rear stop
+title: Left lip runner with under-lip stop
 oobb_type: drawer_runner
 hand: left
-hole_centres_from_front_mm: [28, 103]
+hole_centres_from_front_mm:
+- 30
+- 150
 runner:
-  front_mm: 4
-  stop_face_mm: 126
+  front_mm: 0
+  stop_face_mm: 188.8
   stop_thickness_mm: 6
-  stop_rise_mm: 15
-  projection_mm: 23
+  stop_drop_mm: 0.75
+  projection_mm: 6.375
   height_mm: 10
+  hole_axis_mm: 5
   screw_mm: 3.5
-  screw_length_mm: 35
+  screw_length_mm: 20
   bore_mm: 3.5
   sink_mm: 7.8
   included_angle_deg: 90
   head_max_mm: 7.4
   stock_mm: 18
   material: PETG, prototype
-  evidence: Base support avoids depending on the estimated collar. Screw positions are staggered across each divider on 75 mm centres.
-build_note: Test two countersinks with the actual wood screws. Check for splitting, tip clearance and creep with a loaded tub.
-
+  evidence: The 195 mm lid overhangs the estimated rear body wall by 0.5 mm plus a 5.7 mm
+    shoulder inset at 0.75 mm below the bearing. The stop reaches past the rear corner radius
+    to the straight wall. Its upper contact edge stays square. Confirm closure on a real 218.
+    The two holes are eight 15 mm OOBB intervals apart, offset 15 mm from the right runner.
+  stop_projection_mm: 22
+  sample_length_mm: 34
+  corner_radius_mm: 2
+  stop_radius_mm: 1.5
+build_note: Fit on the left as seen from the front. Check that the rear rim passes above the stop,
+  both screw heads seat flush and the lid finishes at the back of the board.

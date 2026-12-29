@@ -7,6 +7,11 @@ import argparse
 #  run this script
 
 def main(**kwargs):
+    from pathlib import Path
+    from part_details import load_definitions
+    if any(p.get("oobb_type")=="drawer_cabinet" for p in load_definitions(Path.cwd())):
+        import working_guide
+        return working_guide.main(**kwargs)
     import oomlout_roboclick
     import working_oomp
 

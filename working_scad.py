@@ -5,6 +5,14 @@ import os
 import scad_help
 
 def main(**kwargs):
+    from pathlib import Path
+    from part_details import load_definitions
+    definitions = load_definitions(Path.cwd())
+    if any(p.get("oobb_type", "").startswith("drawer_") for p in definitions):
+        import working_drawer
+        working_drawer.main(**kwargs)
+        if all(p.get("oobb_type","").startswith("drawer_") for p in definitions):
+            return
     make_scad(**kwargs)
 
 def make_scad(**kwargs):
@@ -58,6 +66,8 @@ def get_parts(kwargs, oomp_mode):
 
         oobb_details = loaded_part.get("oobb_details")
         if not isinstance(oobb_details, dict):
+            continue
+        if oobb_details.get("oobb_type","").startswith("drawer_"):
             continue
 
         if not working_cad.enabled(oobb_details, "scad"):

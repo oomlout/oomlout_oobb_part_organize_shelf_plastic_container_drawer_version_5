@@ -18,10 +18,9 @@ def main(**kwargs):
             if key in part:
                 part[group] = deepcopy(records[part[key]][group])
         if part.get("oobb_type") == "drawer_cabinet":
-            for key, side in (("runner_source", "left"), ("opposite_source", "right")):
-                rail = records[part[key]]
-                if rail["hand"] != side:
-                    raise ValueError(f"Wrong hand for {key}")
-                part[side + "_holes_mm"] = rail["hole_centres_from_front_mm"]
+            for side,key in (("left","runner_source"),("right","right_source")):
+                record = records[part[key]]
+                if record["hand"]!=side:
+                    raise ValueError("Check the runner hand")
+                part[side+"_holes_mm"] = record["hole_centres_from_front_mm"]
             part["layout"] = layout(**part)
-

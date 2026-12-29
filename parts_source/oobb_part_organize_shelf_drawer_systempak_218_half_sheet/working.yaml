@@ -1,168 +1,685 @@
-build_note: Dry-fit an actual lidded container, verify both diagonals, MDF edge screw
-  holding, bracing and anchorage. No load rating or tested print profile.
-container: &id001
-  across_mm: 190
+assembly_steps: &id001
+- action: test
+  text: Check the lip on two test pieces. Clamp the width gauge to the bottom of a
+    loose upright as a ledge.
+- action: first
+  text: Hook the gauge over the front. Fit the left runner flush at the front of U01,
+    stop at the rear. Seat both screws in their countersinks.
+- action: repeat
+  text: Remove the ledge. Rest the gauge on the last rail and repeat up each working
+    face. Use the matching hand on each side of the bay. Check the drill chart.
+- action: frame
+  text: Enclose U01 and U05 between C01 and C02. Square the frame. Fit corners front
+    and rear with flat Confirmat adapters, screws and caps.
+- action: divider
+  text: Slide U02 in from the front. Space it from U01 with both gauges. Remove them
+    and fit four tees with their fixings.
+  upright: U02
+- action: divider
+  text: Slide U03 in from the front. Space it from U02 with both gauges. Remove them
+    and fit four tees with their fixings.
+  upright: U03
+- action: divider
+  text: Slide U04 in from the front. Space it from U03 with both gauges. Remove them
+    and fit four tees with their fixings.
+  upright: U04
+- action: load
+  text: Brace the frame and secure against tipping before loading. Check one tub with
+    the tab forward, then fill the bays. Support each tub during withdrawal.
+build_note: Check the intact tab, neck, lip and loaded slide. Verify actual MDF, edge
+  fastenings, bracing and wall restraint. No load rating or tested print profile.
+container: &id002
+  across_mm: 125
   capacity_ml: 2200
-  deep_mm: 125
-  estimated_foot_inset_mm: 10
-  evidence: The supplied OOMP systempak_model.json and supplier size use 134 mm vertically.
-    Local SCAD estimates the taper, tab and lid. The long edge faces forward.
+  deep_mm: 195
+  depth_evidence: User reports 195 mm. The OOMP lid reference is 190 mm deep. Extend
+    the body and lid by the difference for the fit check, preserving the reference
+    wall, collar and end profiles. Seat the rear body below its rim at the stop. The
+    lid reaches the back and front MDF edges. The corner profile and taper are estimates.
+    Check with one real lidded pot before batch printing.
+  evidence: Short end and intact tamper tab face forward. Long side lips carry the
+    tub. SKU 218 supplier listing and OOMP model use 134 mm vertically.
   high_mm: 134
+  lip_bearing_width_mm: 123.7
+  lip_height_mm: 123.3
   listing: https://systempak.net/product/2200ml-rectangular-tamper-evident-containers-and-lids/
+  material: Clear polypropylene tub and lid
+  neck_width_mm: 114.3
+  profile_note: OOMP estimates a 125 mm wide body, 132 mm rim, 8.7 mm collar, 0.65
+    mm underside inset and 5.35 mm neck inset each side. The 218C PDF confirms the
+    envelope only, calls its photo approximate and lists 1300 ml in conflict with
+    the 2200 ml listing. Measure the actual moulding.
+  reference_depth_mm: 190
   sku: '218'
   source: https://github.com/oomlout/oomp_packaging_version_5/tree/4b4921a7bb42cd18f77734df0e49eff0766c1824/parts/packaging_takeaway_container_rectangle_2200_ml_capacity_190_mm_width_125_mm_height_134_mm_depth_tamper_evident_systempak_218
-gauge: &id002
-  evidence: Four mm per side around the 190 mm lid. The tips also act as the bottom
-    stops in the height gauge.
-  extension_mm: 20
+  tab_removed: false
+  technical_sheet: https://systempak.net/wp-content/uploads/2025/02/TDS-218-2200ML.pdf
+gauge: &id003
+  corner_radius_mm: 4
+  evidence: 605 mm cap minus five 18 mm uprights divided by four. Print at full size
+    and measure against the cut panels.
   material: PLA or PETG
   quantity: 2
   rim_mm: 6
-  span_mm: 198
+  span_mm: 128.75
   thickness_mm: 8
-  tongue_mm: 16
   width_mm: 32
+  window_radius_mm: 6
 gauge_source: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
-hardware: &id003
-  bore_mm: 6.6
-  cap: oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_m6
+hardware: &id004
+  bore_mm: 7.6
+  cap: oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat
   cap_diameter_mm: 14
-  cap_height_mm: 5.2
+  cap_fit_taper_mm: 0.075
+  cap_height_mm: 3.6
+  cap_roof_mm: 1
   channel_mm: 18.2
-  corner: oobb_part_organize_shelf_bracket_corner_l_18_mm_stock_m6_19_mm_depth
-  cosmetic_source: https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/a0496896ebda6a2dbbd020133e179c3aa012e6b3
-  cross: oobb_part_organize_shelf_bracket_cross_18_mm_stock_m6_19_mm_depth
-  evidence: Full channels front and rear. Cross only at a four-way node. No intermediate
-    shelf crosses these uprights. Use the cosmetic inserts for wood screws.
+  corner: oobb_part_organize_shelf_bracket_corner_l_18_mm_stock_confirmat_m7_19_mm_depth
+  cosmetic_source: https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/0a796c099cbdbc52c32564ef57ad13948472860a
+  countersink_deg: 120
+  cross: oobb_part_organize_shelf_bracket_cross_18_mm_stock_confirmat_m7_19_mm_depth
+  evidence: Full-grip 18 mm standard short brackets from the local shelf repo's Confirmat
+    library (config/brackets/stock.yaml, local additions after 4c70880). The 7.6 mm
+    holes retain the 15 mm offsets. No four-way joint in this build. Use the cosmetic
+    repo's flat M7 Confirmat adapter against the outer face of each bracket, then
+    the screw and matching push-on cap. The cap taper is an intentional interference
+    fit. The 50 mm example comes from the adapter usage record. Confirm the pilot,
+    actual screw length, head seating, cap retention and MDF edge joint on scrap.
+    Source STL snapshots in source_file/hardware are pinned below for offline builds.
+  fastener: M7 Confirmat
   grip_mm: 15
+  hex_key_mm: 4
   offset_mm: 15
   plate_mm: 4
-  screw_length_mm: 25
-  seat: oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_7_2_mm_depth_to_m6
-  seat_height_mm: 4.2
-  source: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5/tree/4c70880a7eb8e290c12dce9fbc5447d5e4dcb6a8
-  tee: oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_m6_19_mm_depth
+  screw: hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m7_diameter_50_mm_length
+  screw_diameter_mm: 7
+  screw_head_mm: 10
+  screw_length_mm: 50
+  screw_rim_mm: 0.6
+  screw_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/7df478f50cf92084d5dbda9fcf0860dd3f27233a
+  seat: oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat
+  seat_bore_mm: 7.4
+  seat_diameter_mm: 12
+  seat_height_mm: 2.6
+  seat_mouth_depth_mm: 0.8
+  seat_mouth_mm: 10.4
+  source: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5
+  source_sha256:
+    cap: 51fb0326408e25d4d25177048ff6526aca9074039e1066abc1a17f8f855a47cd
+    corner: a76a0cd1567dad85ae087ec93555bc196131637f53e820d643ad8d8096891f72
+    cross: f0394f976abea19cc0bb07be941298720b072233b22cb79a01b29509d4959e6a
+    screw: e77b4962b4530ecc2ed501878bce97e5176603c6c47589ab1bda537840441738
+    seat: 9c1c0bf4410da4f77d22e27e98234836f9979ed91eb710b3cc84f03154e9c573
+    tee: ffa56374b21d502b7da1ddd6a29fb25e919a98caacd7ad68d04f5fb5528fd16a
+  tee: oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_19_mm_depth
   wall_mm: 1.5
-jig: &id004
-  evidence: Both faces index on the front edge. Use the upper slot pair first, then
-    remove both keys and use the full span.
+jig: &id005
+  corner_radius_mm: 4
+  evidence: Print flat with fence upwards. Press the raised face against the board.
+    Turn end for end on opposite faces. Full straight contact between the corner radii
+    sets the clear gap. The nose remains square at the runner datum.
   fence_mm: 5
-  first_gap_mm: 18
+  fence_radius_mm: 2
   front_lip_mm: 7
-  key_centres_mm:
-  - 24
-  - 88
-  key_slack_mm: 0.4
   material: PLA or PETG
   nose_mm: 6
-  pitch_mm: 148
+  pitch_evidence: Spread six rows over the 914.5 mm uprights with one gauge for the
+    first and repeated runners. Equal end gaps give (914.5 + 2 × 123.3 - 134) / 7,
+    rounded to 0.1 mm. The 136.7 mm gauge span plus 10 mm runner gives 12.7 mm between
+    134 mm pots. Bottom gap 23.4 mm, top 23.6 mm.
+  pitch_mm: 146.7
   quantity: 1
-  reach_mm: 112
+  reach_mm: 175
   rim_mm: 10
   web_mm: 6
+  window_radius_mm: 9
 jig_source: oobb_part_organize_shelf_drawer_systempak_218_height_spacer
-layout: &id005
-  bays: 5
+layout: &id006
+  bays: 4
   bearing_mm:
-  - 28
-  - 176
-  - 324
-  - 472
-  - 620
-  - 768
-  - 916
-  - 1064
-  capacity: 40
+  - 146.7
+  - 293.4
+  - 440.1
+  - 586.8
+  - 733.5
+  - 880.2
+  capacity: 24
   centres_mm:
   - 9.0
-  - 225.0
-  - 441.0
-  - 657.0
-  - 873.0
-  - 1089.0
-  feasible_patterns: 112
-  height_mm: 1252
-  length_mm: 1220
-  rows: 8
-  strips:
-  - C
-  - C
-  - U
-  - U
-  - U
-  - U
-  - U
-  - U
-  upright_mm: 1216
-  width_mm: 1098
-  width_stock_mm: 1218.4
-  yield_percent: 95.15
-left_holes_mm: &id006
-- 28
-- 103
+  - 155.75
+  - 302.5
+  - 449.25
+  - 596.0
+  depth_mm: 195
+  finish_mm: {}
+  height_mm: 950.5
+  length_mm: 2440
+  offcut:
+  - datum: left
+    divide_mm: 2440
+    first: K01-01
+    first_mm: 605
+    first_next_step: null
+    kerf_mm: 3
+    operation: Wide offcut
+    other_mm: 230
+    remainder_mm: 1832
+    second: KR01
+    second_next_step: 17
+    setting_mm: 605
+    sheet: S01
+    source: K01
+    source_h_mm: 230
+    source_w_mm: 2440
+    span_mm: 230
+    station: Workshop
+    step: 16
+    stock_mm: 18
+  - datum: left
+    divide_mm: 1832
+    first: K01-02
+    first_mm: 605
+    first_next_step: null
+    kerf_mm: 3
+    operation: Wide offcut
+    other_mm: 230
+    remainder_mm: 1224
+    second: KR02
+    second_next_step: 18
+    setting_mm: 605
+    sheet: S01
+    source: KR01
+    source_h_mm: 230
+    source_w_mm: 1832
+    span_mm: 230
+    station: Workshop
+    step: 17
+    stock_mm: 18
+  - datum: left
+    divide_mm: 1224
+    first: K01-03
+    first_mm: 605
+    first_next_step: null
+    kerf_mm: 3
+    operation: Wide offcut
+    other_mm: 230
+    remainder_mm: 616
+    second: KR03
+    second_next_step: 19
+    setting_mm: 605
+    sheet: S01
+    source: KR02
+    source_h_mm: 230
+    source_w_mm: 1224
+    span_mm: 230
+    station: Workshop
+    step: 18
+    stock_mm: 18
+  - datum: left
+    divide_mm: 616
+    first: K01-04
+    first_mm: 605
+    first_next_step: null
+    kerf_mm: 3
+    operation: Wide offcut
+    other_mm: 230
+    remainder_mm: 8
+    second: W01
+    second_next_step: null
+    setting_mm: 605
+    sheet: S01
+    source: KR03
+    source_h_mm: 230
+    source_w_mm: 616
+    span_mm: 230
+    station: Workshop
+    step: 19
+    stock_mm: 18
+  rows: 6
+  saw:
+  - datum: bottom
+    divide_mm: 1220
+    first: R01
+    first_mm: 195
+    first_next_step: 8
+    kerf_mm: 3
+    operation: Long rip
+    other_mm: 2440
+    remainder_mm: 1022
+    second: R06
+    second_next_step: 2
+    setting_mm: 195
+    sheet: S01
+    source: S01
+    source_h_mm: 1220
+    source_w_mm: 2440
+    span_mm: 2440
+    station: B&Q
+    step: 1
+    stock_mm: 18
+  - datum: bottom
+    divide_mm: 1022
+    first: R02
+    first_mm: 195
+    first_next_step: 10
+    kerf_mm: 3
+    operation: Long rip
+    other_mm: 2440
+    remainder_mm: 824
+    second: R07
+    second_next_step: 3
+    setting_mm: 195
+    sheet: S01
+    source: R06
+    source_h_mm: 1022
+    source_w_mm: 2440
+    span_mm: 2440
+    station: B&Q
+    step: 2
+    stock_mm: 18
+  - datum: bottom
+    divide_mm: 824
+    first: R03
+    first_mm: 195
+    first_next_step: 12
+    kerf_mm: 3
+    operation: Long rip
+    other_mm: 2440
+    remainder_mm: 626
+    second: R08
+    second_next_step: 4
+    setting_mm: 195
+    sheet: S01
+    source: R07
+    source_h_mm: 824
+    source_w_mm: 2440
+    span_mm: 2440
+    station: B&Q
+    step: 3
+    stock_mm: 18
+  - datum: bottom
+    divide_mm: 626
+    first: R04
+    first_mm: 195
+    first_next_step: 14
+    kerf_mm: 3
+    operation: Long rip
+    other_mm: 2440
+    remainder_mm: 428
+    second: R09
+    second_next_step: 5
+    setting_mm: 195
+    sheet: S01
+    source: R08
+    source_h_mm: 626
+    source_w_mm: 2440
+    span_mm: 2440
+    station: B&Q
+    step: 4
+    stock_mm: 18
+  - datum: bottom
+    divide_mm: 428
+    first: R05
+    first_mm: 195
+    first_next_step: 6
+    kerf_mm: 3
+    operation: Long rip
+    other_mm: 2440
+    remainder_mm: 230
+    second: K01
+    second_next_step: null
+    setting_mm: 195
+    sheet: S01
+    source: R09
+    source_h_mm: 428
+    source_w_mm: 2440
+    span_mm: 2440
+    station: B&Q
+    step: 5
+    stock_mm: 18
+  - datum: left
+    divide_mm: 2440
+    first: A-U05
+    first_mm: 914.5
+    first_next_step: null
+    kerf_mm: 3
+    operation: Crosscut
+    other_mm: 195
+    remainder_mm: 1522.5
+    second: R14
+    second_next_step: 7
+    setting_mm: 914.5
+    sheet: S01
+    source: R05
+    source_h_mm: 195
+    source_w_mm: 2440
+    span_mm: 195
+    station: B&Q
+    step: 6
+    stock_mm: 18
+  - datum: left
+    divide_mm: 1522.5
+    first: B-U05
+    first_mm: 914.5
+    first_next_step: null
+    kerf_mm: 3
+    operation: Crosscut
+    other_mm: 195
+    remainder_mm: 605.0
+    second: K02
+    second_next_step: null
+    setting_mm: 914.5
+    sheet: S01
+    source: R14
+    source_h_mm: 195
+    source_w_mm: 1522.5
+    span_mm: 195
+    station: B&Q
+    step: 7
+    stock_mm: 18
+  - datum: left
+    divide_mm: 2440
+    first: A-U01
+    first_mm: 914.5
+    first_next_step: null
+    kerf_mm: 3
+    operation: Crosscut
+    other_mm: 195
+    remainder_mm: 1522.5
+    second: R10
+    second_next_step: 9
+    setting_mm: 914.5
+    sheet: S01
+    source: R01
+    source_h_mm: 195
+    source_w_mm: 2440
+    span_mm: 195
+    station: B&Q
+    step: 8
+    stock_mm: 18
+  - datum: left
+    divide_mm: 1522.5
+    first: B-U01
+    first_mm: 914.5
+    first_next_step: null
+    kerf_mm: 3
+    operation: Crosscut
+    other_mm: 195
+    remainder_mm: 605.0
+    second: A-C01
+    second_next_step: null
+    setting_mm: 914.5
+    sheet: S01
+    source: R10
+    source_h_mm: 195
+    source_w_mm: 1522.5
+    span_mm: 195
+    station: B&Q
+    step: 9
+    stock_mm: 18
+  - datum: left
+    divide_mm: 2440
+    first: A-U02
+    first_mm: 914.5
+    first_next_step: null
+    kerf_mm: 3
+    operation: Crosscut
+    other_mm: 195
+    remainder_mm: 1522.5
+    second: R11
+    second_next_step: 11
+    setting_mm: 914.5
+    sheet: S01
+    source: R02
+    source_h_mm: 195
+    source_w_mm: 2440
+    span_mm: 195
+    station: B&Q
+    step: 10
+    stock_mm: 18
+  - datum: left
+    divide_mm: 1522.5
+    first: B-U02
+    first_mm: 914.5
+    first_next_step: null
+    kerf_mm: 3
+    operation: Crosscut
+    other_mm: 195
+    remainder_mm: 605.0
+    second: A-C02
+    second_next_step: null
+    setting_mm: 914.5
+    sheet: S01
+    source: R11
+    source_h_mm: 195
+    source_w_mm: 1522.5
+    span_mm: 195
+    station: B&Q
+    step: 11
+    stock_mm: 18
+  - datum: left
+    divide_mm: 2440
+    first: A-U03
+    first_mm: 914.5
+    first_next_step: null
+    kerf_mm: 3
+    operation: Crosscut
+    other_mm: 195
+    remainder_mm: 1522.5
+    second: R12
+    second_next_step: 13
+    setting_mm: 914.5
+    sheet: S01
+    source: R03
+    source_h_mm: 195
+    source_w_mm: 2440
+    span_mm: 195
+    station: B&Q
+    step: 12
+    stock_mm: 18
+  - datum: left
+    divide_mm: 1522.5
+    first: B-U03
+    first_mm: 914.5
+    first_next_step: null
+    kerf_mm: 3
+    operation: Crosscut
+    other_mm: 195
+    remainder_mm: 605.0
+    second: B-C01
+    second_next_step: null
+    setting_mm: 914.5
+    sheet: S01
+    source: R12
+    source_h_mm: 195
+    source_w_mm: 1522.5
+    span_mm: 195
+    station: B&Q
+    step: 13
+    stock_mm: 18
+  - datum: left
+    divide_mm: 2440
+    first: A-U04
+    first_mm: 914.5
+    first_next_step: null
+    kerf_mm: 3
+    operation: Crosscut
+    other_mm: 195
+    remainder_mm: 1522.5
+    second: R13
+    second_next_step: 15
+    setting_mm: 914.5
+    sheet: S01
+    source: R04
+    source_h_mm: 195
+    source_w_mm: 2440
+    span_mm: 195
+    station: B&Q
+    step: 14
+    stock_mm: 18
+  - datum: left
+    divide_mm: 1522.5
+    first: B-U04
+    first_mm: 914.5
+    first_next_step: null
+    kerf_mm: 3
+    operation: Crosscut
+    other_mm: 195
+    remainder_mm: 605.0
+    second: B-C02
+    second_next_step: null
+    setting_mm: 914.5
+    sheet: S01
+    source: R13
+    source_h_mm: 195
+    source_w_mm: 1522.5
+    span_mm: 195
+    station: B&Q
+    step: 15
+    stock_mm: 18
+  sets: &id008
+  - A
+  - B
+  upright_mm: 914.5
+  width_mm: 605
+  width_stock_mm: 1220
+  yield_percent: 94.46
+left_holes_mm: &id007
+- 30
+- 150
 oobb_details:
-  build_note: Dry-fit an actual lidded container, verify both diagonals, MDF edge
-    screw holding, bracing and anchorage. No load rating or tested print profile.
-  container: *id001
-  gauge: *id002
+  assembly_steps: *id001
+  build_note: Check the intact tab, neck, lip and loaded slide. Verify actual MDF,
+    edge fastenings, bracing and wall restraint. No load rating or tested print profile.
+  container: *id002
+  gauge: *id003
   gauge_source: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
-  hardware: *id003
-  jig: *id004
+  hardware: *id004
+  jig: *id005
   jig_source: oobb_part_organize_shelf_drawer_systempak_218_height_spacer
-  layout: *id005
-  left_holes_mm: *id006
+  layout: *id006
+  left_holes_mm: *id007
   oobb_type: drawer_cabinet
-  opposite_source: oobb_part_organize_shelf_drawer_systempak_218_runner_right
-  right_holes_mm: &id007
-  - 43
-  - 118
+  printing: &id009
+    evidence: OOBB base P1S profile. Black PETG for rails and fit samples, teal PLA
+      brackets, sunflower PLA gauges, M7 Confirmat adapters and caps. Print in supplied
+      orientation. Verify lip fit, material creep and the flat gauge and raised fence
+      before production.
+    gap_mm: 4
+    include_fit_samples: true
+    pairs_per_plate: 4
+    printer: Bambu Lab P1S 0.4 nozzle
+    rail_zone_mm:
+    - 220
+    - 220
+    slots:
+      brackets: 2
+      cosmetics: 3
+      gauges: 3
+      rails: 4
+    template: source_file/print_profiles/default.3mf
+    usable_mm:
+    - 240
+    - 222
+  project_url: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_plastic_container_drawer_version_5
+  right_holes_mm: &id010
+  - 45
+  - 165
+  right_source: oobb_part_organize_shelf_drawer_systempak_218_runner_right
   run_scad: true
   run_solidcraft: false
-  runner: &id008
+  runner: &id011
     bore_mm: 3.5
-    evidence: Base support avoids depending on the estimated collar. Screw positions
-      are staggered across each divider on 75 mm centres.
-    front_mm: 4
+    corner_radius_mm: 2
+    evidence: The 195 mm lid overhangs the estimated rear body wall by 0.5 mm plus
+      a 5.7 mm shoulder inset at 0.75 mm below the bearing. The stop reaches past
+      the rear corner radius to the straight wall. Its upper contact edge stays square.
+      Confirm closure on a real 218. The two holes are eight 15 mm OOBB intervals
+      apart, offset 15 mm from the right runner.
+    front_mm: 0
     head_max_mm: 7.4
     height_mm: 10
+    hole_axis_mm: 5
     included_angle_deg: 90
     material: PETG, prototype
-    projection_mm: 23
-    screw_length_mm: 35
+    projection_mm: 6.375
+    sample_length_mm: 34
+    screw_length_mm: 20
     screw_mm: 3.5
     sink_mm: 7.8
     stock_mm: 18
-    stop_face_mm: 126
-    stop_rise_mm: 15
+    stop_drop_mm: 0.75
+    stop_face_mm: 188.8
+    stop_projection_mm: 22
+    stop_radius_mm: 1.5
     stop_thickness_mm: 6
   runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
-  sheet_fraction: 0.5
-  stock: &id009
-    depth_mm: 149
-    edge_allowance_mm: 0
-    evidence: User specified 18 mm MDF. Half is one equal crosscut including kerf.
-      Square factory edges assumed. Confirm actual saw and stock.
-    kerf_mm: 3.2
+  saw_guide: &id012
+    finishing_station: Workshop
+    note: Rip the five long strips first. Then crosscut each twice at the upright
+      setting. The 605 mm remainders are finished panels. Keep K02 as a spare. Set
+      the workshop saw to 605 mm for cuts 16 to 19 on the wide K01 offcut only.
+    panel_roles:
+      C01: Bottom
+      C02: Top
+    reference: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5/blob/4c70880a7eb8e290c12dce9fbc5447d5e4dcb6a8/working_cutting_pdf.py
+    sets: *id008
+    sheet: S01
+    store: B&Q
+    wide_offcut:
+      evidence: Divide the 2440 × 230 mm offcut into four equal pieces. The largest
+        5 mm setting that fits is 605 mm. Use four cuts at 3 mm kerf and leave 8 mm
+        waste. K02 is the separate spare.
+      quantity: 4
+      source: K01
+  sheet_fraction: 1
+  stock: &id013
+    anchorage_reference: https://professionals.lincolnshire.gov.uk/downloads/file/1071/hsb152-fitted-fixed-and-fastened
+    approved_strip_mm: 195
+    cap_mm: 605
+    depth_mm: 195
+    evidence: The published B&Q minimum remains 500 × 230 mm. The builder confirmed
+      195 mm strips locally. Cut five full-length strips first, then crosscut two
+      uprights per strip. Each strip yields two 914.5 mm uprights and an exact 605
+      mm remainder with two 3 mm kerfs. The builder selected half-millimetre uprights
+      for this exact fit. Verify actual length and kerf. Use four remainders for two
+      tops and two bottoms. Save the fifth as K02. Divide the 230 mm wide offcut into
+      four equal workshop pieces.
+    kerf_mm: 3
     material: MDF
+    max_panel_mm:
+    - 3300
+    - 2160
+    - 80
+    min_bracket_gap_mm: 3
+    min_panel_mm:
+    - 500
+    - 230
+    preferred_increment_mm: 5
     sheet_mm:
     - 1220
     - 2440
-    top_gap_mm: 18
+    source: https://www.diy.com/services/timber-cutting
+    upright_increment_mm: 0.5
+    upright_mm: 914.5
   taxonomy_1: oobb
   taxonomy_2: part
   taxonomy_3: organize_shelf_drawer
   taxonomy_4: systempak_218
   taxonomy_5: half_sheet
-  title: Half sheet cabinet
+  title: Half-height cabinet
 oobb_type: drawer_cabinet
-opposite_source: oobb_part_organize_shelf_drawer_systempak_218_runner_right
-right_holes_mm: *id007
+printing: *id009
+project_url: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_plastic_container_drawer_version_5
+right_holes_mm: *id010
+right_source: oobb_part_organize_shelf_drawer_systempak_218_runner_right
 run_scad: true
 run_solidcraft: false
-runner: *id008
+runner: *id011
 runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
-sheet_fraction: 0.5
-stock: *id009
+saw_guide: *id012
+sheet_fraction: 1
+stock: *id013
 taxonomy_1: oobb
 taxonomy_10: ''
 taxonomy_11: ''
@@ -178,4 +695,4 @@ taxonomy_6: ''
 taxonomy_7: ''
 taxonomy_8: ''
 taxonomy_9: ''
-title: Half sheet cabinet
+title: Half-height cabinet

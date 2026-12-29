@@ -1,194 +1,74 @@
-# Set a project title and purpose. With featured left null, the first built full ID is used.
-# Optional photo keys are alt, image, original. Scene keys are alt, image, file, caption.
-# Paths here start at the repository root. Use {id} for the featured ID.
 project:
-  # Set guide_site to the HTTPS Pages URL after publishing standalone HTML guides.
+  title: SystemPAK 218 drawer shelf
+  featured: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
   guide_site: null
-  title: OOMP parts catalogue
-  featured: null
-  purpose: Browse each design for its available drawings, models and print files. Open its AI notes for editable
-    inputs and regeneration steps.
+  purpose: One full sheet of MDF makes two identical half-height cabinets for clear 2.2 litre tubs. Each tub slides in short end first and hangs from its long side lips. Print the fit samples and try one real tub before cutting the frame.
   photo: null
-  scene: null
-  check: ''
+  scene:
+    image: showcase/in-use.jpg
+    file: showcase/workshop.blend
+    alt: Half-height shelf with clear drawers and two tubs pulled forward
+    caption: Blender view of the installed runners and full-grip brackets. The clear tubs use the estimated OOMP moulding. Empty bays expose the runners.
+  check: Confirm the actual lip profile and screw fit. Brace the frame and secure it against tipping before loading.
   links:
-    - label: Recommended print profile
-      path: parts/{id}/recommended.3mf
-      optional: true
-    - label: Standard 3MF
-      path: parts/{id}/working.3mf
-      optional: true
-    - label: Native STL
-      path: parts/{id}/3dpr_solidcraft.stl
-      optional: true
-    - label: Nominal STEP
-      path: parts/{id}/true.step
-      optional: true
-    - label: Offline guide
-      path: parts/{id}/assembly/assembly_instructions.html
-      optional: true
-    - label: Offline guide
-      path: parts/{id}/assembly_instructions.html
-      optional: true
-    - label: AI guide
-      path: README_AI.md
-    - label: Add a part
-      path: config/part_details/README.md
-    - label: Local catalogue
-      path: webserver/README.md
+    - {label: Cut sheet (PDF), path: 'parts/{id}/cutting.pdf'}
+    - {label: Cut list (CSV), path: 'parts/{id}/cut_list.csv'}
+    - {label: Full assembly guide (PDF), path: 'parts/{id}/assembly_instructions.pdf'}
+    - {label: One shelf (3MF), path: 'parts/{id}/working.3mf'}
+    - {label: Print plates, path: 'parts/{id}/plates.yaml'}
+    - {label: Panel labels, path: 'parts/{id}/labels.pdf'}
+    - {label: Loaded front view, path: showcase/spacing.jpg}
+    - {label: Offline assembly guide (HTML), path: 'parts/{id}/assembly_instructions.html'}
+    - {label: Saw order, path: 'parts/{id}/saw.csv'}
+    - {label: Bill of materials, path: 'parts/{id}/bom.csv'}
+    - {label: Rebuild, path: README_AI.md}
   credits: []
-  notice: Made largely by AI. Check dimensions and materials before fabrication.
-
-# Part and AI links start at parts/<full-id>/. Optional files appear when present.
+  notice: AI-generated design and renders. Physical fit and load capacity are unverified.
 part:
   links:
-    - label: Recommended print profile
-      path: recommended.3mf
-      optional: true
-    - label: Standard 3MF
-      path: working.3mf
-      optional: true
-    - label: Nominal STEP
-      path: true.step
-      optional: true
-    - label: Hole coordinates
-      path: holes.csv
-      optional: true
-    - label: Offline assembly guide (HTML)
-      path: assembly_instructions.html
-      optional: true
-    - label: Full assembly guide (PDF)
-      path: assembly_instructions.pdf
-      optional: true
-    - label: Offline assembly guide (HTML)
-      path: assembly/assembly_instructions.html
-      optional: true
-    - label: Full assembly guide (PDF)
-      path: assembly/assembly_instructions.pdf
-      optional: true
-    - label: Cut sheet (PDF)
-      path: cutting.pdf
-      optional: true
-    - label: Cut list (CSV)
-      path: cut_list.csv
-      optional: true
-    - label: Native STL
-      path: 3dpr_solidcraft.stl
-      optional: true
-    - label: Print layout
-      path: 3dpr.stl
-      optional: true
-    - label: Laser outline
-      path: laser_flat.dxf
-      optional: true
-  uses:
-    plate: Use a flat plate as a mounting face or a deck in a spaced frame.
-    strip: Use a single row of holes to join two points or brace a corner.
-    disc: Use the centre hole to locate the disc on a bolt.
-
+    - {label: Print STL, path: 3dpr.stl, optional: true}
+    - {label: OpenSCAD, path: 3dpr.scad, optional: true}
+    - {label: Cut sheet (PDF), path: cutting.pdf, optional: true}
+    - {label: Cut list (CSV), path: cut_list.csv, optional: true}
+    - {label: Full assembly guide (PDF), path: assembly_instructions.pdf, optional: true}
+    - {label: One shelf (3MF), path: working.3mf, optional: true}
+    - {label: Print plates, path: plates.yaml, optional: true}
+    - {label: Panel labels, path: labels.pdf, optional: true}
+    - {label: Offline assembly guide (HTML), path: assembly_instructions.html, optional: true}
+    - {label: Saw order, path: saw.csv, optional: true}
+    - {label: Bill of materials, path: bom.csv, optional: true}
+    - {label: Runner holes, path: holes.csv, optional: true}
+    - {label: Bracket centres, path: brackets.csv, optional: true}
+    - {label: Installed assembly, path: assembly.scad, optional: true}
 ai:
-  edit: Edit the matching full-ID record under `config/part_details/`. Keep evidence, units and assumptions with
-    the source values.
-  verify: Compare the selected design against its reference dimensions. Record outstanding fit checks in the source
-    definition.
+  edit: Edit the matching full-ID record under `config/part_details/`. Keep evidence, units and assumptions with the source values.
+  verify: Compare the selected design against its reference dimensions. Record outstanding fit checks in the source definition.
   source: |-
-    After changing the source, run `python working_oomp_populate.py` and inspect `parts_source/{id}/working.yaml`. Run `python working_oomp.py` to materialise the record. For SolidCraft projects using the shared SCAD recipe, rebuild the native files with `python working_solidcraft.py --filter {id} --headless --recipe-source working_scad --modes true 3dpr --stl --extras`. The filter matches ID substrings. Use the project build to refresh printer projects and documentation.
-
-    ### Check this export
-
-    Run from the repository root with Python 3.12 and PyYAML. This checks recorded printer project and source mesh hashes when a plate manifest is present. A matching hash confirms file identity. Check the sliced layers and physical fit separately.
-
-    ```python
-    from hashlib import sha256
-    import json
-    from pathlib import Path
-    import yaml
-
-    part = Path("parts") / "{id}"
-    assert (part / "working.yaml").is_file(), part
-    for mode in ("true", "3dpr"):
-        report = part / f"{mode}_solidcraft_measurements.json"
-        if report.is_file():
-            mesh = json.loads(report.read_bytes())["stl_export"]["final_mesh"]
-            assert mesh["watertight"] and mesh["positive_volume"], report
-            print(mode, mesh["bounds_mm"], mesh["solid_count"])
-
-    manifest = part / "plates.yaml"
-    if manifest.is_file():
-        jobs = yaml.safe_load(manifest.read_bytes())["files"]
-        assert jobs, manifest
-        for job in jobs:
-            project = part / job["file"]
-            assert sha256(project.read_bytes()).hexdigest() == job["sha256"], project
-            assert job["plates"], project
-            for plate in job["plates"]:
-                assert plate["source_stls"], project
-                for file, digest in zip(plate["source_stls"], plate["source_sha256"], strict=True):
-                    assert sha256(Path(file).read_bytes()).hexdigest() == digest, file
-            print("Checked", project)
-    else:
-        print("No printer project manifest for", part.name)
-    ```
+    Run `python working_oomp_populate.py` to resolve shared dimensions into `parts_source/{id}/working.yaml`. Check the `oobb_details` mapping, then run `python working_oomp.py` and `python action_make_all.py`. The project uses OOBB and OpenSCAD. Print the individual STLs in the exported orientations. Regenerate and validate the P1S plates in Bambu Studio with `python working_3mf.py --slice`. Check the file digest and slice results in `plates.yaml`. Physical print tests remain open.
   instructions:
-    scad: For a geometry comparison, run from the repository root with Python 3.12 and OpenSCAD on PATH. The output goes to `build/recreate/`
-      under this ID. Use the native print mesh for production when supplied. Use the source workflow below after changing parameters.
-    assembly: This is an assembled view. Use the separate cutting and bracket files for fabrication.
-    record: This design has no published print-layout SCAD. Inspect its exact input record with Python and PyYAML
-      before choosing a CAD route.
+    scad: Run this geometry check at the repository root with OpenSCAD on PATH.
+    record: Inspect the resolved cabinet, its measured clearances and its bill of materials from the repository root.
+    assembly: Use F5 in OpenSCAD to preview the assembly with sibling folders present.
   links:
-    - label: Recommended print profile
-      path: recommended.3mf
-      optional: true
-    - label: Standard 3MF
-      path: working.3mf
-      optional: true
-    - label: Nominal STEP
-      path: true.step
-      optional: true
-    - label: Hole coordinates
-      path: holes.csv
-      optional: true
-    - label: Print STEP
-      path: 3dpr.step
-      optional: true
-    - label: SolidCraft print model
-      path: 3dpr.solidcraft
-      optional: true
-    - label: Print measurements
-      path: 3dpr_solidcraft_measurements.json
-      optional: true
-    - label: Nominal measurements
-      path: true_solidcraft_measurements.json
-      optional: true
-    - label: Laser outline
-      path: laser_flat.dxf
-      optional: true
-    - label: Layout SCAD
-      path: 3dpr.scad
-      optional: true
-    - label: Layout STL
-      path: 3dpr.stl
-      optional: true
-    - label: Native print mesh
-      path: 3dpr_solidcraft.stl
-      optional: true
-    - label: Plate assignments
-      path: plates.yaml
-      optional: true
-    - label: Fit checks
-      path: checks.json
-      optional: true
-    - label: Cut sheet
-      path: cutting.pdf
-      optional: true
-    - label: Assembly PDF
-      path: assembly/assembly_instructions.pdf
-      optional: true
-
-# Replace {} with a mapping keyed by full ID for project-specific notes.
-#   example_id:
-#     use: Explain what fits here.
-#     check: Describe a measurable check.
-#     links:
-#       - {label: Drawing, path: drawing.pdf}
-overrides: {}
+    - {label: Mesh and fit checks, path: checks.json}
+    - {label: SCAD, path: 3dpr.scad, optional: true}
+    - {label: Assembly, path: assembly.scad, optional: true}
+overrides:
+  oobb_part_organize_shelf_drawer_systempak_218_half_sheet:
+    use: The two caps enclose five identical uprights. Install the rails on loose boards and then use the two width gauges to place each divider.
+    check: The saw order covers two sets. Use four finished ends for two tops and two bottoms. Divide the wide K01 offcut into four equal pieces. Keep K02 as a spare.
+  oobb_part_organize_shelf_drawer_systempak_218_height_spacer:
+    use: Print flat with the fence up. Place the raised face against the board and turn end for end on the opposite face. Clamp a width gauge at the bottom as a ledge. Place the first runner on the upper arm and register its nose against the front fence. Move up one rail at a time.
+    check: Check the long arms for bowing and compare the screw heights with the schedule.
+  oobb_part_organize_shelf_drawer_systempak_218_width_spacer:
+    use: Print two flat. After making the outer rectangle, rest one gauge low and the other high on the rails, between bare board faces. Clamp square, pull the gauges forwards and seat the full-grip T brackets.
+    check: Measure the finished spans after cooling.
+  oobb_part_organize_shelf_drawer_systempak_218_lip_test:
+    use: Print two samples. Mount on parallel scraps at the design spacing. Support the tub and slide the whole rim through.
+    check: Confirm that both shoulders bear continuously and the front tamper tab clears.
+  oobb_part_organize_shelf_drawer_systempak_218_runner_left:
+    use: Print 24 for the left sides of the bays. The nearer front hole identifies the left runner. Keep the rear stop below the pot rim.
+    check: Test both countersinks and the under-lip contact against one real pot before printing the batch.
+  oobb_part_organize_shelf_drawer_systempak_218_runner_right:
+    use: Print 24 for the right sides of the bays. The front hole is farther from the front than on the left runners. Keep the rear stop below the pot rim.
+    check: Verify screw stagger on a shared upright and confirm the lid closes flush with the back.

@@ -1,0 +1,124 @@
+[
+  {
+    "id": "page-01",
+    "number": 1,
+    "label": "Cover",
+    "kind": "cover",
+    "steps": []
+  },
+  {
+    "id": "page-02",
+    "number": 2,
+    "label": "Build sequence",
+    "kind": "details",
+    "steps": []
+  },
+  {
+    "id": "page-03",
+    "number": 3,
+    "label": "Parts",
+    "kind": "parts",
+    "steps": []
+  },
+  {
+    "id": "page-04",
+    "number": 4,
+    "label": "Cut list for two sets",
+    "kind": "cut_list",
+    "steps": []
+  },
+  {
+    "id": "page-05",
+    "number": 5,
+    "label": "Saw settings",
+    "kind": "cut_sheet",
+    "steps": []
+  },
+  {
+    "id": "page-06",
+    "number": 6,
+    "label": "Sheet layout",
+    "kind": "cut_sheet",
+    "steps": []
+  },
+  {
+    "id": "page-07",
+    "number": 7,
+    "label": "Cuts 1 to 4",
+    "kind": "cut_sheet",
+    "steps": []
+  },
+  {
+    "id": "page-08",
+    "number": 8,
+    "label": "Cuts 5 to 8",
+    "kind": "cut_sheet",
+    "steps": []
+  },
+  {
+    "id": "page-09",
+    "number": 9,
+    "label": "Cuts 9 to 12",
+    "kind": "cut_sheet",
+    "steps": []
+  },
+  {
+    "id": "page-10",
+    "number": 10,
+    "label": "Cuts 13 to 19",
+    "kind": "cut_sheet",
+    "steps": []
+  },
+  {
+    "id": "page-11",
+    "number": 11,
+    "label": "Upright spacing",
+    "kind": "cut_sheet",
+    "steps": []
+  },
+  {
+    "id": "page-12",
+    "number": 12,
+    "label": "Runner positions",
+    "kind": "cut_sheet",
+    "steps": []
+  },
+  {
+    "id": "page-13",
+    "number": 13,
+    "label": "Assembly 1 to 4",
+    "kind": "instructions",
+    "steps": [
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  {
+    "id": "page-14",
+    "number": 14,
+    "label": "Assembly 5 to 8",
+    "kind": "instructions",
+    "steps": [
+      5,
+      6,
+      7,
+      8
+    ]
+  },
+  {
+    "id": "page-15",
+    "number": 15,
+    "label": "Finished shelf",
+    "kind": "summary",
+    "steps": []
+  },
+  {
+    "id": "page-16",
+    "number": 16,
+    "label": "Print and fit checks",
+    "kind": "back",
+    "steps": []
+  }
+]
