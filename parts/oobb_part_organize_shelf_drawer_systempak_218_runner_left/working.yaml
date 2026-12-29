@@ -1,0 +1,276 @@
+bip_39_2_word_array:
+- tomato
+- gossip
+bip_39_2_word_no_space: tomatogossip
+bip_39_2_word_space: tomato gossip
+bip_39_2_word_underscore: tomato_gossip
+bip_39_3_word_array:
+- tomato
+- gossip
+- vacuum
+bip_39_3_word_no_space: tomatogossipvacuum
+bip_39_3_word_space: tomato gossip vacuum
+bip_39_3_word_underscore: tomato_gossip_vacuum
+bip_39_4_word_array:
+- tomato
+- gossip
+- vacuum
+- ticket
+bip_39_4_word_no_space: tomatogossipvacuumticket
+bip_39_4_word_space: tomato gossip vacuum ticket
+bip_39_4_word_underscore: tomato_gossip_vacuum_ticket
+bip_39_full_array:
+- tomato
+- gossip
+- vacuum
+- ticket
+- engage
+- hat
+- surprise
+- sport
+- balance
+- into
+- silk
+- jealous
+bip_39_full_no_space: tomatogossipvacuumticketengagehatsurprisesportbalanceintosilkjealous
+bip_39_full_space: tomato gossip vacuum ticket engage hat surprise sport balance into
+    silk jealous
+bip_39_full_underscore: tomato_gossip_vacuum_ticket_engage_hat_surprise_sport_balance_into_silk_jealous
+build_note: Test two countersinks with the actual wood screws. Check for splitting,
+    tip clearance and creep with a loaded tub.
+directory: parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left
+hand: left
+hole_centres_from_front_mm: &id001
+- 28
+- 103
+id: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+id_no_class: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+id_no_size: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+id_no_type: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left
+md5: e40c9fc270d4a4d3369e9511aebb223b
+md5_10: e40c9fc270
+md5_10_upper: E40C9FC270
+md5_5: e40c9
+md5_5_upper: E40C9
+md5_6: e40c9f
+md5_6_alpha: 8wbz3p
+md5_6_alpha_legacy: 8wbz3
+md5_6_alpha_upper: 8WBZ3P
+md5_6_upper: E40C9F
+name: Oobb Part Organize Shelf Drawer Systempak 218 Runner Left
+name_no_class: Oobb Part Organize Shelf Drawer Systempak 218 Runner Left
+name_no_size: Oobb Part Organize Shelf Drawer Systempak 218 Runner Left
+name_no_type: Oobb Part Organize Shelf Drawer Systempak 218 Runner Left
+name_proper: Oobb Part Organize Shelf Drawer Systempak 218 Runner Left
+name_space: oobb part organize shelf drawer systempak 218 runner left
+name_upper: OOBB PART ORGANIZE SHELF DRAWER SYSTEMPAK 218 RUNNER LEFT
+oobb_details:
+    build_note: Test two countersinks with the actual wood screws. Check for splitting,
+        tip clearance and creep with a loaded tub.
+    hand: left
+    hole_centres_from_front_mm: *id001
+    oobb_type: drawer_runner
+    run_scad: true
+    run_solidcraft: false
+    runner: &id004
+        bore_mm: 3.5
+        evidence: Base support avoids depending on the estimated collar. Screw positions
+            are staggered across each divider on 75 mm centres.
+        front_mm: 4
+        head_max_mm: 7.4
+        height_mm: 10
+        included_angle_deg: 90
+        material: PETG, prototype
+        projection_mm: 23
+        screw_length_mm: 35
+        screw_mm: 3.5
+        sink_mm: 7.8
+        stock_mm: 18
+        stop_face_mm: 126
+        stop_rise_mm: 15
+        stop_thickness_mm: 6
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: organize_shelf_drawer
+    taxonomy_4: systempak_218
+    taxonomy_5: runner_left
+    title: Left runner with rear stop
+oobb_type: drawer_runner
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: tomato gossip vacuum ticket
+            bip_39_4_word_underscore: tomato_gossip_vacuum_ticket
+            build_note: Test two countersinks with the actual wood screws. Check for
+                splitting, tip clearance and creep with a loaded tub.
+            directory: parts\oobb_part_organize_shelf_drawer_systempak_218_runner_left
+            hand: left
+            hole_centres_from_front_mm: &id002
+            - 28
+            - 103
+            md5: e40c9fc270d4a4d3369e9511aebb223b
+            md5_6_alpha: 8wbz3p
+            md5_6_alpha_legacy: 8wbz3
+            md5_6_alpha_upper: 8WBZ3P
+            name: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+            name_proper: Oobb Part Organize Shelf Drawer Systempak 218 Runner Left
+            name_space: oobb part organize shelf drawer systempak 218 runner left
+            name_upper: OOBB PART ORGANIZE SHELF DRAWER SYSTEMPAK 218 RUNNER LEFT
+            oobb_details:
+                build_note: Test two countersinks with the actual wood screws. Check
+                    for splitting, tip clearance and creep with a loaded tub.
+                hand: left
+                hole_centres_from_front_mm: *id002
+                oobb_type: drawer_runner
+                run_scad: true
+                run_solidcraft: false
+                runner: &id003
+                    bore_mm: 3.5
+                    evidence: Base support avoids depending on the estimated collar.
+                        Screw positions are staggered across each divider on 75 mm
+                        centres.
+                    front_mm: 4
+                    head_max_mm: 7.4
+                    height_mm: 10
+                    included_angle_deg: 90
+                    material: PETG, prototype
+                    projection_mm: 23
+                    screw_length_mm: 35
+                    screw_mm: 3.5
+                    sink_mm: 7.8
+                    stock_mm: 18
+                    stop_face_mm: 126
+                    stop_rise_mm: 15
+                    stop_thickness_mm: 6
+                taxonomy_1: oobb
+                taxonomy_2: part
+                taxonomy_3: organize_shelf_drawer
+                taxonomy_4: systempak_218
+                taxonomy_5: runner_left
+                title: Left runner with rear stop
+            oobb_type: drawer_runner
+            run_scad: true
+            run_solidcraft: false
+            runner: *id003
+            taxonomy_1: oobb
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: ''
+            taxonomy_15: ''
+            taxonomy_2: part
+            taxonomy_3: organize_shelf_drawer
+            taxonomy_4: systempak_218
+            taxonomy_5: runner_left
+            taxonomy_6: ''
+            taxonomy_7: ''
+            taxonomy_8: ''
+            taxonomy_9: ''
+            title: Left runner with rear stop
+            url_chat: ''
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomlout_oobb_part_organize_shelf_plastic_container_drawer_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_oobb_part_organize_shelf_drawer_systempak_218_runner_left
+run_scad: true
+run_solidcraft: false
+runner: *id004
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: organize_shelf_drawer
+taxonomy_3_capital: Organize Shelf Drawer
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: or
+taxonomy_3_length_3: org
+taxonomy_3_length_4: orga
+taxonomy_3_length_5: organ
+taxonomy_3_upper: ORGANIZE_SHELF_DRAWER
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OR
+taxonomy_3_upper_length_3: ORG
+taxonomy_3_upper_length_4: ORGA
+taxonomy_3_upper_length_5: ORGAN
+taxonomy_4: systempak_218
+taxonomy_4_capital: Systempak 218
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: sy
+taxonomy_4_length_3: sys
+taxonomy_4_length_4: syst
+taxonomy_4_length_5: syste
+taxonomy_4_upper: SYSTEMPAK_218
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SY
+taxonomy_4_upper_length_3: SYS
+taxonomy_4_upper_length_4: SYST
+taxonomy_4_upper_length_5: SYSTE
+taxonomy_5: runner_left
+taxonomy_5_capital: Runner Left
+taxonomy_5_first_letter: r
+taxonomy_5_first_letter_upper: R
+taxonomy_5_length_1: r
+taxonomy_5_length_2: ru
+taxonomy_5_length_3: run
+taxonomy_5_length_4: runn
+taxonomy_5_length_5: runne
+taxonomy_5_upper: RUNNER_LEFT
+taxonomy_5_upper_length_1: R
+taxonomy_5_upper_length_2: RU
+taxonomy_5_upper_length_3: RUN
+taxonomy_5_upper_length_4: RUNN
+taxonomy_5_upper_length_5: RUNNE
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+title: Left runner with rear stop
+url_chat: ''

@@ -1,0 +1,53 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+taxonomy_5: half_sheet
+run_scad: true
+run_solidcraft: false
+title: Half sheet cabinet
+oobb_type: drawer_cabinet
+runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+opposite_source: oobb_part_organize_shelf_drawer_systempak_218_runner_right
+gauge_source: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+jig_source: oobb_part_organize_shelf_drawer_systempak_218_height_spacer
+sheet_fraction: 0.5
+stock:
+  material: MDF
+  depth_mm: 149
+  sheet_mm: [1220, 2440]
+  kerf_mm: 3.2
+  top_gap_mm: 18
+  edge_allowance_mm: 0
+  evidence: User specified 18 mm MDF. Half is one equal crosscut including kerf. Square factory edges assumed. Confirm actual saw and stock.
+container:
+  sku: '218'
+  capacity_ml: 2200
+  across_mm: 190
+  deep_mm: 125
+  high_mm: 134
+  estimated_foot_inset_mm: 10
+  source: https://github.com/oomlout/oomp_packaging_version_5/tree/4b4921a7bb42cd18f77734df0e49eff0766c1824/parts/packaging_takeaway_container_rectangle_2200_ml_capacity_190_mm_width_125_mm_height_134_mm_depth_tamper_evident_systempak_218
+  listing: https://systempak.net/product/2200ml-rectangular-tamper-evident-containers-and-lids/
+  evidence: The supplied OOMP systempak_model.json and supplier size use 134 mm vertically. Local SCAD estimates the taper, tab and lid. The long edge faces forward.
+hardware:
+  source: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5/tree/4c70880a7eb8e290c12dce9fbc5447d5e4dcb6a8
+  cosmetic_source: https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/a0496896ebda6a2dbbd020133e179c3aa012e6b3
+  corner: oobb_part_organize_shelf_bracket_corner_l_18_mm_stock_m6_19_mm_depth
+  tee: oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_m6_19_mm_depth
+  cross: oobb_part_organize_shelf_bracket_cross_18_mm_stock_m6_19_mm_depth
+  seat: oobb_part_cosmetic_adapter_m3_5_screw_wood_12_mm_diameter_7_2_mm_depth_to_m6
+  cap: oobb_part_cosmetic_cap_m3_5_screw_wood_14_mm_diameter_5_2_mm_depth_to_m6
+  grip_mm: 15
+  plate_mm: 4
+  channel_mm: 18.2
+  wall_mm: 1.5
+  offset_mm: 15
+  bore_mm: 6.6
+  seat_height_mm: 4.2
+  cap_height_mm: 5.2
+  cap_diameter_mm: 14
+  screw_length_mm: 25
+  evidence: Full channels front and rear. Cross only at a four-way node. No intermediate shelf crosses these uprights. Use the cosmetic inserts for wood screws.
+build_note: Dry-fit an actual lidded container, verify both diagonals, MDF edge screw holding, bracing and anchorage. No load rating or tested print profile.
+

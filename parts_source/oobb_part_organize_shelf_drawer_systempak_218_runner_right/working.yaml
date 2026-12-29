@@ -1,0 +1,59 @@
+build_note: Use on the right of a bay as seen from the front. Check the stagger against
+  the left runner before drilling.
+hand: right
+hole_centres_from_front_mm: &id001
+- 43
+- 118
+oobb_details:
+  build_note: Use on the right of a bay as seen from the front. Check the stagger
+    against the left runner before drilling.
+  hand: right
+  hole_centres_from_front_mm: *id001
+  oobb_type: drawer_runner
+  run_scad: true
+  run_solidcraft: false
+  runner: &id002
+    bore_mm: 3.5
+    evidence: Base support avoids depending on the estimated collar. Screw positions
+      are staggered across each divider on 75 mm centres.
+    front_mm: 4
+    head_max_mm: 7.4
+    height_mm: 10
+    included_angle_deg: 90
+    material: PETG, prototype
+    projection_mm: 23
+    screw_length_mm: 35
+    screw_mm: 3.5
+    sink_mm: 7.8
+    stock_mm: 18
+    stop_face_mm: 126
+    stop_rise_mm: 15
+    stop_thickness_mm: 6
+  runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: organize_shelf_drawer
+  taxonomy_4: systempak_218
+  taxonomy_5: runner_right
+  title: Right runner with rear stop
+oobb_type: drawer_runner
+run_scad: true
+run_solidcraft: false
+runner: *id002
+runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+taxonomy_5: runner_right
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+title: Right runner with rear stop

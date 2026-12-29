@@ -1,0 +1,251 @@
+bip_39_2_word_array:
+- live
+- invest
+bip_39_2_word_no_space: liveinvest
+bip_39_2_word_space: live invest
+bip_39_2_word_underscore: live_invest
+bip_39_3_word_array:
+- live
+- invest
+- safe
+bip_39_3_word_no_space: liveinvestsafe
+bip_39_3_word_space: live invest safe
+bip_39_3_word_underscore: live_invest_safe
+bip_39_4_word_array:
+- live
+- invest
+- safe
+- category
+bip_39_4_word_no_space: liveinvestsafecategory
+bip_39_4_word_space: live invest safe category
+bip_39_4_word_underscore: live_invest_safe_category
+bip_39_full_array:
+- live
+- invest
+- safe
+- category
+- ship
+- whale
+- angry
+- include
+- traffic
+- call
+- kitten
+- bonus
+bip_39_full_no_space: liveinvestsafecategoryshipwhaleangryincludetrafficcallkittenbonus
+bip_39_full_space: live invest safe category ship whale angry include traffic call
+    kitten bonus
+bip_39_full_underscore: live_invest_safe_category_ship_whale_angry_include_traffic_call_kitten_bonus
+build_note: Measure both spans after cooling. Use between bare board faces above the
+    fitted rails.
+directory: parts/oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+gauge: &id001
+    evidence: Four mm per side around the 190 mm lid. The tips also act as the bottom
+        stops in the height gauge.
+    extension_mm: 20
+    material: PLA or PETG
+    quantity: 2
+    rim_mm: 6
+    span_mm: 198
+    thickness_mm: 8
+    tongue_mm: 16
+    width_mm: 32
+id: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+id_no_class: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+id_no_size: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+id_no_type: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+md5: 82aebef8121c61f3423b93e6c40ded0c
+md5_10: 82aebef812
+md5_10_upper: 82AEBEF812
+md5_5: 82aeb
+md5_5_upper: 82AEB
+md5_6: 82aebe
+md5_6_alpha: 53kcei
+md5_6_alpha_legacy: 53kce
+md5_6_alpha_upper: 53KCEI
+md5_6_upper: 82AEBE
+name: Oobb Part Organize Shelf Drawer Systempak 218 Width Spacer
+name_no_class: Oobb Part Organize Shelf Drawer Systempak 218 Width Spacer
+name_no_size: Oobb Part Organize Shelf Drawer Systempak 218 Width Spacer
+name_no_type: Oobb Part Organize Shelf Drawer Systempak 218 Width Spacer
+name_proper: Oobb Part Organize Shelf Drawer Systempak 218 Width Spacer
+name_space: oobb part organize shelf drawer systempak 218 width spacer
+name_upper: OOBB PART ORGANIZE SHELF DRAWER SYSTEMPAK 218 WIDTH SPACER
+oobb_details:
+    build_note: Measure both spans after cooling. Use between bare board faces above
+        the fitted rails.
+    gauge: *id001
+    oobb_type: drawer_width
+    run_scad: true
+    run_solidcraft: false
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: organize_shelf_drawer
+    taxonomy_4: systempak_218
+    taxonomy_5: width_spacer
+    title: Bay width spacer and bottom key
+oobb_type: drawer_width
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: live invest safe category
+            bip_39_4_word_underscore: live_invest_safe_category
+            build_note: Measure both spans after cooling. Use between bare board faces
+                above the fitted rails.
+            directory: parts\oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+            gauge: &id002
+                evidence: Four mm per side around the 190 mm lid. The tips also act
+                    as the bottom stops in the height gauge.
+                extension_mm: 20
+                material: PLA or PETG
+                quantity: 2
+                rim_mm: 6
+                span_mm: 198
+                thickness_mm: 8
+                tongue_mm: 16
+                width_mm: 32
+            md5: 82aebef8121c61f3423b93e6c40ded0c
+            md5_6_alpha: 53kcei
+            md5_6_alpha_legacy: 53kce
+            md5_6_alpha_upper: 53KCEI
+            name: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+            name_proper: Oobb Part Organize Shelf Drawer Systempak 218 Width Spacer
+            name_space: oobb part organize shelf drawer systempak 218 width spacer
+            name_upper: OOBB PART ORGANIZE SHELF DRAWER SYSTEMPAK 218 WIDTH SPACER
+            oobb_details:
+                build_note: Measure both spans after cooling. Use between bare board
+                    faces above the fitted rails.
+                gauge: *id002
+                oobb_type: drawer_width
+                run_scad: true
+                run_solidcraft: false
+                taxonomy_1: oobb
+                taxonomy_2: part
+                taxonomy_3: organize_shelf_drawer
+                taxonomy_4: systempak_218
+                taxonomy_5: width_spacer
+                title: Bay width spacer and bottom key
+            oobb_type: drawer_width
+            run_scad: true
+            run_solidcraft: false
+            taxonomy_1: oobb
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: ''
+            taxonomy_15: ''
+            taxonomy_2: part
+            taxonomy_3: organize_shelf_drawer
+            taxonomy_4: systempak_218
+            taxonomy_5: width_spacer
+            taxonomy_6: ''
+            taxonomy_7: ''
+            taxonomy_8: ''
+            taxonomy_9: ''
+            title: Bay width spacer and bottom key
+            url_chat: ''
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomlout_oobb_part_organize_shelf_plastic_container_drawer_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+run_scad: true
+run_solidcraft: false
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: organize_shelf_drawer
+taxonomy_3_capital: Organize Shelf Drawer
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: or
+taxonomy_3_length_3: org
+taxonomy_3_length_4: orga
+taxonomy_3_length_5: organ
+taxonomy_3_upper: ORGANIZE_SHELF_DRAWER
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OR
+taxonomy_3_upper_length_3: ORG
+taxonomy_3_upper_length_4: ORGA
+taxonomy_3_upper_length_5: ORGAN
+taxonomy_4: systempak_218
+taxonomy_4_capital: Systempak 218
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: sy
+taxonomy_4_length_3: sys
+taxonomy_4_length_4: syst
+taxonomy_4_length_5: syste
+taxonomy_4_upper: SYSTEMPAK_218
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SY
+taxonomy_4_upper_length_3: SYS
+taxonomy_4_upper_length_4: SYST
+taxonomy_4_upper_length_5: SYSTE
+taxonomy_5: width_spacer
+taxonomy_5_capital: Width Spacer
+taxonomy_5_first_letter: w
+taxonomy_5_first_letter_upper: W
+taxonomy_5_length_1: w
+taxonomy_5_length_2: wi
+taxonomy_5_length_3: wid
+taxonomy_5_length_4: widt
+taxonomy_5_length_5: width
+taxonomy_5_upper: WIDTH_SPACER
+taxonomy_5_upper_length_1: W
+taxonomy_5_upper_length_2: WI
+taxonomy_5_upper_length_3: WID
+taxonomy_5_upper_length_4: WIDT
+taxonomy_5_upper_length_5: WIDTH
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+title: Bay width spacer and bottom key
+url_chat: ''

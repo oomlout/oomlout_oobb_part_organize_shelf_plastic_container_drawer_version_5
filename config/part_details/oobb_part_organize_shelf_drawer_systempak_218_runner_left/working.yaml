@@ -1,0 +1,29 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+taxonomy_5: runner_left
+run_scad: true
+run_solidcraft: false
+title: Left runner with rear stop
+oobb_type: drawer_runner
+hand: left
+hole_centres_from_front_mm: [28, 103]
+runner:
+  front_mm: 4
+  stop_face_mm: 126
+  stop_thickness_mm: 6
+  stop_rise_mm: 15
+  projection_mm: 23
+  height_mm: 10
+  screw_mm: 3.5
+  screw_length_mm: 35
+  bore_mm: 3.5
+  sink_mm: 7.8
+  included_angle_deg: 90
+  head_max_mm: 7.4
+  stock_mm: 18
+  material: PETG, prototype
+  evidence: Base support avoids depending on the estimated collar. Screw positions are staggered across each divider on 75 mm centres.
+build_note: Test two countersinks with the actual wood screws. Check for splitting, tip clearance and creep with a loaded tub.
+

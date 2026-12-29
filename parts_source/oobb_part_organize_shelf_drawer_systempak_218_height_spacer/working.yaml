@@ -1,0 +1,85 @@
+build_note: Verify the short bridges and that both keys slide freely. Check cumulative
+  pitch against the row schedule.
+gauge: &id001
+  evidence: Four mm per side around the 190 mm lid. The tips also act as the bottom
+    stops in the height gauge.
+  extension_mm: 20
+  material: PLA or PETG
+  quantity: 2
+  rim_mm: 6
+  span_mm: 198
+  thickness_mm: 8
+  tongue_mm: 16
+  width_mm: 32
+gauge_source: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+jig: &id002
+  evidence: Both faces index on the front edge. Use the upper slot pair first, then
+    remove both keys and use the full span.
+  fence_mm: 5
+  first_gap_mm: 18
+  front_lip_mm: 7
+  key_centres_mm:
+  - 24
+  - 88
+  key_slack_mm: 0.4
+  material: PLA or PETG
+  nose_mm: 6
+  pitch_mm: 148
+  quantity: 1
+  reach_mm: 112
+  rim_mm: 10
+  web_mm: 6
+oobb_details:
+  build_note: Verify the short bridges and that both keys slide freely. Check cumulative
+    pitch against the row schedule.
+  gauge: *id001
+  gauge_source: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+  jig: *id002
+  oobb_type: drawer_height
+  run_scad: true
+  run_solidcraft: false
+  runner: &id003
+    bore_mm: 3.5
+    evidence: Base support avoids depending on the estimated collar. Screw positions
+      are staggered across each divider on 75 mm centres.
+    front_mm: 4
+    head_max_mm: 7.4
+    height_mm: 10
+    included_angle_deg: 90
+    material: PETG, prototype
+    projection_mm: 23
+    screw_length_mm: 35
+    screw_mm: 3.5
+    sink_mm: 7.8
+    stock_mm: 18
+    stop_face_mm: 126
+    stop_rise_mm: 15
+    stop_thickness_mm: 6
+  runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: organize_shelf_drawer
+  taxonomy_4: systempak_218
+  taxonomy_5: height_spacer
+  title: Reversible front and height gauge
+oobb_type: drawer_height
+run_scad: true
+run_solidcraft: false
+runner: *id003
+runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+taxonomy_5: height_spacer
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+title: Reversible front and height gauge

@@ -1,0 +1,45 @@
+build_note: Measure both spans after cooling. Use between bare board faces above the
+  fitted rails.
+gauge: &id001
+  evidence: Four mm per side around the 190 mm lid. The tips also act as the bottom
+    stops in the height gauge.
+  extension_mm: 20
+  material: PLA or PETG
+  quantity: 2
+  rim_mm: 6
+  span_mm: 198
+  thickness_mm: 8
+  tongue_mm: 16
+  width_mm: 32
+oobb_details:
+  build_note: Measure both spans after cooling. Use between bare board faces above
+    the fitted rails.
+  gauge: *id001
+  oobb_type: drawer_width
+  run_scad: true
+  run_solidcraft: false
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: organize_shelf_drawer
+  taxonomy_4: systempak_218
+  taxonomy_5: width_spacer
+  title: Bay width spacer and bottom key
+oobb_type: drawer_width
+run_scad: true
+run_solidcraft: false
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+taxonomy_5: width_spacer
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+title: Bay width spacer and bottom key

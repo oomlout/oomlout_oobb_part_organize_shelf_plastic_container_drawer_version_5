@@ -1,0 +1,27 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+taxonomy_5: height_spacer
+run_scad: true
+run_solidcraft: false
+title: Reversible front and height gauge
+oobb_type: drawer_height
+runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+gauge_source: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
+jig:
+  first_gap_mm: 18
+  pitch_mm: 148
+  reach_mm: 112
+  web_mm: 6
+  front_lip_mm: 7
+  fence_mm: 5
+  nose_mm: 6
+  key_centres_mm: [24, 88]
+  key_slack_mm: 0.4
+  rim_mm: 10
+  quantity: 1
+  material: PLA or PETG
+  evidence: Both faces index on the front edge. Use the upper slot pair first, then remove both keys and use the full span.
+build_note: Verify the short bridges and that both keys slide freely. Check cumulative pitch against the row schedule.
+

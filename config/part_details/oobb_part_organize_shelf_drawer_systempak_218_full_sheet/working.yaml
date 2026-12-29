@@ -1,0 +1,13 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+taxonomy_5: full_sheet
+run_scad: true
+run_solidcraft: false
+title: Full sheet cabinet
+oobb_type: drawer_cabinet
+cabinet_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+sheet_fraction: 1
+build_note: The long caps need support during assembly. Check stock thickness, pilot holes, racking, wall restraint and load on a physical sample.
+
