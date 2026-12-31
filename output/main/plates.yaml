@@ -4,7 +4,7 @@ max_plates_per_file: 9
 total_plates: 9
 files:
 - file: working.3mf
-  sha256: 4f91df191b09c635ef6b5cbda60c729082f471ee4f778b9fabe68d9a5f988422
+  sha256: 8103e20635ecdcd13ba6d6183952a191e49c7f4f745ac305bc31574f9ffed3eb
   plates:
   - plate: 1
     catalogue_plate: 1
@@ -29,7 +29,7 @@ files:
   - plate: 2
     catalogue_plate: 2
     part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
-    name: Rail pairs 01-04
+    name: Rail pairs 01-06
     source_stls:
     - parts/oobb_part_organize_shelf_drawer_systempak_218_lip_test/3dpr.stl
     - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl
@@ -47,6 +47,10 @@ files:
       filament: 4
     - name: Left rail 04
       filament: 4
+    - name: Left rail 05
+      filament: 4
+    - name: Left rail 06
+      filament: 4
     - name: Right rail 01
       filament: 4
     - name: Right rail 02
@@ -55,45 +59,20 @@ files:
       filament: 4
     - name: Right rail 04
       filament: 4
-    - name: Lip test sample 01
-      filament: 4
-    - name: Lip test sample 02
-      filament: 4
-    printed_pieces: 10
-    notes: Test the two short samples first.
-  - plate: 3
-    catalogue_plate: 3
-    part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
-    name: Rail pairs 05-08
-    source_stls:
-    - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl
-    - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/3dpr.stl
-    source_sha256:
-    - 6aa9f473026ad537d8fe3409ce51023c25fc9d7189388180f57a0068cf893452
-    - 8a947692c81d30d789570267ea776d6c6c9512e3956ec2de9c41af150ca8cf45
-    objects:
-    - name: Left rail 05
-      filament: 4
-    - name: Left rail 06
-      filament: 4
-    - name: Left rail 07
-      filament: 4
-    - name: Left rail 08
-      filament: 4
     - name: Right rail 05
       filament: 4
     - name: Right rail 06
       filament: 4
-    - name: Right rail 07
+    - name: Lip test sample 01
       filament: 4
-    - name: Right rail 08
+    - name: Lip test sample 02
       filament: 4
-    printed_pieces: 8
-    notes: Fit the closer front hole on the left of each bay.
-  - plate: 4
-    catalogue_plate: 4
+    printed_pieces: 14
+    notes: Test the two short samples first.
+  - plate: 3
+    catalogue_plate: 3
     part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
-    name: Rail pairs 09-12
+    name: Rail pairs 07-12
     source_stls:
     - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl
     - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/3dpr.stl
@@ -101,6 +80,10 @@ files:
     - 6aa9f473026ad537d8fe3409ce51023c25fc9d7189388180f57a0068cf893452
     - 8a947692c81d30d789570267ea776d6c6c9512e3956ec2de9c41af150ca8cf45
     objects:
+    - name: Left rail 07
+      filament: 4
+    - name: Left rail 08
+      filament: 4
     - name: Left rail 09
       filament: 4
     - name: Left rail 10
@@ -108,6 +91,10 @@ files:
     - name: Left rail 11
       filament: 4
     - name: Left rail 12
+      filament: 4
+    - name: Right rail 07
+      filament: 4
+    - name: Right rail 08
       filament: 4
     - name: Right rail 09
       filament: 4
@@ -117,12 +104,12 @@ files:
       filament: 4
     - name: Right rail 12
       filament: 4
-    printed_pieces: 8
+    printed_pieces: 12
     notes: Fit the closer front hole on the left of each bay.
-  - plate: 5
-    catalogue_plate: 5
+  - plate: 4
+    catalogue_plate: 4
     part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
-    name: Rail pairs 13-16
+    name: Rail pairs 13-18
     source_stls:
     - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl
     - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/3dpr.stl
@@ -138,6 +125,10 @@ files:
       filament: 4
     - name: Left rail 16
       filament: 4
+    - name: Left rail 17
+      filament: 4
+    - name: Left rail 18
+      filament: 4
     - name: Right rail 13
       filament: 4
     - name: Right rail 14
@@ -146,55 +137,40 @@ files:
       filament: 4
     - name: Right rail 16
       filament: 4
-    printed_pieces: 8
-    notes: Fit the closer front hole on the left of each bay.
-  - plate: 6
-    catalogue_plate: 6
-    part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
-    name: Rail pairs 17-20
-    source_stls:
-    - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl
-    - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/3dpr.stl
-    source_sha256:
-    - 6aa9f473026ad537d8fe3409ce51023c25fc9d7189388180f57a0068cf893452
-    - 8a947692c81d30d789570267ea776d6c6c9512e3956ec2de9c41af150ca8cf45
-    objects:
-    - name: Left rail 17
-      filament: 4
-    - name: Left rail 18
-      filament: 4
-    - name: Left rail 19
-      filament: 4
-    - name: Left rail 20
-      filament: 4
     - name: Right rail 17
       filament: 4
     - name: Right rail 18
       filament: 4
-    - name: Right rail 19
-      filament: 4
-    - name: Right rail 20
-      filament: 4
-    printed_pieces: 8
+    printed_pieces: 12
     notes: Fit the closer front hole on the left of each bay.
-  - plate: 7
-    catalogue_plate: 7
+  - plate: 5
+    catalogue_plate: 5
     part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
-    name: Rail pairs 21-24
+    name: Rail pairs 19-24
     source_stls:
     - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left_short/3dpr.stl
     - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/3dpr.stl
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right_short/3dpr.stl
     source_sha256:
     - 6aa9f473026ad537d8fe3409ce51023c25fc9d7189388180f57a0068cf893452
+    - 243949d4f4f40372129bc81dfa59535bd22feb41dc4f29e9f9dd174b9573b844
     - 8a947692c81d30d789570267ea776d6c6c9512e3956ec2de9c41af150ca8cf45
+    - 20fee110c7215e5c9a50f862203934eaf6dbea8d227ea13ea05b719ddab5f737
     objects:
+    - name: Left rail 19
+      filament: 4
+    - name: Left rail 20
+      filament: 4
     - name: Left rail 21
       filament: 4
     - name: Left rail 22
       filament: 4
     - name: Left rail 23
       filament: 4
-    - name: Left rail 24
+    - name: Right rail 19
+      filament: 4
+    - name: Right rail 20
       filament: 4
     - name: Right rail 21
       filament: 4
@@ -202,63 +178,91 @@ files:
       filament: 4
     - name: Right rail 23
       filament: 4
-    - name: Right rail 24
+    - name: Short left rail 01
       filament: 4
-    printed_pieces: 8
-    notes: Fit the closer front hole on the left of each bay.
+    - name: Short right rail 01
+      filament: 4
+    printed_pieces: 12
+    notes: One short runner on each top outside wall. Keep a stopped rail opposite.
+  - plate: 6
+    catalogue_plate: 6
+    part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+    name: M7 Confirmat deep front corners and tees
+    source_stls:
+    - source_file/hardware/oobb_part_organize_shelf_bracket_corner_l_deep_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth.stl
+    - source_file/hardware/oobb_part_organize_shelf_bracket_corner_l_deep_mirror_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth.stl
+    - source_file/hardware/oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_long_30_mm_offset_19_mm_depth.stl
+    source_sha256:
+    - 6cd7998c53a3ca6a2ae28bad664a47f45b9caeddbb1c3ffa194ea20e5763f95b
+    - 7ef69a8e0d8821ac6377a83adb120cd61e4ce236107d33d60163c158eb1abfe5
+    - b8941eef117ea57eef11f917fc20aea2f05214820bc7050c8863894796a2d69f
+    objects:
+    - name: M7 Confirmat front deep L 01
+      filament: 2
+    - name: M7 Confirmat front deep L 02
+      filament: 2
+    - name: M7 Confirmat front deep mirror 01
+      filament: 2
+    - name: M7 Confirmat front deep mirror 02
+      filament: 2
+    - name: M7 Confirmat long slotted T 01
+      filament: 2
+    - name: M7 Confirmat long slotted T 02
+      filament: 2
+    - name: M7 Confirmat long slotted T 03
+      filament: 2
+    - name: M7 Confirmat long slotted T 04
+      filament: 2
+    - name: M7 Confirmat long slotted T 05
+      filament: 2
+    - name: M7 Confirmat long slotted T 06
+      filament: 2
+    printed_pieces: 10
+    notes: Deep corners and slotted divider tees for the front.
+  - plate: 7
+    catalogue_plate: 7
+    part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+    name: M7 Confirmat flat rear braces
+    source_stls:
+    - source_file/hardware/oobb_part_organize_shelf_bracket_rear_brace_l_flat_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth.stl
+    - source_file/hardware/oobb_part_organize_shelf_bracket_rear_brace_l_flat_mirror_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth.stl
+    source_sha256:
+    - b5bd733a0fb52bab40ca192b9fdc1bf9aecc7c4d178ad2d1eb5550f1468cbb4a
+    - 847da6a9a131b639ec8d5c134cb4faea6feaeef07d2728d4673325ea6bcb5242
+    objects:
+    - name: M7 Confirmat rear flat L 01
+      filament: 2
+    - name: M7 Confirmat rear flat L 02
+      filament: 2
+    - name: M7 Confirmat rear flat mirror 01
+      filament: 2
+    - name: M7 Confirmat rear flat mirror 02
+      filament: 2
+    printed_pieces: 4
+    notes: Unmodified flat triangular braces. Two of each hand.
   - plate: 8
     catalogue_plate: 8
     part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
-    name: M7 Confirmat brackets
+    name: M7 Confirmat rear slotted tees
     source_stls:
-    - source_file/hardware/oobb_part_organize_shelf_bracket_corner_l_18_mm_stock_confirmat_m7_19_mm_depth.stl
-    - source_file/hardware/oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_19_mm_depth.stl
+    - source_file/hardware/oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_long_30_mm_offset_19_mm_depth.stl
     source_sha256:
-    - a76a0cd1567dad85ae087ec93555bc196131637f53e820d643ad8d8096891f72
-    - ffa56374b21d502b7da1ddd6a29fb25e919a98caacd7ad68d04f5fb5528fd16a
+    - b8941eef117ea57eef11f917fc20aea2f05214820bc7050c8863894796a2d69f
     objects:
-    - name: M7 Confirmat tee 01
+    - name: M7 Confirmat long slotted T 07
       filament: 2
-    - name: M7 Confirmat tee 02
+    - name: M7 Confirmat long slotted T 08
       filament: 2
-    - name: M7 Confirmat tee 03
+    - name: M7 Confirmat long slotted T 09
       filament: 2
-    - name: M7 Confirmat tee 04
+    - name: M7 Confirmat long slotted T 10
       filament: 2
-    - name: M7 Confirmat tee 05
+    - name: M7 Confirmat long slotted T 11
       filament: 2
-    - name: M7 Confirmat tee 06
+    - name: M7 Confirmat long slotted T 12
       filament: 2
-    - name: M7 Confirmat tee 07
-      filament: 2
-    - name: M7 Confirmat tee 08
-      filament: 2
-    - name: M7 Confirmat tee 09
-      filament: 2
-    - name: M7 Confirmat tee 10
-      filament: 2
-    - name: M7 Confirmat tee 11
-      filament: 2
-    - name: M7 Confirmat tee 12
-      filament: 2
-    - name: M7 Confirmat corner 01
-      filament: 2
-    - name: M7 Confirmat corner 02
-      filament: 2
-    - name: M7 Confirmat corner 03
-      filament: 2
-    - name: M7 Confirmat corner 04
-      filament: 2
-    - name: M7 Confirmat corner 05
-      filament: 2
-    - name: M7 Confirmat corner 06
-      filament: 2
-    - name: M7 Confirmat corner 07
-      filament: 2
-    - name: M7 Confirmat corner 08
-      filament: 2
-    printed_pieces: 20
-    notes: Fit full-grip brackets at both front and rear.
+    printed_pieces: 6
+    notes: Rear divider joints.
   - plate: 9
     catalogue_plate: 9
     part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
@@ -374,6 +378,22 @@ files:
       filament: 3
     - name: M7 Confirmat cap 52
       filament: 3
+    - name: M7 Confirmat cap 53
+      filament: 3
+    - name: M7 Confirmat cap 54
+      filament: 3
+    - name: M7 Confirmat cap 55
+      filament: 3
+    - name: M7 Confirmat cap 56
+      filament: 3
+    - name: M7 Confirmat cap 57
+      filament: 3
+    - name: M7 Confirmat cap 58
+      filament: 3
+    - name: M7 Confirmat cap 59
+      filament: 3
+    - name: M7 Confirmat cap 60
+      filament: 3
     - name: M7 Confirmat adapter 01
       filament: 3
     - name: M7 Confirmat adapter 02
@@ -478,8 +498,24 @@ files:
       filament: 3
     - name: M7 Confirmat adapter 52
       filament: 3
-    printed_pieces: 104
-    notes: One flat M7 Confirmat adapter and matching cap per bracket fixing.
+    - name: M7 Confirmat adapter 53
+      filament: 3
+    - name: M7 Confirmat adapter 54
+      filament: 3
+    - name: M7 Confirmat adapter 55
+      filament: 3
+    - name: M7 Confirmat adapter 56
+      filament: 3
+    - name: M7 Confirmat adapter 57
+      filament: 3
+    - name: M7 Confirmat adapter 58
+      filament: 3
+    - name: M7 Confirmat adapter 59
+      filament: 3
+    - name: M7 Confirmat adapter 60
+      filament: 3
+    printed_pieces: 120
+    notes: One flat M7 Confirmat adapter and matching cap per fixing.
 makerworld:
   design_type: Original
   model_name: SystemPAK 218 drawer shelf
@@ -519,7 +555,7 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: 4f91df191b09c635ef6b5cbda60c729082f471ee4f778b9fabe68d9a5f988422
+  sha256: 8103e20635ecdcd13ba6d6183952a191e49c7f4f745ac305bc31574f9ffed3eb
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
@@ -531,66 +567,66 @@ slice_validation:
     warnings: ''
     pause_after_mm: []
   - plate: 2
-    objects: 10
+    objects: 14
     filament_changes: 0
     filament_slots:
     - 4
-    gcode_bytes: 4280234
+    gcode_bytes: 6223489
     warnings: ''
     pause_after_mm: []
   - plate: 3
-    objects: 8
+    objects: 12
     filament_changes: 0
     filament_slots:
     - 4
-    gcode_bytes: 4025493
+    gcode_bytes: 5972379
     warnings: ''
     pause_after_mm: []
   - plate: 4
-    objects: 8
+    objects: 12
     filament_changes: 0
     filament_slots:
     - 4
-    gcode_bytes: 4026476
+    gcode_bytes: 5973975
     warnings: ''
     pause_after_mm: []
   - plate: 5
-    objects: 8
+    objects: 12
     filament_changes: 0
     filament_slots:
     - 4
-    gcode_bytes: 4026468
+    gcode_bytes: 5741798
     warnings: ''
     pause_after_mm: []
   - plate: 6
-    objects: 8
-    filament_changes: 0
-    filament_slots:
-    - 4
-    gcode_bytes: 4026476
-    warnings: ''
-    pause_after_mm: []
-  - plate: 7
-    objects: 8
-    filament_changes: 0
-    filament_slots:
-    - 4
-    gcode_bytes: 4026470
-    warnings: ''
-    pause_after_mm: []
-  - plate: 8
-    objects: 20
+    objects: 10
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 6918727
+    gcode_bytes: 5170751
+    warnings: ''
+    pause_after_mm: []
+  - plate: 7
+    objects: 4
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2982177
+    warnings: ''
+    pause_after_mm: []
+  - plate: 8
+    objects: 6
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 2942485
     warnings: ''
     pause_after_mm: []
   - plate: 9
-    objects: 104
+    objects: 120
     filament_changes: 0
     filament_slots:
     - 3
-    gcode_bytes: 4033502
+    gcode_bytes: 4640228
     warnings: ''
     pause_after_mm: []

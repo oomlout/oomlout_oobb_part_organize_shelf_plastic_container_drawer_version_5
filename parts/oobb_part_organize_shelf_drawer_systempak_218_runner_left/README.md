@@ -2,7 +2,7 @@
 # Left lip runner with under-lip stop
 
 <!-- workshop:start -->
-Print 24 for the left sides of the bays. The nearer front hole identifies the left runner. Keep the rear stop below the pot rim.
+Print 23 full runners for the left sides of the bays. The nearer front hole identifies the left runner. Keep the rear stop below the pot rim.
 
 [Print STL](3dpr.stl) · [OpenSCAD](3dpr.scad)
 

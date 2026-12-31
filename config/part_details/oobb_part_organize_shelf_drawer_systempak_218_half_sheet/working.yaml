@@ -9,6 +9,8 @@ title: Half-height cabinet
 oobb_type: drawer_cabinet
 runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
 right_source: oobb_part_organize_shelf_drawer_systempak_218_runner_right
+short_left_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left_short
+short_right_source: oobb_part_organize_shelf_drawer_systempak_218_runner_right_short
 gauge_source: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
 jig_source: oobb_part_organize_shelf_drawer_systempak_218_height_spacer
 sheet_fraction: 1
@@ -69,9 +71,28 @@ hardware:
   cosmetic_source: https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/0a796c099cbdbc52c32564ef57ad13948472860a
   screw_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/7df478f50cf92084d5dbda9fcf0860dd3f27233a
   fastener: M7 Confirmat
-  corner: oobb_part_organize_shelf_bracket_corner_l_18_mm_stock_confirmat_m7_19_mm_depth
-  tee: oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_19_mm_depth
-  cross: oobb_part_organize_shelf_bracket_cross_18_mm_stock_confirmat_m7_19_mm_depth
+  corner: oobb_part_organize_shelf_bracket_corner_l_deep_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth
+  corner_mirror: oobb_part_organize_shelf_bracket_corner_l_deep_mirror_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth
+  tee: oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_long_30_mm_offset_19_mm_depth
+  brace: oobb_part_organize_shelf_bracket_rear_brace_l_flat_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth
+  brace_mirror: oobb_part_organize_shelf_bracket_rear_brace_l_flat_mirror_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth
+  brace_reference: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5/blob/main/output/rear_braces.md
+  bracket_names:
+    corner: front deep L
+    corner_mirror: front deep mirror
+    tee: long slotted T
+    brace: rear flat L
+    brace_mirror: rear flat mirror
+  brace_offset_mm: 60
+  brace_depth_mm: 44
+  front_corner_depth_mm: 44
+  front_edge_setback_mm: 30
+  tee_edge_setback_mm: 7.5
+  rear_edge_setback_mm: 30
+  runner_end_gap_mm: 1
+  runner_end_evidence: The two top outer rails stop at 179 mm, leaving 1 mm to the standard 15 mm
+    rear grip. Each uses the existing staggered screw pattern. Only the opposing full rail stops the
+    pot. Trial the centred top drawers for skew and verify the lid clears the front L during travel.
   seat: oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat
   cap: oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat
   screw: hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m7_diameter_50_mm_length
@@ -79,7 +100,7 @@ hardware:
   plate_mm: 4
   channel_mm: 18.2
   wall_mm: 1.5
-  offset_mm: 15
+  offset_mm: 30
   bore_mm: 7.6
   seat_height_mm: 2.6
   seat_diameter_mm: 12
@@ -96,17 +117,24 @@ hardware:
   screw_rim_mm: 0.6
   countersink_deg: 120
   hex_key_mm: 4
-  evidence: Full-grip 18 mm standard short brackets from the local shelf repo's Confirmat library
-    (config/brackets/stock.yaml, local additions after 4c70880). The 7.6 mm holes retain the 15 mm
-    offsets. No four-way joint in this build. Use the cosmetic repo's flat M7 Confirmat adapter
-    against the outer face of each bracket, then the screw and matching push-on cap. The cap taper
-    is an intentional interference fit. The 50 mm example comes from the adapter usage record.
-    Confirm the pilot, actual screw length, head seating, cap retention and MDF edge joint on scrap.
-    Source STL snapshots in source_file/hardware are pinned below for offline builds.
+  evidence: Deep open L and mirror at the four front corners. The shelf repo deep_corner design
+    retains the 30 mm face pitch and 15 mm grip. The 4 mm face, 30 mm screw setback and
+    10 mm tab margin give 44 mm overall. Check the top edge screw against the upper runner
+    fixing on U01 before drilling. Long slotted T brackets at all six divider joints
+    per face. The 18.2 mm channels grip both boards. The T edge screw sits 7.5 mm in from
+    the front or rear edge, centred on the 15 mm grip. Flat reinforced L and mirror at the rear corners, following the local shelf repo
+    (config/brackets/stock.yaml and working_brackets.front_screws). Turn the two hands so the
+    edge tab sits on each horizontal cap. Edge screws enter through the top
+    or bottom into the upright. Omit the crossing 30 mm upright hole on every bracket. Use both
+    horizontal holes and the 60 mm upright hole on rear braces. Keep the existing flat Confirmat
+    adapter and cap on each used hole. The existing 50 mm reference screw is a trial size.
+    Check MDF pilots, seating and loaded clearances on scrap. Source meshes pinned below.
   source_sha256:
-    corner: a76a0cd1567dad85ae087ec93555bc196131637f53e820d643ad8d8096891f72
-    tee: ffa56374b21d502b7da1ddd6a29fb25e919a98caacd7ad68d04f5fb5528fd16a
-    cross: f0394f976abea19cc0bb07be941298720b072233b22cb79a01b29509d4959e6a
+    corner: 6cd7998c53a3ca6a2ae28bad664a47f45b9caeddbb1c3ffa194ea20e5763f95b
+    corner_mirror: 7ef69a8e0d8821ac6377a83adb120cd61e4ce236107d33d60163c158eb1abfe5
+    tee: b8941eef117ea57eef11f917fc20aea2f05214820bc7050c8863894796a2d69f
+    brace: b5bd733a0fb52bab40ca192b9fdc1bf9aecc7c4d178ad2d1eb5550f1468cbb4a
+    brace_mirror: 847da6a9a131b639ec8d5c134cb4faea6feaeef07d2728d4673325ea6bcb5242
     seat: 9c1c0bf4410da4f77d22e27e98234836f9979ed91eb710b3cc84f03154e9c573
     cap: 51fb0326408e25d4d25177048ff6526aca9074039e1066abc1a17f8f855a47cd
     screw: e77b4962b4530ecc2ed501878bce97e5176603c6c47589ab1bda537840441738
@@ -119,7 +147,7 @@ printing:
   - 240
   - 222
   gap_mm: 4
-  pairs_per_plate: 4
+  pairs_per_plate: 6
   include_fit_samples: true
   slots:
     rails: 4
@@ -156,23 +184,23 @@ assembly_steps:
   text: Hook the gauge over the front. Fit the left runner flush at the front of U01, stop at the rear.
     Seat both screws in their countersinks.
 - action: repeat
-  text: Remove the ledge. Rest the gauge on the last rail and repeat up each working face. Use the matching
-    hand on each side of the bay. Check the drill chart.
+  text: Remove the ledge. Rest the gauge on the last rail and repeat up each working face. Fit short rails only at the
+    top of U01 and U05. Keep a full runner opposite each one.
 - action: frame
-  text: Enclose U01 and U05 between C01 and C02. Square the frame. Fit corners front and rear with flat
-    Confirmat adapters, screws and caps.
+  text: Enclose U01 and U05 between C01 and C02. Square the frame. Fit deep front corners and flat rear braces.
+    Drive each front tab screw through the top or bottom, 30 mm from the front edge. Leave the crossing upright hole open.
 - action: divider
   upright: U02
-  text: Slide U02 in from the front. Space it from U01 with both gauges. Remove them and fit four tees with
-    their fixings.
+  text: Slide U02 in from the front. Space it from U01 with both gauges. Remove them and fit four slotted tees.
+    Use both horizontal holes and the edge tab on each.
 - action: divider
   upright: U03
-  text: Slide U03 in from the front. Space it from U02 with both gauges. Remove them and fit four tees with
-    their fixings.
+  text: Slide U03 in from the front. Space it from U02 with both gauges. Remove them and fit four slotted tees.
+    Use both horizontal holes and the edge tab on each.
 - action: divider
   upright: U04
-  text: Slide U04 in from the front. Space it from U03 with both gauges. Remove them and fit four tees with
-    their fixings.
+  text: Slide U04 in from the front. Space it from U03 with both gauges. Remove them and fit four slotted tees.
+    Use both horizontal holes and the edge tab on each.
 - action: load
   text: Brace the frame and secure against tipping before loading. Check one tub with the tab forward, then
     fill the bays. Support each tub during withdrawal.

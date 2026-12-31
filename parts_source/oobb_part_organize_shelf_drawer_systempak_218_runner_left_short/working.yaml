@@ -1,0 +1,81 @@
+build_note: Use only on the left outer upright at the highest row, flush with the
+  front. The length is the board depth less the unmodified rear brace grip and assembly
+  gap. Keep the normal screw centres. The full-length runner on the opposite wall
+  stops the tub. Test for skew with a real container.
+clearance_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+hand: left
+hole_centres_from_front_mm: &id001
+- 30
+- 150
+oobb_details:
+  build_note: Use only on the left outer upright at the highest row, flush with the
+    front. The length is the board depth less the unmodified rear brace grip and assembly
+    gap. Keep the normal screw centres. The full-length runner on the opposite wall
+    stops the tub. Test for skew with a real container.
+  clearance_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+  hand: left
+  hole_centres_from_front_mm: *id001
+  oobb_type: drawer_runner
+  pattern_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+  quantity: 1
+  run_scad: true
+  run_solidcraft: false
+  runner: &id002
+    bore_mm: 3.5
+    corner_radius_mm: 2
+    evidence: The 195 mm lid overhangs the estimated rear body wall by 0.5 mm plus
+      a 5.7 mm shoulder inset at 0.75 mm below the bearing. The stop reaches past
+      the rear corner radius to the straight wall. Its upper contact edge stays square.
+      Confirm closure on a real 218. The two holes are eight 15 mm OOBB intervals
+      apart, offset 15 mm from the right runner.
+    front_mm: 0
+    head_max_mm: 7.4
+    height_mm: 10
+    hole_axis_mm: 5
+    included_angle_deg: 90
+    material: PETG, prototype
+    projection_mm: 6.375
+    sample_length_mm: 34
+    screw_length_mm: 20
+    screw_mm: 3.5
+    sink_mm: 7.8
+    stock_mm: 18
+    stop_drop_mm: 0.75
+    stop_face_mm: 188.8
+    stop_projection_mm: 22
+    stop_radius_mm: 1.5
+    stop_thickness_mm: 6
+  runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+  short: true
+  short_length_mm: 179
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: organize_shelf_drawer
+  taxonomy_4: systempak_218
+  taxonomy_5: runner_left_short
+  title: Short left lip runner for the top outside corner
+oobb_type: drawer_runner
+pattern_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+quantity: 1
+run_scad: true
+run_solidcraft: false
+runner: *id002
+runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+short: true
+short_length_mm: 179
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+taxonomy_5: runner_left_short
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+title: Short left lip runner for the top outside corner

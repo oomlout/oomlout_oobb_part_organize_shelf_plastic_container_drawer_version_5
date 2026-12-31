@@ -76,10 +76,16 @@ def cabinet_notes(folder, prefix=""):
                  f'The first pot sits {gaps["under_base"]} mm above the bottom with {gaps["above_lid"]} mm above the top pot. '
                  'Check a real loaded pair before printing the batch. Support the tub during withdrawal.')
     hw = data["hardware"]
-    lines.append(f'Plate 8 carries the full-grip {hw["fastener"]} corners and tees. '
-                 f'Use one flat adapter and one cap from plate 9 per fixing. '
-                 f'The {hw["screw_diameter_mm"]} × {hw["screw_length_mm"]} mm Confirmat screws are bought separately. '
-                 'Check the pilot and edge joint on scrap MDF.')
+    short = p["depth_mm"]-hw["grip_mm"]-hw["runner_end_gap_mm"]
+    lines.append(f'**Top row only** — Use the two {short} mm runners from plate 5 on U01 (left) and U05 (right). '
+                 'Keep the front edges flush. The full runner opposite each short one stops the pot. '
+                 'Check for skew and centre the lid as it passes the corner grips.')
+    lines.append(f'Plate 6 holds the deep {hw["fastener"]} front corners and slotted tees. Plate 7 holds the '
+                 'unmodified flat rear braces. Plate 8 holds the rear slotted tees. Turn all edge tabs onto '
+                 f'the top and bottom panels. Centre the front corner screws {hw["front_edge_setback_mm"]} mm from the front edge. '
+                 f'Leave the crossing {hw["offset_mm"]} mm upright hole empty. '
+                 'Use both horizontal holes on each tee. Fit one flat adapter and cap from plate 9 per fixing. '
+                 f'Test the {hw["screw_diameter_mm"]} × {hw["screw_length_mm"]} mm screws and pilots on scrap MDF.')
     lines.append("### Assembly for one shelf")
     lines.append("\n".join(f'{i}. {step["text"]}' for i,step in enumerate(data["assembly_steps"],1)))
     table = ["Per shelf | Individual file or item | Use", "---:|---|---"]
@@ -135,8 +141,10 @@ def part_pages(folder, source, data):
             tech.append(box["depth_evidence"])
         if data["oobb_type"]=="drawer_runner":
             rail = resolved["runner"]
+            if resolved.get("short"):
+                human.append(f'{resolved["short_length_mm"]} mm long. {resolved["build_note"]}')
             human.append(f'Use two {rail["screw_mm"]} × {rail["screw_length_mm"]} mm wood screws. '
-                         f'Centres from the front are {data["hole_centres_from_front_mm"]} mm. '
+                         f'Centres from the front are {resolved["hole_centres_from_front_mm"]} mm. '
                          f'The {rail["bore_mm"]} mm holes have {rail["sink_mm"]} mm, {rail["included_angle_deg"]}° countersinks.')
     if (norm/"oomp/interface.step").is_file():
         human.append("This model shows the board outline and headers only. Verify the mounting pattern and pinout on a sample before use.")

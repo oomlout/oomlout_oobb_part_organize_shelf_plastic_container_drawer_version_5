@@ -17,6 +17,11 @@ def main(**kwargs):
             key = group + "_source"
             if key in part:
                 part[group] = deepcopy(records[part[key]][group])
+        if part.get("short"):
+            cabinet = records[part["clearance_source"]]
+            hw = cabinet["hardware"]
+            part["short_length_mm"] = cabinet["stock"]["depth_mm"]-hw["grip_mm"]-hw["runner_end_gap_mm"]
+            part["hole_centres_from_front_mm"] = deepcopy(records[part["pattern_source"]]["hole_centres_from_front_mm"])
         if part.get("oobb_type") == "drawer_cabinet":
             for side,key in (("left","runner_source"),("right","right_source")):
                 record = records[part[key]]

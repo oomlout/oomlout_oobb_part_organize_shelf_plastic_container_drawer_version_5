@@ -12,6 +12,8 @@ Input | Value
 ---|---
 `runner_source` | `oobb_part_organize_shelf_drawer_systempak_218_runner_left`
 `right_source` | `oobb_part_organize_shelf_drawer_systempak_218_runner_right`
+`short_left_source` | `oobb_part_organize_shelf_drawer_systempak_218_runner_left_short`
+`short_right_source` | `oobb_part_organize_shelf_drawer_systempak_218_runner_right_short`
 `gauge_source` | `oobb_part_organize_shelf_drawer_systempak_218_width_spacer`
 `jig_source` | `oobb_part_organize_shelf_drawer_systempak_218_height_spacer`
 `sheet_fraction` | `1`
@@ -22,8 +24,6 @@ Input | Value
 `stock.max_panel_mm` | `[3300, 2160, 80]`
 `stock.approved_strip_mm` | `195`
 `stock.source` | `https://www.diy.com/services/timber-cutting`
-`stock.min_bracket_gap_mm` | `3`
-`stock.anchorage_reference` | `https://professionals.lincolnshire.gov.uk/downloads/file/1071/hsb152-fitted-fixed-and-fastened`
 
 Inspect the resolved cabinet, its measured clearances and its bill of materials from the repository root.
 
@@ -67,6 +67,10 @@ Edit the [source definition](../../config/part_details/oobb_part_organize_shelf_
 [right_source](../../config/part_details/oobb_part_organize_shelf_drawer_systempak_218_runner_right/working.yaml)
 
 [runner_source](../../config/part_details/oobb_part_organize_shelf_drawer_systempak_218_runner_left/working.yaml)
+
+[short_left_source](../../config/part_details/oobb_part_organize_shelf_drawer_systempak_218_runner_left_short/working.yaml)
+
+[short_right_source](../../config/part_details/oobb_part_organize_shelf_drawer_systempak_218_runner_right_short/working.yaml)
 
 [Container reference](https://github.com/oomlout/oomp_packaging_version_5/tree/4b4921a7bb42cd18f77734df0e49eff0766c1824/parts/packaging_takeaway_container_rectangle_2200_ml_capacity_190_mm_width_125_mm_height_134_mm_depth_tamper_evident_systempak_218) · [Supplier listing](https://systempak.net/product/2200ml-rectangular-tamper-evident-containers-and-lids/) · [Technical sheet](https://systempak.net/wp-content/uploads/2025/02/TDS-218-2200ML.pdf) · [Brackets](https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5) · [Adapters and caps](https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/0a796c099cbdbc52c32564ef57ad13948472860a) · [Confirmat screws](https://github.com/oomlout/oomp_hardware_screw_version_5/tree/7df478f50cf92084d5dbda9fcf0860dd3f27233a) · [Restraint guidance](https://professionals.lincolnshire.gov.uk/downloads/file/1071/hsb152-fitted-fixed-and-fastened)
 

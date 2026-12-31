@@ -11,6 +11,8 @@ Input | Value
 ---|---
 `runner_source` | `oobb_part_organize_shelf_drawer_systempak_218_runner_left`
 `right_source` | `oobb_part_organize_shelf_drawer_systempak_218_runner_right`
+`short_left_source` | `oobb_part_organize_shelf_drawer_systempak_218_runner_left_short`
+`short_right_source` | `oobb_part_organize_shelf_drawer_systempak_218_runner_right_short`
 `gauge_source` | `oobb_part_organize_shelf_drawer_systempak_218_width_spacer`
 `jig_source` | `oobb_part_organize_shelf_drawer_systempak_218_height_spacer`
 `sheet_fraction` | `1`
@@ -21,8 +23,6 @@ Input | Value
 `stock.max_panel_mm` | `[3300, 2160, 80]`
 `stock.approved_strip_mm` | `195`
 `stock.source` | `https://www.diy.com/services/timber-cutting`
-`stock.min_bracket_gap_mm` | `3`
-`stock.anchorage_reference` | `https://professionals.lincolnshire.gov.uk/downloads/file/1071/hsb152-fitted-fixed-and-fastened`
 
 Inspect the resolved cabinet, its measured clearances and its bill of materials from the repository root.
 

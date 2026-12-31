@@ -2,7 +2,7 @@
 # Bay width spacer
 
 <!-- workshop:start -->
-Print two flat. After making the outer rectangle, rest one gauge low and the other high on the rails, between bare board faces. Clamp square, pull the gauges forwards and seat the full-grip T brackets.
+Print two flat. After making the outer rectangle, rest one gauge low and the other high on the rails, between bare board faces. Clamp square, pull the gauges forwards and fit the slotted T brackets.
 
 [Print STL](3dpr.stl) · [OpenSCAD](3dpr.scad)
 

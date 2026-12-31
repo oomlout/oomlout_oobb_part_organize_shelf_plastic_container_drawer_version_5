@@ -24,8 +24,9 @@ def layout(**kwargs):
         raise ValueError("Two upright cuts must leave the exact top or bottom length")
     if u%stock["upright_increment_mm"] or any(v%stock["preferred_increment_mm"] for v in (d,cap)):
         raise ValueError("Off-grid saw setting or workshop target")
-    reach = hw["offset_mm"] + hw["channel_mm"]/2 + hw["wall_mm"] - t/2
-    headroom = tub["high_mm"]-tub["lip_height_mm"]+reach+stock["min_bracket_gap_mm"]
+    # The long upright arms pass alongside the pot. Only the horizontal arm spans the bay.
+    lip = hw["channel_mm"]/2 + hw["wall_mm"] - t/2
+    headroom = tub["high_mm"]-tub["lip_height_mm"]+lip+stock["min_bracket_gap_mm"]
     rows = floor((u-headroom)/pitch)
     if rows<1 or d<runner["stop_face_mm"]+runner["stop_thickness_mm"]:
         raise ValueError("Check runner and container clearance")

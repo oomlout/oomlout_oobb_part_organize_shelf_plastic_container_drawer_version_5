@@ -90,12 +90,33 @@ class DrawerTests(unittest.TestCase):
         index = yaml.safe_load((self.folder/"plates.yaml").read_bytes())
         file, = index["files"]
         self.assertEqual(sha256((self.folder/file["file"]).read_bytes()).hexdigest(),file["sha256"])
-        self.assertEqual([p["printed_pieces"] for p in file["plates"]],[3,10,8,8,8,8,8,20,104])
-        for plate,counts in zip(file["plates"][-2:],({"corner":8,"tee":12},{"adapter":52,"cap":52})):
+        self.assertEqual([p["printed_pieces"] for p in file["plates"]],[3,14,12,12,12,10,4,6,120])
+        ddict_counts = []
+        ddict_counts.append({"front deep L":2,"front deep mirror":2,"long slotted T":6})
+        ddict_counts.append({"rear flat L":2,"rear flat mirror":2})
+        ddict_counts.append({"long slotted T":6})
+        ddict_counts.append({"adapter":60,"cap":60})
+        hw = self.data["hardware"]
+        self.assertIn("bracket_tee_t_18_mm_stock_confirmat_m7_long_",hw["tee"])
+        tee = "source_file/hardware/"+hw["tee"]+".stl"
+        for i in (5,7):
+            self.assertIn(tee,file["plates"][i]["source_stls"])
+        self.assertEqual(sha256((ROOT/tee).read_bytes()).hexdigest(),hw["source_sha256"]["tee"])
+        for key in ("corner","corner_mirror"):
+            self.assertIn("bracket_corner_l_deep",hw[key])
+            source = "source_file/hardware/"+hw[key]+".stl"
+            self.assertIn(source,file["plates"][5]["source_stls"])
+            self.assertAlmostEqual(trimesh.load_mesh(ROOT/source).extents[2],44)
+            self.assertEqual(sha256((ROOT/source).read_bytes()).hexdigest(),hw["source_sha256"][key])
+        for key in ("brace","brace_mirror"):
+            source = "source_file/hardware/"+hw[key]+".stl"
+            self.assertIn(source,file["plates"][6]["source_stls"])
+            self.assertEqual(sha256((ROOT/source).read_bytes()).hexdigest(),hw["source_sha256"][key])
+        for plate,counts in zip(file["plates"][-4:],ddict_counts,strict=True):
             for kind,n in counts.items():
                 self.assertEqual(sum(obj["name"].startswith("M7 Confirmat "+kind+" ") for obj in plate["objects"]),n)
             self.assertTrue(all("confirmat" in path for path in plate["source_stls"]))
-        self.assertEqual(sum(int(r["quantity"]) for r in self.rows("bom.csv") if r["file"]),177)
+        self.assertEqual(sum(int(r["quantity"]) for r in self.rows("bom.csv") if r["file"]),193)
         for plate in file["plates"]:
             for path,digest in zip(plate["source_stls"],plate["source_sha256"],strict=True):
                 self.assertEqual(sha256((ROOT/path).read_bytes()).hexdigest(),digest)
@@ -104,11 +125,31 @@ class DrawerTests(unittest.TestCase):
             self.assertFalse(any(p["warnings"] for p in check["plates"]))
 
     def test_hardware_and_rail_coordinates(self):
-        self.assertEqual(len(self.rows("brackets.csv")),52)
+        self.assertEqual(len(self.rows("brackets.csv")),60)
+        front = [r for r in self.rows("brackets.csv") if r["bracket"].startswith("corner")]
+        self.assertEqual(len(front),8)
+        tabs = [(r["upright"],r["level"],float(r["y_from_front_mm"])) for r in front if r["entry"]=="edge"]
+        self.assertCountEqual(tabs,[(post,level,30) for post in ("1","5") for level in ("top","bottom")])
+        tees = [r for r in self.rows("brackets.csv") if r["bracket"]=="tee"]
+        for post in ("2","3","4"):
+            for level in ("top","bottom"):
+                for face,y in (("front",7.5),("rear",187.5)):
+                    joint = [r for r in tees if (r["upright"],r["level"],r["face"])==(post,level,face)]
+                    self.assertCountEqual([r["entry"] for r in joint],["plate","plate","edge"])
+                    self.assertEqual([float(r["y_from_front_mm"]) for r in joint if r["entry"]=="edge"],[y])
         screws = self.rows("holes.csv")
         self.assertEqual(len(screws),96)
         for hand,holes in (("left",{30,150}),("right",{45,165})):
             self.assertEqual({float(r["from_front_mm"]) for r in screws if r["runner"]==hand},holes)
+        short = [r for r in screws if r["runner_id"].endswith("_short")]
+        self.assertEqual(len(short),4)
+        for hand,post in (("left","1"),("right","5")):
+            part = self.data["short_"+hand+"_source"]
+            pair = [r for r in short if r["runner_id"]==part]
+            self.assertEqual([(r["upright"],r["row"],r["runner"]) for r in pair],[(post,"6",hand)]*2)
+            rail = trimesh.load_mesh(ROOT/"parts"/part/"3dpr.stl")
+            self.assertEqual(rail.euler_number,-2)
+            np.testing.assert_allclose(rail.extents,[179,10,6.375])
         for index in range(1,6):
             holes = set()
             for row in screws:
@@ -137,8 +178,9 @@ class DrawerTests(unittest.TestCase):
                 self.assertEqual(m.euler_number,-2)
                 self.assertAlmostEqual(m.extents[0],r["stop_face_mm"]+r["stop_thickness_mm"],places=4)
         check = json.loads((self.folder/"checks.json").read_bytes())
-        self.assertEqual(check["checked_confirmat_screws"],52)
+        self.assertEqual(check["checked_confirmat_screws"],60)
         self.assertAlmostEqual(check["clearance_mm"]["confirmat_head_to_cap"],.3155,places=4)
+        self.assertEqual(check["clearance_mm"]["upper_rail_to_rear_grip"],1)
         self.assertEqual(check["front_projection_mm"],0)
         self.assertEqual(check["container_depth_mm"],195)
         self.assertGreater(min(check["clearance_mm"].values()),0)

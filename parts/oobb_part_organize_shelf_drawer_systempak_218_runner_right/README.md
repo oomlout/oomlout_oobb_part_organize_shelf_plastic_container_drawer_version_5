@@ -2,7 +2,7 @@
 # Right lip runner with under-lip stop
 
 <!-- workshop:start -->
-Print 24 for the right sides of the bays. The front hole is farther from the front than on the left runners. Keep the rear stop below the pot rim.
+Print 23 full runners for the right sides of the bays. The front hole is farther from the front than on the left runners. Keep the rear stop below the pot rim.
 
 [Print STL](3dpr.stl) · [OpenSCAD](3dpr.scad)
 

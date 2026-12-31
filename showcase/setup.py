@@ -119,6 +119,19 @@ def arrange(**kwargs):
                 obj.hide_render = obj["stage"]>step
             scene.render.filepath = str(dest/f"step_{step:02}.png")
             bpy.ops.render.render(write_still=True)
+    # The rear braces and the two short rails are visible with the pots removed.
+    front = scene.camera.matrix_world.copy()
+    target = Vector((end/2,95,high*.49))
+    scene.camera.location = target+Vector((-.57,2.7,.72))*high
+    scene.camera.rotation_euler = (target-scene.camera.location).to_track_quat("-Z","Y").to_euler()
+    scene.render.resolution_x,scene.render.resolution_y = 920,1120
+    scene.cycles.samples = 12
+    for path,group,offset,plan in assemblies:
+        for obj in group.objects:
+            obj.hide_render = obj["stage"]==8
+        scene.render.filepath = str(ROOT/"parts"/path.stem/"assembly/rear.png")
+        bpy.ops.render.render(write_still=True)
+    scene.camera.matrix_world = front
     for obj in scene.objects:
         obj.hide_render = False
     scene.cycles.samples = samples

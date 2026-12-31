@@ -37,16 +37,19 @@ def get_drawer_runner(thing, **kwargs):
     hand = kwargs.get("hand","left")
     axis = rail["hole_axis_mm"]
     holes = kwargs.get("hole_centres_from_front_mm", [])
+    short = kwargs.get("short",False)
     sample = kwargs.get("oobb_type") == "drawer_test"
     h, p = rail["height_mm"], rail["projection_mm"]
     length = rail["stop_face_mm"] - rail["front_mm"]
     stop = rail["stop_thickness_mm"]
+    if short:
+        length = kwargs["short_length_mm"]
     if sample:
         length = rail["sample_length_mm"]
         holes = [length/2]
     # Print on the board face, with the countersinks opening upwards.
     rounded(thing,size=(length,h,p),radius=rail["corner_radius_mm"])
-    if not sample:
+    if not sample and not short:
         # Preserve the square leading contact under the rim. Round only the free rear corners.
         radius = rail["stop_radius_mm"]
         drop = rail["stop_drop_mm"]

@@ -32,24 +32,29 @@ def bill(**kwargs):
     p,r,h = data["layout"],data["runner"],data["hardware"]
     n = p["capacity"]
     tees = 4*(p["bays"]-1)
-    fixings = 8*2+tees*3
+    fixings = 4*2+4*4+tees*3
     ddict_bom = []
     def include(qty,part,filename="",note=""):
         ddict_bom.append(dict(quantity=qty,item=part,file=filename,note=note))
-    for key,role,count in (("runner_source","Left rail",n),
+    for key,role,count in (("runner_source","Left rail",n-1),
                            ("gauge_source","Width gauge",data["gauge"]["quantity"]),
                            ("jig_source","Height gauge",data["jig"]["quantity"])):
         include(count,role,"../"+data[key]+"/3dpr.stl")
     include(test[1],"Lip test sample","../"+test[0]+"/3dpr.stl","Trial only")
-    for role,count in (("corner",8),("tee",tees),("cross",0),("seat",fixings),("cap",fixings)):
-        name = "adapter" if role=="seat" else role
-        include(count,h["fastener"]+" "+name,"../../source_file/hardware/"+h[role]+".stl",
-                "No four-way nodes" if role=="cross" else "")
+    def fitting(role,count):
+        name = h["bracket_names"].get(role,"adapter" if role=="seat" else role)
+        include(count,h["fastener"]+" "+name,"../../source_file/hardware/"+h[role]+".stl")
+    for role,count in (("corner",2),("tee",tees),("corner_mirror",2),("seat",fixings),("cap",fixings)):
+        fitting(role,count)
     include(4*n,f'{r["screw_mm"]} x {r["screw_length_mm"]} mm countersunk wood screw',note="Runner")
     include(fixings,f'{h["screw_diameter_mm"]} x {h["screw_length_mm"]} mm Confirmat screw',
             note=f'Bracket fixing, {h["hex_key_mm"]} mm hex key. Trial length')
     include(n,"SystemPAK "+data["container"]["sku"],note="Clear, with lid")
-    include(n,"Right rail","../"+data["right_source"]+"/3dpr.stl")
+    include(n-1,"Right rail","../"+data["right_source"]+"/3dpr.stl")
+    fitting("brace",2)
+    fitting("brace_mirror",2)
+    for side in ("left","right"):
+        include(1,"Short "+side+" rail","../"+data["short_"+side+"_source"]+"/3dpr.stl","Top outer upright only")
     return ddict_bom
 
 
@@ -158,6 +163,9 @@ def drill_chart(c,data):
             label(c,x,y,value,14,"mono")
     label(c,40,187,f'Pitch   {j["pitch_mm"]} mm',16,"bold")
     para(c,40,157,300,"Fit the outer uprights on their inside faces only. Fit the three middle uprights on both faces. Keep the stop at the rear below the lip.")
+    hw = data["hardware"]
+    short = p["depth_mm"]-hw["grip_mm"]-hw["runner_end_gap_mm"]
+    para(c,40,85,320,f'Top row only. Use the {short} mm left rail on U01 and the short right rail on U05. Keep a full rail opposite each one.',11)
     label(c,397,462,"Two holes per runner",16,"bold")
     for i,side in enumerate(("left","right")):
         y = 415-i*115
@@ -197,8 +205,7 @@ def board_chart(c,data):
     label(c,394,224,f'Clear opening   {data["gauge"]["span_mm"]} mm',17,"bold")
     para(c,394,189,390,"Check the actual board thickness. Use both width gauges against bare MDF, one high and one low. Clamp the divider square and remove both gauges before fitting the front and rear tees.")
     hw = data["hardware"]
-    para(c,394,108,390,f'Centre the flat {hw["fastener"]} adapter over each bracket hole. '
-         f'Test the pilot in scrap MDF. Seat the screw with a {hw["hex_key_mm"]} mm hex key, then press the cap onto the adapter.')
+    para(c,394,117,401,f'Fit tabs on the top or bottom. Set corner screws {hw["front_edge_setback_mm"]} mm from the front or {hw["rear_edge_setback_mm"]} mm from the rear. Set T screws {hw["tee_edge_setback_mm"]} mm from either edge. Skip the {hw["offset_mm"]} mm upright hole that crosses its screw. Use all other holes. Test pilots on scrap. Fit a flat adapter, seat the screw with a {hw["hex_key_mm"]} mm hex key and press on the cap.',11)
     foot(c)
 
 def rail(c,data,x,y,scale,holes):
@@ -275,7 +282,7 @@ def inventory(**kwargs):
         path = raw/f"part_{i}.png"
         item = dict(key=str(i),name=row["item"],quantity=row["quantity"])
         if row["file"]:
-            colour = TEAL if row["item"].endswith((" corner"," tee")) else DARK if i in (0,3,12) else YELLOW
+            colour = TEAL if i in (4,5,6,13,14) else DARK if i in (0,3,12,15,16) else YELLOW
             icon(path,trimesh.load_mesh(folder/row["file"]),colour)
             ddict_printed.append(item)
         else:
@@ -309,8 +316,8 @@ def assembly_panel(c,folder,data,index,n):
     label(c,12,h-34,n,27,"mono")
     action = data["assembly_steps"][n-1]["action"]
     raw = folder/"assembly"
-    groups = dict(test=[(3,2),(1,1)],first=[(2,1),(0,1),(9,2)],repeat=[(2,1),(0,data["layout"]["capacity"]-1),(12,data["layout"]["capacity"]),(9,4*data["layout"]["capacity"]-2)],
-                  frame=[("panel",2),("upright",2),(4,8),(7,16),(10,16),(8,16)],
+    groups = dict(test=[(3,2),(1,1)],first=[(2,1),(0,1),(9,2)],repeat=[(2,1),(0,data["layout"]["capacity"]-2),(12,data["layout"]["capacity"]-1),(15,1),(16,1),(9,4*data["layout"]["capacity"]-2)],
+                  frame=[("panel",2),("upright",2),(4,2),(6,2),(13,2),(14,2),(7,24),(10,24),(8,24)],
                   divider=[("upright",1),(5,4),(7,12),(10,12),(8,12)],load=[(11,data["layout"]["capacity"])])
     items = groups[action]
     if n<=3:
@@ -318,8 +325,9 @@ def assembly_panel(c,folder,data,index,n):
     else:
         picture(c,raw/f"step_{n:02}.png",37,4,w-116,h-8)
     for i,(key,count) in enumerate(items):
-        y = h-42-i*42
-        picture(c,raw/f"part_{key}.png",w-76,y,44,32)
+        stride = min(42,(h-8)/len(items))
+        y = h-4-(i+1)*stride
+        picture(c,raw/f"part_{key}.png",w-76,y,44,stride-6)
         label(c,w-29,y+5,"×"+str(count),10,"bold")
     c.restoreState()
 
@@ -414,7 +422,10 @@ def guide(**kwargs):
             caption = "Finished shelf"
             rect(c,17,17,W-34,H-34,weight=3,radius=9)
             label(c,31,H-53,page["number"],27,"mono")
-            picture(c,folder/"assembly/step_08.png",80,24,W-160,H-48)
+            picture(c,folder/"assembly/step_08.png",42,48,372,H-100)
+            picture(c,folder/"assembly/rear.png",427,48,372,H-100)
+            label(c,226,40,"Front",13,"bold","centre")
+            label(c,610,40,"Rear with pots removed",13,"bold","centre")
         elif kind=="spacer":
             draw_workshop_page(c,data=book,page=page)
         elif kind=="back":
@@ -424,8 +435,8 @@ def guide(**kwargs):
             label(c,36,459,data["printing"]["printer"],17,"bold")
             y = 420
             for text in ("Plate 1 carries both width gauges and the height gauge. Print flat with the fence up.",
-                 "Plates 2 to 7 each carry four left and four right runners. Start with the two short samples on plate 2. Test a loaded tub before printing the batch.",
-                 "Plate 8 holds the Confirmat corners and tees. Plate 9 holds their matching flat adapters and caps. For the second cabinet repeat plates 2 to 9 and omit the samples.",
+                 "Plates 2 to 5 each carry six pairs. Test the two samples on plate 2. Reserve the two short rails on plate 5 for the top outside positions.",
+                 "Plate 6 holds deep front corners and front tees. Plate 7 holds the flat rear braces and plate 8 the rear slotted tees. Plate 9 holds adapters and caps. For a second shelf repeat plates 2 to 9 without the samples.",
                  "Check the lip, intact tab, screw heads and bracket fit on real stock. The clear containers illustrate an estimated moulding. No physical load test has been performed."):
                 y = para(c,36,y,400,text,13)-18
             label(c,526,164,"Plate 1     /     Reusable gauges",12,"bold")

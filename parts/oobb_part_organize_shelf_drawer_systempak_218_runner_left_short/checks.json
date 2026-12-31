@@ -1,0 +1,11 @@
+{
+  "watertight": true,
+  "solids": 1,
+  "dimensions_mm": [
+    179.0,
+    10.0,
+    6.375
+  ],
+  "volume_mm3": 11195.13,
+  "hole_count": 2
+}

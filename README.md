@@ -3,11 +3,11 @@
 <!-- workshop:start -->
 One full sheet of MDF makes two identical half-height cabinets for clear 2.2 litre tubs. Each tub slides in short end first and hangs from its long side lips. Print the fit samples and try one real tub before cutting the frame.
 
-[Cut sheet (PDF)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/cutting.pdf) · [Cut list (CSV)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/cut_list.csv) · [Full assembly guide (PDF)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/assembly_instructions.pdf) · [One shelf (3MF)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/working.3mf) · [Print plates](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/plates.yaml) · [Panel labels](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/labels.pdf) · [Loaded front view](showcase/spacing.jpg) · [Offline assembly guide (HTML)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/assembly_instructions.html) · [Saw order](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/saw.csv) · [Bill of materials](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/bom.csv) · [Rebuild](README_AI.md)
+[Cut sheet (PDF)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/cutting.pdf) · [Cut list (CSV)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/cut_list.csv) · [Full assembly guide (PDF)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/assembly_instructions.pdf) · [One shelf (3MF)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/working.3mf) · [Print plates](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/plates.yaml) · [Panel labels](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/labels.pdf) · [Rear brace view](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/assembly/rear.png) · [Loaded front view](showcase/spacing.jpg) · [Offline assembly guide (HTML)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/assembly_instructions.html) · [Saw order](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/saw.csv) · [Bill of materials](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/bom.csv) · [Rebuild](README_AI.md)
 
 [![Half-height shelf with clear drawers and two tubs pulled forward](showcase/in-use.jpg)](showcase/workshop.blend)
 
-*Blender view of the installed runners and full-grip brackets. The clear tubs use the estimated OOMP moulding. Empty bays expose the runners.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+*Blender view of the installed runners and deep front corners. The clear tubs use the estimated OOMP moulding. Empty bays expose the runners.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
 
 **Before you print** — Confirm the actual lip profile and screw fit. Brace the frame and secure it against tipping before loading.
 
@@ -34,34 +34,40 @@ The 195 mm pot sits flush with both MDF edges. The stops catch the body 0.75 mm 
 
 The 128.75 mm bays leave 3.85 mm of estimated lip support and 0.85 mm neck clearance on each side. The 146.7 mm pitch leaves 12.7 mm between tubs. The first pot sits 23.4 mm above the bottom with 23.6 mm above the top pot. Check a real loaded pair before printing the batch. Support the tub during withdrawal.
 
-Plate 8 carries the full-grip M7 Confirmat corners and tees. Use one flat adapter and one cap from plate 9 per fixing. The 7 × 50 mm Confirmat screws are bought separately. Check the pilot and edge joint on scrap MDF.
+**Top row only** — Use the two 179 mm runners from plate 5 on U01 (left) and U05 (right). Keep the front edges flush. The full runner opposite each short one stops the pot. Check for skew and centre the lid as it passes the corner grips.
+
+Plate 6 holds the deep M7 Confirmat front corners and slotted tees. Plate 7 holds the unmodified flat rear braces. Plate 8 holds the rear slotted tees. Turn all edge tabs onto the top and bottom panels. Centre the front corner screws 30 mm from the front edge. Leave the crossing 30 mm upright hole empty. Use both horizontal holes on each tee. Fit one flat adapter and cap from plate 9 per fixing. Test the 7 × 50 mm screws and pilots on scrap MDF.
 
 ### Assembly for one shelf
 
 1. Check the lip on two test pieces. Clamp the width gauge to the bottom of a loose upright as a ledge.
 2. Hook the gauge over the front. Fit the left runner flush at the front of U01, stop at the rear. Seat both screws in their countersinks.
-3. Remove the ledge. Rest the gauge on the last rail and repeat up each working face. Use the matching hand on each side of the bay. Check the drill chart.
-4. Enclose U01 and U05 between C01 and C02. Square the frame. Fit corners front and rear with flat Confirmat adapters, screws and caps.
-5. Slide U02 in from the front. Space it from U01 with both gauges. Remove them and fit four tees with their fixings.
-6. Slide U03 in from the front. Space it from U02 with both gauges. Remove them and fit four tees with their fixings.
-7. Slide U04 in from the front. Space it from U03 with both gauges. Remove them and fit four tees with their fixings.
+3. Remove the ledge. Rest the gauge on the last rail and repeat up each working face. Fit short rails only at the top of U01 and U05. Keep a full runner opposite each one.
+4. Enclose U01 and U05 between C01 and C02. Square the frame. Fit deep front corners and flat rear braces. Drive each front tab screw through the top or bottom, 30 mm from the front edge. Leave the crossing upright hole open.
+5. Slide U02 in from the front. Space it from U01 with both gauges. Remove them and fit four slotted tees. Use both horizontal holes and the edge tab on each.
+6. Slide U03 in from the front. Space it from U02 with both gauges. Remove them and fit four slotted tees. Use both horizontal holes and the edge tab on each.
+7. Slide U04 in from the front. Space it from U03 with both gauges. Remove them and fit four slotted tees. Use both horizontal holes and the edge tab on each.
 8. Brace the frame and secure against tipping before loading. Check one tub with the tab forward, then fill the bays. Support each tub during withdrawal.
 
 Per shelf | Individual file or item | Use
 ---:|---|---
-24 | [Left rail](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl) | 
+23 | [Left rail](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl) | 
 2 | [Width gauge](parts/oobb_part_organize_shelf_drawer_systempak_218_width_spacer/3dpr.stl) | 
 1 | [Height gauge](parts/oobb_part_organize_shelf_drawer_systempak_218_height_spacer/3dpr.stl) | 
 2 | [Lip test sample](parts/oobb_part_organize_shelf_drawer_systempak_218_lip_test/3dpr.stl) | Trial only
-8 | [M7 Confirmat corner](source_file/hardware/oobb_part_organize_shelf_bracket_corner_l_18_mm_stock_confirmat_m7_19_mm_depth.stl) | 
-12 | [M7 Confirmat tee](source_file/hardware/oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_19_mm_depth.stl) | 
-0 | [M7 Confirmat cross](source_file/hardware/oobb_part_organize_shelf_bracket_cross_18_mm_stock_confirmat_m7_19_mm_depth.stl) | No four-way nodes
-52 | [M7 Confirmat adapter](source_file/hardware/oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat.stl) | 
-52 | [M7 Confirmat cap](source_file/hardware/oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat.stl) | 
+2 | [M7 Confirmat front deep L](source_file/hardware/oobb_part_organize_shelf_bracket_corner_l_deep_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth.stl) | 
+12 | [M7 Confirmat long slotted T](source_file/hardware/oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_long_30_mm_offset_19_mm_depth.stl) | 
+2 | [M7 Confirmat front deep mirror](source_file/hardware/oobb_part_organize_shelf_bracket_corner_l_deep_mirror_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth.stl) | 
+60 | [M7 Confirmat adapter](source_file/hardware/oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat.stl) | 
+60 | [M7 Confirmat cap](source_file/hardware/oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat.stl) | 
 96 | 3.5 x 20 mm countersunk wood screw | Runner
-52 | 7 x 50 mm Confirmat screw | Bracket fixing, 4 mm hex key. Trial length
+60 | 7 x 50 mm Confirmat screw | Bracket fixing, 4 mm hex key. Trial length
 24 | SystemPAK 218 | Clear, with lid
-24 | [Right rail](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/3dpr.stl) | 
+23 | [Right rail](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/3dpr.stl) | 
+2 | [M7 Confirmat rear flat L](source_file/hardware/oobb_part_organize_shelf_bracket_rear_brace_l_flat_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth.stl) | 
+2 | [M7 Confirmat rear flat mirror](source_file/hardware/oobb_part_organize_shelf_bracket_rear_brace_l_flat_mirror_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth.stl) | 
+1 | [Short left rail](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left_short/3dpr.stl) | Top outer upright only
+1 | [Short right rail](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right_short/3dpr.stl) | Top outer upright only
 
 ## Individual designs
 
@@ -81,9 +87,17 @@ Per shelf | Individual file or item | Use
 
 <a href="parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/working.jpg" width="245" alt="Left lip runner with under-lip stop"></a>
 
+[Short left lip runner for the top outside corner](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left_short/README.md)
+
+<a href="parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left_short/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left_short/working.jpg" width="245" alt="Short left lip runner for the top outside corner"></a>
+
 [Right lip runner with under-lip stop](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/README.md)
 
 <a href="parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/working.jpg" width="245" alt="Right lip runner with under-lip stop"></a>
+
+[Short right lip runner for the top outside corner](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right_short/README.md)
+
+<a href="parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right_short/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right_short/working.jpg" width="245" alt="Short right lip runner for the top outside corner"></a>
 
 [Bay width spacer](parts/oobb_part_organize_shelf_drawer_systempak_218_width_spacer/README.md)
 

@@ -31,7 +31,7 @@ def project(**kwargs):
     def plate(name, group, jobs, note):
         rail = group=="rails"
         area = config["rail_zone_mm"] if rail else (width,height)
-        x = y = high = 0
+        x = y = high = sample_x = 0
         pieces, files = [], set()
         for role, quantity in jobs:
             path = (folder/rows[role]["file"]).resolve()
@@ -44,13 +44,13 @@ def project(**kwargs):
                 if rail:
                     # Keep left and right rows in distinct banks.
                     copy = mesh.copy()
-                    if role in ("Left rail","Right rail"):
+                    if role.endswith("rail"):
                         y = len(pieces)*(h+gap)
-                        sample_x = w+gap
+                        sample_x = max(sample_x,w+gap)
                     else:
                         copy.apply_transform([[0,-1,0,0],[1,0,0,0],[0,0,1,0],[0,0,0,1]])
                         y = counts[role]*(w+gap)
-                    x = 0 if role in ("Left rail","Right rail") else sample_x
+                    x = 0 if role.endswith("rail") else sample_x
                     if x+copy.extents[0]>area[0] or y+copy.extents[1]>area[1]:
                         raise ValueError("Rail tray exceeds assigned region")
                     counts[role]+=1
@@ -73,21 +73,30 @@ def project(**kwargs):
     plate("Setting gauges","gauges",[(key,expected[key]) for key in ("Height gauge","Width gauge")],
           "Print flat with the front fence up. Check straightness and both cooled widths.")
     pairs = config["pairs_per_plate"]
-    for start in range(0,expected["Left rail"],pairs):
-        n = min(pairs,expected["Left rail"]-start)
-        jobs = [("Left rail",n),("Right rail",n)]
+    total = expected["Left rail"]+expected["Short left rail"]
+    for start in range(0,total,pairs):
+        n = min(pairs,total-start)
+        last = start+n==total
+        jobs = [("Left rail",n-int(last)),("Right rail",n-int(last))]
+        if last:
+            jobs.extend((("Short left rail",1),("Short right rail",1)))
         if start==0 and config["include_fit_samples"]:
             jobs.append(("Lip test sample",expected["Lip test sample"]))
+        note = "One short runner on each top outside wall. Keep a stopped rail opposite." if last else "Fit the closer front hole on the left of each bay."
         plate(f"Rail pairs {start+1:02}-{start+n:02}","rails",jobs,
-              "Test the two short samples first." if start==0 and len(jobs)>1 else "Fit the closer front hole on the left of each bay.")
-    family = data["hardware"]["fastener"]
-    def quantities(*roles):
-        keys = [family+" "+role for role in roles]
-        return [(key,expected[key]) for key in keys]
-    plate(family+" brackets","brackets",quantities("tee","corner"),
-          "Fit full-grip brackets at both front and rear.")
-    plate(family+" adapters and caps","cosmetics",quantities("cap","adapter"),
-          f"One flat {family} adapter and matching cap per bracket fixing.")
+              "Test the two short samples first." if start==0 and len(jobs)>1 else note)
+    hw = data["hardware"]
+    family = hw["fastener"]
+    def key(role):
+        return family+" "+hw["bracket_names"].get(role,role)
+    per_face = expected[key("tee")]//2
+    jobs = [(key("corner"),2),(key("corner_mirror"),2),(key("tee"),per_face)]
+    plate(family+" deep front corners and tees","brackets",jobs,"Deep corners and slotted divider tees for the front.")
+    plate(family+" flat rear braces","brackets",[(key("brace"),2),(key("brace_mirror"),2)],
+          "Unmodified flat triangular braces. Two of each hand.")
+    plate(family+" rear slotted tees","brackets",[(key("tee"),per_face)],"Rear divider joints.")
+    plate(family+" adapters and caps","cosmetics",[(key(role),expected[key(role)]) for role in ("cap","adapter")],
+          f"One flat {family} adapter and matching cap per fixing.")
     if counts != expected or len(plates)>PLATES_PER_FILE:
         raise ValueError("The complete printed BOM must fit one editable file")
     return plates

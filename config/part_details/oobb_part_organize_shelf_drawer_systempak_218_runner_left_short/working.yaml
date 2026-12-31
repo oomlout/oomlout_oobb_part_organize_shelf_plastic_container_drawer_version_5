@@ -1,0 +1,19 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+taxonomy_5: runner_left_short
+run_scad: true
+run_solidcraft: false
+title: Short left lip runner for the top outside corner
+oobb_type: drawer_runner
+hand: left
+runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+pattern_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
+clearance_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+short: true
+quantity: 1
+build_note: Use only on the left outer upright at the highest row, flush with the front.
+  The length is the board depth less the unmodified rear brace grip and assembly gap.
+  Keep the normal screw centres. The full-length runner on the opposite wall stops the tub.
+  Test for skew with a real container.
