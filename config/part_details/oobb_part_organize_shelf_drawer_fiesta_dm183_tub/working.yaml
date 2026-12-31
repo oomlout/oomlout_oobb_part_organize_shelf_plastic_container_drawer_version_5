@@ -1,0 +1,65 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: fiesta_dm183
+taxonomy_5: tub
+run_scad: true
+run_solidcraft: false
+title: Fiesta DM183 printable replacement tub
+oobb_type: drawer_fiesta_tub
+container_source: oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet
+carrier_source: oobb_part_organize_shelf_drawer_fiesta_dm183_carrier
+runner_source: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left
+gauge_source: oobb_part_organize_shelf_drawer_fiesta_dm183_tool_width_spacer
+tub:
+  base_mm:
+  - 90
+  - 145
+  shoulder_mm:
+  - 110
+  - 165
+  rim_mm:
+  - 120
+  - 175
+  base_radius_mm: 14
+  shoulder_radius_mm: 16
+  rim_radius_mm: 20
+  wall_mm: 1.6
+  floor_mm: 2
+  seat_mm: 72.5
+  rim_height_mm: 4
+  edge_radius_mm: 1.5
+  arc_steps: 9
+  colour_slot: 1
+  wall_loops: 4
+  support_angle_deg: 30
+  support_gap_mm: 0.2
+  material: Black PLA, 0.4 mm nozzle
+  evidence: Original open workshop bin derived from the OOMP DM183 envelope. The thicker printable wall replaces
+    the estimated 0.65 mm polypropylene wall. The nominal shoulder, lip datum and taper clear the carrier.
+    A round exposed rim and a square underside preserve the bearing ledge. Base down with removable support
+    from the bed under the ledge. No snap lid, liquid seal, food or microwave suitability assumed.
+printing:
+  template: source_file/print_profiles/default.3mf
+  printer: Bambu Lab P1S 0.4 nozzle
+  usable_mm:
+  - 240
+  - 222
+  gap_mm: 4
+  include_fit_samples: true
+  slots:
+    rails: 4
+    gauges: 3
+    brackets: 2
+    cosmetics: 3
+  evidence: P1S profile. Separate four PETG runner plates, one PLA tool plate, three PLA bracket plates and
+    one PLA cosmetics plate. Keep the optional collar separate.
+  rail_pitch_mm: 10.6
+  rail_rows: 21
+  rail_columns: 6
+  origin_mm:
+  - 20
+  - 16
+build_note: Print the open bin base down. Remove support under the flange and check that the seat is flat.
+  Fit directly to the runners or lower it into the separate printed carrier. Support the base on removal.
+  Intended for dry workshop parts.

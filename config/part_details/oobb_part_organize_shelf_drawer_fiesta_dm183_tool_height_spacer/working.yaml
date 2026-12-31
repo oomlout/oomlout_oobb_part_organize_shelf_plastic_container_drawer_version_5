@@ -1,0 +1,33 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: fiesta_dm183
+taxonomy_5: tool
+taxonomy_6: height_spacer
+run_scad: true
+run_solidcraft: false
+title: Fiesta front and pitch gauge
+oobb_type: drawer_fiesta_height
+runner_source: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left
+jig:
+  pitch_mm: 85.9
+  pitch_evidence: Spread 14 levels across the 1220 mm upright. Equal bare end gaps give
+    (1220 + 2 x 72.5 - 77) / 15, rounded to 0.1 mm. Index from the bottom and then each runner.
+    Gauge span 76.9 mm. Bare lower gap 13.4 mm and upper gap 12.9 mm. The optional 3.6 mm ring leaves 9.3 mm at the top.
+  reach_mm: 158
+  web_mm: 5
+  front_lip_mm: 7
+  fence_mm: 5
+  nose_mm: 6
+  rim_mm: 10
+  quantity: 1
+  material: PLA or PETG
+  evidence: Print flat with fence upwards. Press the raised face against the board. Turn end for end on opposite
+    faces. Full straight contact between the corner radii sets the clear gap. The nose remains square at
+    the runner datum.
+  corner_radius_mm: 4
+  window_radius_mm: 7
+  fence_radius_mm: 2
+  setback_mm: 16
+build_note: Hook over the front edge. Register the first 76.9 mm span on a flush ledge. Rest on each installed
+  runner for the next. Set the runner front 16 mm back.

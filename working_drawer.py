@@ -8,6 +8,7 @@ import subprocess
 import oobb
 import trimesh
 import yaml
+import working_drill_guide
 from part_details import definition_id, load_definitions
 
 
@@ -38,7 +39,7 @@ def get_drawer_runner(thing, **kwargs):
     axis = rail["hole_axis_mm"]
     holes = kwargs.get("hole_centres_from_front_mm", [])
     short = kwargs.get("short",False)
-    sample = kwargs.get("oobb_type") == "drawer_test"
+    sample = kwargs.get("oobb_type") in ("drawer_test","drawer_fiesta_test")
     h, p = rail["height_mm"], rail["projection_mm"]
     length = rail["stop_face_mm"] - rail["front_mm"]
     stop = rail["stop_thickness_mm"]
@@ -46,7 +47,7 @@ def get_drawer_runner(thing, **kwargs):
         length = kwargs["short_length_mm"]
     if sample:
         length = rail["sample_length_mm"]
-        holes = [length/2]
+        holes = [rail["front_mm"]+length/2]
     # Print on the board face, with the countersinks opening upwards.
     rounded(thing,size=(length,h,p),radius=rail["corner_radius_mm"])
     if not sample and not short:
@@ -94,6 +95,10 @@ def get_drawer_height(thing, **kwargs):
     rounded(thing,size=(reach+fence,span,web),radius=jig["corner_radius_mm"])
     rounded(thing,pos=(0,-nose,0),size=(fence,span+2*nose,web+lip),
             radius=jig["fence_radius_mm"])
+    if jig.get("setback_mm"):
+        # Both end tabs register the front of a recessed rail when the gauge is flipped.
+        for y in (-nose,span):
+            block(thing,(fence-.5,y,0),(jig["setback_mm"]+.5,nose,web))
     window = (span-3*rim)/2
     for y in (rim,2*rim+window):
         rounded(thing,pos=(fence+rim,y,-1),size=(reach-2*rim,window,web+2),
@@ -113,20 +118,30 @@ def print_part(**kwargs):
     data = kwargs.get("data", {})
     folder = kwargs.get("folder", Path.cwd())
     resolution = kwargs.get("resolution", 96)
-    builders = dict(drawer_runner=get_drawer_runner, drawer_test=get_drawer_runner,
+    from working_fiesta import carrier_body
+    builders = dict(drawer_fiesta_carrier=carrier_body,drawer_fiesta_test=get_drawer_runner,
+                    drawer_fiesta_width=get_drawer_width,drawer_fiesta_height=get_drawer_height,drawer_runner=get_drawer_runner, drawer_test=get_drawer_runner,
+                    drawer_drill_guide=working_drill_guide.get_drawer_drill_guide,
                     drawer_width=get_drawer_width, drawer_height=get_drawer_height)
     thing = dict(components=[], components_objects=[], components_string=[])
     builders[data["oobb_type"]](thing, **data)
     oobb.opsc_make_object(str(folder/"3dpr.scad"),thing["components"],
                           mode="3dpr",resolution=resolution)
+    if data["oobb_type"]=="drawer_drill_guide":
+        working_drill_guide.thread_cut(path=folder/"3dpr.scad",grip=thing["grip"],**data)
+    if data["oobb_type"]=="drawer_fiesta_carrier":
+        from working_fiesta import finish_carrier
+        finish_carrier(path=folder/"3dpr.scad",**data)
     mesh = export_stl(folder,"3dpr")
     if not mesh.is_volume or mesh.body_count != 1 or abs(mesh.bounds[0,2]) > 0.001:
         raise ValueError(f"Check print mesh {folder}")
     result = dict(watertight=mesh.is_watertight, solids=mesh.body_count,
                   dimensions_mm=mesh.extents.round(4).tolist(), volume_mm3=round(mesh.volume,2))
-    if data["oobb_type"] in ("drawer_runner","drawer_test"):
+    if data["oobb_type"]=="drawer_drill_guide":
+        result.update(working_drill_guide.check_print(mesh=mesh,**data))
+    if data["oobb_type"] in ("drawer_runner","drawer_test","drawer_fiesta_test"):
         rail = data["runner"]
-        holes = data.get("hole_centres_from_front_mm",[rail["sample_length_mm"]/2])
+        holes = [x-rail["front_mm"] for x in data.get("hole_centres_from_front_mm",[])] or [rail["sample_length_mm"]/2]
         for x in holes:
             for z, dia in ((0,rail["bore_mm"]), (rail["projection_mm"],rail["sink_mm"])):
                 ring = [math.hypot(a-x,b-rail["hole_axis_mm"]) for a,b,c in mesh.vertices
@@ -155,10 +170,20 @@ def records(**kwargs):
 def main(**kwargs):
     items = list(records(**kwargs))
     for folder,data in items:
-        if data["oobb_type"] != "drawer_cabinet":
+        if data["oobb_type"] == "drawer_fiesta_tub":
+            from working_fiesta_tub import print_bin
+            print_bin(folder=folder,data=data)
+        elif data["oobb_type"] == "drawer_corner_tool":
+            import working_corner_tools
+            working_corner_tools.make(folder=folder,data=data)
+        elif data["oobb_type"] not in ("drawer_cabinet","drawer_fiesta_cabinet"):
             print_part(folder=folder,data=data)
     from working_cabinet import build
     build(items=items)
+    import working_tool_assembly
+    working_tool_assembly.main(items=items)
+    import working_fiesta
+    working_fiesta.build(items=items)
 
 
 if __name__ == "__main__":

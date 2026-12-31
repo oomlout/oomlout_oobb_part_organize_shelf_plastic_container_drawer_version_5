@@ -1,0 +1,135 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: fiesta_dm183
+taxonomy_5: half_sheet
+run_scad: true
+run_solidcraft: false
+title: Fiesta DM183 tall half-sheet shelf
+oobb_type: drawer_fiesta_cabinet
+sheet_fraction: 1
+hardware_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+drill_source: oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm
+face_source: oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_face_m14_5_mm
+runner_source: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left
+right_source: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right
+jig_source: oobb_part_organize_shelf_drawer_fiesta_dm183_tool_height_spacer
+gauge_source: oobb_part_organize_shelf_drawer_fiesta_dm183_tool_width_spacer
+test_source: oobb_part_organize_shelf_drawer_fiesta_dm183_tool_lip_test
+carrier_source: oobb_part_organize_shelf_drawer_fiesta_dm183_carrier
+container:
+  sku: DM183
+  brand: Fiesta
+  capacity_ml: 1000
+  across_mm: 120
+  deep_mm: 175
+  high_mm: 77
+  reference_depth_mm: 175
+  lip_height_mm: 72.5
+  lip_bearing_width_mm: 117.5
+  neck_width_mm: 110
+  corner_radius_mm: 16
+  material: Clear polypropylene tub and lid
+  catalogue_id: packaging_takeaway_container_rectangle_1000_ml_capacity_175_mm_width_120_mm_height_77_mm_depth_fiesta_dm183
+  source: https://github.com/oomlout/oomp_packaging_version_5/tree/611dbbe0427bf52afe7eeaad0b146fcedbc8905b/parts/packaging_takeaway_container_rectangle_1000_ml_capacity_175_mm_width_120_mm_height_77_mm_depth_fiesta_dm183
+  listing: https://www.nisbets.co.uk/large-plastic-microwave-container/dm183
+  cad: source_file/fiesta_dm183/working.scad
+  sha256: d291498cab0ceda026c5eab8ab675f2b2ea845422358ce9ebef4b2f00e418582
+  profile_note: OOMP model with the original lid and tub rotated through 90 degrees for short end entry.
+    The listed closed envelope is 175 x 120 x 77 mm. The 5 mm shoulder, 1.25 mm flange inset, taper, 16 mm
+    corner radius and thin wall are catalogue estimates. Verify lid, shoulder, seat and withdrawal with real
+    tubs before batch printing.
+stock:
+  material: MDF
+  sheet_mm:
+  - 1220
+  - 2440
+  kerf_mm: 3
+  depth_mm: 195
+  min_panel_mm:
+  - 500
+  - 230
+  approved_strip_mm: 195
+  max_panel_mm:
+  - 3300
+  - 2160
+  - 80
+  source: https://www.diy.com/services/timber-cutting
+  evidence: Two identical cabinets from one full sheet. The factory width gives the upright height.
+    The published minimum panel is 500 x 230 mm. The local shop has agreed to long 195 mm strips.
+    Stop after eleven strips with 262 mm still to cut. Finish the last strip and all plates in the workshop.
+    Allow 3 mm for every saw pass. Two 586 mm panels leave 42 mm after both kerfs. Verify actual stock first.
+  bays: 4
+  rows: 14
+  anchorage_reference: https://professionals.lincolnshire.gov.uk/downloads/file/1071/hsb152-fitted-fixed-and-fastened
+  min_pitch_mm: 84
+  minimum_top_mm: 8
+  increment_mm: 1
+  preferred_cap_mm: 1
+  cap_mm: 586
+  upright_mm: 1220
+  selection: Four 124 mm openings plus five 18 mm uprights require exactly 586 mm. Preserve the bay gauges.
+printing:
+  template: source_file/print_profiles/default.3mf
+  printer: Bambu Lab P1S 0.4 nozzle
+  usable_mm:
+  - 240
+  - 222
+  gap_mm: 4
+  include_fit_samples: true
+  slots:
+    rails: 4
+    gauges: 3
+    brackets: 2
+    cosmetics: 3
+  evidence: P1S profile. Separate four PETG runner plates, one PLA tool plate, three PLA bracket plates and
+    one PLA cosmetics plate. Keep the optional collar separate.
+  rail_layout_note: 21 horizontal and 7 turned rails per plate. Start at Y30 to clear the P1S 18 x 28 mm exclusion zone.
+  rail_pitch_mm: 10.6
+  rail_rows: 21
+  rail_columns: 7
+  origin_mm:
+  - 10
+  - 30
+project_url: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_plastic_container_drawer_version_5
+saw_guide:
+  sheet: S01
+  sets: [A, B]
+  store: B&Q
+  finishing_station: Workshop
+  note: Cut twelve 195 mm strips first. Keep ten uprights full length. Cut two 586 mm plates each from strips 11 and 12.
+  panel_roles:
+    C01: Bottom
+    C02: Top
+build_note: Use both width gauges on bare MDF. Centre the lid before sliding between the grips. Bench test
+  the rim, stops, screws and board thickness. Brace and secure the shelf against tipping before loading.
+  Load capacity is unverified.
+assembly_steps:
+- action: test
+  text: Fit both short samples to scrap 124 mm apart between the MDF faces. Try the clear tub. Clamp a width
+    gauge level with the bottom of a loose upright to form a ledge.
+- action: first
+  text: Hook the height gauge over the front. Fit the left runner 16 mm back on U01, with the stop at the
+    rear. Use both countersunk holes.
+- action: repeat
+  text: Fit 14 rows at 85.9 mm pitch. Rest the gauge on each runner for the next. Repeat on both faces of each divider and inside each
+    end panel. Stagger left and right screws.
+- action: frame
+  text: Sandwich U01 and U05 between C01 and C02. Square up and fit deep front corners and flat rear braces.
+    Turn the tabs onto the horizontal panels.
+- action: divider
+  upright: U02
+  text: Space U02 from U01 with both 124 mm gauges. Clamp square, remove the gauges and fit four slotted
+    T brackets.
+- action: divider
+  upright: U03
+  text: Space U03 from U02 with both 124 mm gauges. Clamp square, remove the gauges and fit four slotted
+    T brackets.
+- action: divider
+  upright: U04
+  text: Space U04 from U03 with both 124 mm gauges. Clamp square, remove the gauges and fit four slotted
+    T brackets.
+- action: load
+  text: Secure against tipping. Slide the clear tubs in short end first. Support the base on withdrawal.
+    Try one optional carrier before making more.
+tub_source: oobb_part_organize_shelf_drawer_fiesta_dm183_tub

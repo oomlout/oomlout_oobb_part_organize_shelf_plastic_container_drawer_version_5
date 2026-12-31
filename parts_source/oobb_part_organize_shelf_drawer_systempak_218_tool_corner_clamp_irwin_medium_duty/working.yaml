@@ -1,0 +1,193 @@
+bracket_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+build_note: The clamp, jaw neck and stock rubber pads have not been measured. Confirm
+  bar clearance and pad retention before use. Release and reposition if the bar obstructs
+  the drill. Never apply the full rated force of the clamp to these printed jaws.
+hardware: &id001
+  bore_mm: 7.6
+  brace: oobb_part_organize_shelf_bracket_rear_brace_l_flat_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth
+  brace_depth_mm: 44
+  brace_mirror: oobb_part_organize_shelf_bracket_rear_brace_l_flat_mirror_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth
+  brace_offset_mm: 60
+  brace_reference: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5/blob/main/output/rear_braces.md
+  bracket_names:
+    brace: rear flat L
+    brace_mirror: rear flat mirror
+    corner: front deep L
+    corner_mirror: front deep mirror
+    tee: long slotted T
+  cap: oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat
+  cap_diameter_mm: 14
+  cap_fit_taper_mm: 0.075
+  cap_height_mm: 3.6
+  cap_roof_mm: 1
+  channel_mm: 18.2
+  corner: oobb_part_organize_shelf_bracket_corner_l_deep_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth
+  corner_mirror: oobb_part_organize_shelf_bracket_corner_l_deep_mirror_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth
+  cosmetic_source: https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/0a796c099cbdbc52c32564ef57ad13948472860a
+  countersink_deg: 120
+  evidence: Deep open L and mirror at the four front corners. The shelf repo deep_corner
+    design retains the 30 mm face pitch and 15 mm grip. The 4 mm face, 30 mm screw
+    setback and 10 mm tab margin give 44 mm overall. Check the top edge screw against
+    the upper runner fixing on U01 before drilling. Long slotted T brackets at all
+    six divider joints per face. The 18.2 mm channels grip both boards. The T edge
+    screw sits 7.5 mm in from the front or rear edge, centred on the 15 mm grip. Flat
+    reinforced L and mirror at the rear corners, following the local shelf repo (config/brackets/stock.yaml
+    and working_brackets.front_screws). Turn the two hands so the edge tab sits on
+    each horizontal cap. Edge screws enter through the top or bottom into the upright.
+    Omit the crossing 30 mm upright hole on every bracket. Use both horizontal holes
+    and the 60 mm upright hole on rear braces. Keep the existing flat Confirmat adapter
+    and cap on each used hole. The existing 50 mm reference screw is a trial size.
+    Check MDF pilots, seating and loaded clearances on scrap. Source meshes pinned
+    below.
+  fastener: M7 Confirmat
+  front_corner_depth_mm: 44
+  front_edge_setback_mm: 30
+  grip_mm: 15
+  hex_key_mm: 4
+  offset_mm: 30
+  plate_mm: 4
+  rear_edge_setback_mm: 30
+  runner_end_evidence: The two top outer rails stop at 179 mm, leaving 1 mm to the
+    standard 15 mm rear grip. Each uses the existing staggered screw pattern. Only
+    the opposing full rail stops the pot. Trial the centred top drawers for skew and
+    verify the lid clears the front L during travel.
+  runner_end_gap_mm: 1
+  screw: hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m7_diameter_50_mm_length
+  screw_diameter_mm: 7
+  screw_head_mm: 10
+  screw_length_mm: 50
+  screw_rim_mm: 0.6
+  screw_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/7df478f50cf92084d5dbda9fcf0860dd3f27233a
+  seat: oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat
+  seat_bore_mm: 7.4
+  seat_diameter_mm: 12
+  seat_height_mm: 2.6
+  seat_mouth_depth_mm: 0.8
+  seat_mouth_mm: 10.4
+  source: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5
+  source_sha256:
+    brace: b5bd733a0fb52bab40ca192b9fdc1bf9aecc7c4d178ad2d1eb5550f1468cbb4a
+    brace_mirror: 847da6a9a131b639ec8d5c134cb4faea6feaeef07d2728d4673325ea6bcb5242
+    cap: 51fb0326408e25d4d25177048ff6526aca9074039e1066abc1a17f8f855a47cd
+    corner: 6cd7998c53a3ca6a2ae28bad664a47f45b9caeddbb1c3ffa194ea20e5763f95b
+    corner_mirror: 7ef69a8e0d8821ac6377a83adb120cd61e4ce236107d33d60163c158eb1abfe5
+    screw: e77b4962b4530ecc2ed501878bce97e5176603c6c47589ab1bda537840441738
+    seat: 9c1c0bf4410da4f77d22e27e98234836f9979ed91eb710b3cc84f03154e9c573
+    tee: b8941eef117ea57eef11f917fc20aea2f05214820bc7050c8863894796a2d69f
+  tee: oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_long_30_mm_offset_19_mm_depth
+  tee_edge_setback_mm: 7.5
+  wall_mm: 1.5
+oobb_details:
+  bracket_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+  build_note: The clamp, jaw neck and stock rubber pads have not been measured. Confirm
+    bar clearance and pad retention before use. Release and reposition if the bar
+    obstructs the drill. Never apply the full rated force of the clamp to these printed
+    jaws.
+  hardware: *id001
+  oobb_type: drawer_corner_tool
+  printing: &id002
+    evidence: OOBB base P1S profile. Black PETG for rails and fit samples, teal PLA
+      brackets, sunflower PLA gauges, M7 Confirmat adapters and caps. Print in supplied
+      orientation. Verify lip fit, material creep and the flat gauge and raised fence
+      before production.
+    gap_mm: 4
+    include_fit_samples: true
+    pairs_per_plate: 8
+    printer: Bambu Lab P1S 0.4 nozzle
+    rail_zone_mm:
+    - 220
+    - 220
+    slots:
+      brackets: 2
+      cosmetics: 3
+      gauges: 3
+      rails: 4
+    template: source_file/print_profiles/default.3mf
+    usable_mm:
+    - 240
+    - 222
+  run_scad: true
+  run_solidcraft: false
+  stock_mm: 18
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: organize_shelf_drawer
+  taxonomy_4: systempak_218
+  taxonomy_5: tool
+  taxonomy_6: corner_clamp_irwin_medium_duty
+  title: Slide-on corner jaws for IRWIN Quick-Grip 300 mm Medium-Duty
+  tool: &id003
+    bar_depth_mm: 19
+    bar_length_mm: 440
+    bar_width_mm: 6
+    cheek_mm: 4
+    coupon_mm: 8
+    evidence: IRWIN specifies 81 mm throat. A third-party medium replacement pad lists
+      a 27.46 x 42.486 x 9.801 mm envelope. This does not verify the actual pad, neck
+      or shape. Trial slide dimensions include clearance. Test the small coupon before
+      printing jaws. Keep stock pads installed.
+    grip_gap_mm: 4
+    guide_hole_mm: 6.6
+    inside_back_mm: 35
+    inside_half_mm: 17.5
+    instructions:
+    - Print the short slot coupon first. Slide it over each installed pad from the
+      free end. Check both lips capture the rubber pad without pinching the rigid
+      neck. Stop if loose or tight. Measure and update the slot dimensions before
+      printing the jaws.
+    - Slide the concave jaw onto the outside pad to its stop. The V cradles the outside
+      corner.
+    - Fit the convex jaw to the inside pad. Close along the 45 degree bisector.
+    - Position the rear brace first. Keep the bar outside the bracket face and the
+      printed jaws beyond the grip tabs. Check both boards seat, the butt joint is
+      closed and the corner is square. Apply light pressure only.
+    jaw_end_mm: 69
+    kind: quick
+    material: PLA, six walls. No load rating. Hand snug on scrap only.
+    model: IRWIN Quick-Grip 300 mm / 12 inch Medium-Duty
+    neck_opening_mm: 25
+    opening_mm: 300
+    outside_back_mm: 22
+    outside_half_mm: 24
+    pad_reference: https://cults3d.com/en/3d-model/tool/pad-for-medium-size-clamps-for-irwin-quick-grip-and-for-dewalt
+    pieces:
+      coupon: 1
+      inside: 1
+      outside: 1
+    slot_depth_mm: 11.5
+    slot_width_mm: 30
+    source: https://www.irwin.de/uploads/eu/products/brochure/24_workholding.pdf
+    steps:
+    - - coupon
+      - clamp
+    - - outside
+    - - inside
+    - []
+    stop_mm: 3
+    test_length_mm: 42.486
+    test_thickness_mm: 9.801
+    test_width_mm: 27.46
+    throat_mm: 81
+    walls: 6
+oobb_type: drawer_corner_tool
+printing: *id002
+run_scad: true
+run_solidcraft: false
+stock_mm: 18
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+taxonomy_5: tool
+taxonomy_6: corner_clamp_irwin_medium_duty
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+title: Slide-on corner jaws for IRWIN Quick-Grip 300 mm Medium-Duty
+tool: *id003

@@ -1,0 +1,78 @@
+project: Fiesta fully printed drawer
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 2
+files:
+- file: working.3mf
+  sha256: 2ebaacd191610fd26df9643b0f7800c361341348fb0c7224f46281efa0bad5ba
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_organize_shelf_drawer_fiesta_dm183_tub
+    name: Open bin
+    source_stls:
+    - parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tub/3dpr.stl
+    source_sha256:
+    - 43036a83a351a9d2d3d426e79117d08a7c511037a86b68bb24d6d6b88c31c696
+    objects:
+    - name: Printed DM183 tub
+      filament: 1
+    printed_pieces: 1
+    notes: Print the open bin base down. Remove support under the flange and check
+      that the seat is flat. Fit directly to the runners or lower it into the separate
+      printed carrier. Support the base on removal. Intended for dry workshop parts.
+  - plate: 2
+    catalogue_plate: 2
+    part_id: oobb_part_organize_shelf_drawer_fiesta_dm183_carrier
+    name: Matching carrier
+    source_stls:
+    - parts/oobb_part_organize_shelf_drawer_fiesta_dm183_carrier/3dpr.stl
+    source_sha256:
+    - 62c9966af2e011fb47ed68eb3cf61808e790f04d0373782d077af14ae3ae9736
+    objects:
+    - name: DM183 collar and pull
+      filament: 2
+    printed_pieces: 1
+    notes: Print rim down. Drop the printed tub in from above.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 1
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#000000'
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 4
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: normal(auto)
+slice_validation:
+- file: working.3mf
+  sha256: 2ebaacd191610fd26df9643b0f7800c361341348fb0c7224f46281efa0bad5ba
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 1
+    gcode_bytes: 3975579
+    warnings: ''
+    pause_after_mm: []
+  - plate: 2
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 3911857
+    warnings: ''
+    pause_after_mm: []

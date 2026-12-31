@@ -1,13 +1,13 @@
-# SystemPAK 218 drawer shelf
+# SystemPAK 218 and Fiesta DM183 drawer shelves
 
 <!-- workshop:start -->
-One full sheet of MDF makes two identical half-height cabinets for clear 2.2 litre tubs. Each tub slides in short end first and hangs from its long side lips. Print the fit samples and try one real tub before cutting the frame.
+Choose the 56-drawer Fiesta DM183 shelf for one-litre tubs or the 32-drawer SystemPAK 218 shelf for 2.2-litre tubs. Each plan cuts two matching 1256 mm tall frames from a full sheet of MDF. Each print project supplies one frame. The tubs slide short end first on their long side lips. Try the fit samples with one real tub before cutting the frame.
 
-[Cut sheet (PDF)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/cutting.pdf) · [Cut list (CSV)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/cut_list.csv) · [Full assembly guide (PDF)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/assembly_instructions.pdf) · [One shelf (3MF)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/working.3mf) · [Print plates](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/plates.yaml) · [Panel labels](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/labels.pdf) · [Rear brace view](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/assembly/rear.png) · [Loaded front view](showcase/spacing.jpg) · [Offline assembly guide (HTML)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/assembly_instructions.html) · [Saw order](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/saw.csv) · [Bill of materials](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/bom.csv) · [Rebuild](README_AI.md)
+[SystemPAK shelf (3MF)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/working.3mf) · [SystemPAK assembly (PDF)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/assembly_instructions.pdf) · [Fiesta shelf (3MF)](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/working.3mf) · [Fiesta assembly and cuts (PDF)](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/assembly_instructions.pdf) · [Rebuild](README_AI.md)
 
-[![Half-height shelf with clear drawers and two tubs pulled forward](showcase/in-use.jpg)](showcase/workshop.blend)
+[![Eight rows of clear SystemPAK tubs on the left and fourteen rows of labelled Fiesta drawers on the right](showcase/in-use.jpg)](showcase/workshop.blend)
 
-*Blender view of the installed runners and deep front corners. The clear tubs use the estimated OOMP moulding. Empty bays expose the runners.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
+*Both cabinets stand 1256 mm tall. The SystemPAK shelf on the left has a few empty bays to show the runners. The Fiesta shelf on the right uses the optional printed carriers. The labels are examples and the clear tubs use estimated OOMP profiles.* [Open the Blender scene](showcase/workshop.blend) · [Rebuild this example](README_AI.md)
 
 **Before you print** — Confirm the actual lip profile and screw fit. Brace the frame and secure it against tipping before loading.
 
@@ -17,22 +17,41 @@ AI-generated design and renders. Physical fit and load capacity are unverified.
 ## Parts
 
 <!-- oomp:readme:start -->
-**24 containers · 4 bays × 6 rows**  
-605 × 950.5 × 195 mm MDF frame before brackets. Cut two 605 mm caps and 5 identical 914.5 mm uprights. All seven panels are 195 mm deep and 18 mm thick.
+## Fiesta DM183 · 4 bays × 14 rows
 
-**One full sheet makes two sets.** Set the saw to 195 mm for 5 full-length rips. Set 914.5 mm for 10 crosscuts, two on each strip. The [saw order](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/saw.csv) allows 3 mm per cut. The agreed strips are narrower than [B&Q’s published minimum](https://www.diy.com/services/timber-cutting).
+586 × 1256 × 195 mm before brackets. Each shelf uses five 1220 mm uprights and two 586 mm panels. The layout uses 95.27% of the 1220 x 2440 mm sheet.
 
-Each strip leaves a finished 605 × 195 mm panel. Use four for two tops and two bottoms. Keep K02 as a spare.
+**One full sheet makes two matching cabinets.** Set the saw to 195 mm. Cut 12 strips across the 1220 mm sheet width, allowing 3 mm kerf each time. The first 10 are uprights. With the local strip agreement, request 11 cuts at [B&Q](https://www.diy.com/services/timber-cutting) and keep the 262 mm remainder. Finish the last strip in the workshop. Set the saw to 586 mm for two plates from each of the last two strips. Allow for a 64 mm side offcut and two 42 mm end trims. [Saw order](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/saw.csv) | [Panel labels](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/labels.pdf) | [Runner holes](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/holes.csv)
 
-For cuts 16–19, **set the workshop saw to 605 mm**. Cut the 2440 × 230 mm wide offcut into 4 equal pieces of 605 × 230 mm. The last cut leaves 8 mm waste.
+Print 56 rails per hand for one shelf. Fit two screws per rail, 224 in total. Set the rail front 16 mm back. Use the 85.9 mm pitch gauge. Reuse the tools on plate 1 and repeat plates 2 to 9 for the second cabinet. The labelled carriers and printed tubs are optional. [Parts list](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/bom.csv)
+
+[Print one shelf](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/working.3mf) · [Cut sheet](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/cutting.pdf) · [Assembly guide](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/assembly_instructions.pdf) · [Offline viewer](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/assembly_instructions.html)
+
+![Fiesta shelf with optional label carriers](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/full_unit.jpg)
+
+[Fiesta cut sheet (PDF)](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/cutting.pdf) · [Fiesta carrier (3MF)](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_carrier/working.3mf) · [Printable tub (3MF)](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tub/working.3mf) · [Complete printed drawer (3MF)](output/fiesta_dm183_drawer/working.3mf)
+
+## SystemPAK 218
+
+[SystemPAK cut sheet (PDF)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/cutting.pdf) · [SystemPAK cut list (CSV)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/cut_list.csv) · [Print plates](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/plates.yaml) · [Rear brace view](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/assembly/rear.png) · [Loaded front view](showcase/spacing.jpg) · [Offline assembly guide (HTML)](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/assembly_instructions.html) · [Bill of materials](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/bom.csv)
+
+**32 containers · 4 bays × 8 rows**
+
+605 × 1256 × 195 mm MDF frame before brackets. Cut two 605 mm caps and 5 identical 1220 mm uprights. All seven panels are 195 mm deep and 18 mm thick.
+
+**One full sheet makes two matching cabinets.** Set the saw to 195 mm. Cut 12 strips across the 1220 mm sheet width, allowing 3 mm kerf each time. The first 10 are uprights. With the local strip agreement, request 11 cuts at [B&Q](https://www.diy.com/services/timber-cutting) and keep the 262 mm remainder. Finish the last strip in the workshop. Set the saw to 605 mm for two plates from each of the last two strips. Allow for a 64 mm side offcut and two 4 mm end trims. [Saw order](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/saw.csv) | [Panel labels](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/labels.pdf) | [Runner holes](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/holes.csv)
+
+For one cabinet, use 31 full rails per hand and one short rail per hand. Use 128 runner screws.
 
 **Print one shelf** with [working.3mf](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/working.3mf) and the [plate list](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/plates.yaml). Reuse the gauges from plate 1 on the second cabinet. Repeat plates 2 to 9 without the two fit samples. Use the supplied flat orientation and check the gauge after cooling.
 
 [Plate 1](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/print_plate_01.png) · [Plate 2](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/print_plate_02.png) · [Plate 3](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/print_plate_03.png) · [Plate 4](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/print_plate_04.png) · [Plate 5](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/print_plate_05.png) · [Plate 6](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/print_plate_06.png) · [Plate 7](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/print_plate_07.png) · [Plate 8](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/print_plate_08.png) · [Plate 9](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/print_plate_09.png)
 
+Plate 1 includes the [corner guide](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm/README.md) and [two-sided guide](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_face_m14_5_mm/README.md) with built-in fences. Print both cylinders M14 opening down. Fit a [steel bush](https://www.aliexpress.com/item/1005013362189122.html) with a 5 mm bore and M14 × 1.5 thread. Use the short tip on front L and T tabs and the long tip on their arms. Exclude the triangular rear braces. Clamp the work and guide before drilling.
+
 The 195 mm pot sits flush with both MDF edges. The stops catch the body 0.75 mm below the lip. The left holes are at [30, 150] mm and the right holes at [45, 165] mm from the front.
 
-The 128.75 mm bays leave 3.85 mm of estimated lip support and 0.85 mm neck clearance on each side. The 146.7 mm pitch leaves 12.7 mm between tubs. The first pot sits 23.4 mm above the bottom with 23.6 mm above the top pot. Check a real loaded pair before printing the batch. Support the tub during withdrawal.
+The 128.75 mm bays leave 3.85 mm of estimated lip support and 0.85 mm neck clearance on each side. The 148.1 mm pitch leaves 14.1 mm between tubs. The first pot sits 24.8 mm above the bottom with 24.5 mm above the top pot. Check a real loaded pair before printing the batch. Support the tub during withdrawal.
 
 **Top row only** — Use the two 179 mm runners from plate 5 on U01 (left) and U05 (right). Keep the front edges flush. The full runner opposite each short one stops the pot. Check for skew and centre the lid as it passes the corner grips.
 
@@ -42,7 +61,7 @@ Plate 6 holds the deep M7 Confirmat front corners and slotted tees. Plate 7 hold
 
 1. Check the lip on two test pieces. Clamp the width gauge to the bottom of a loose upright as a ledge.
 2. Hook the gauge over the front. Fit the left runner flush at the front of U01, stop at the rear. Seat both screws in their countersinks.
-3. Remove the ledge. Rest the gauge on the last rail and repeat up each working face. Fit short rails only at the top of U01 and U05. Keep a full runner opposite each one.
+3. Remove the ledge. Index from the last rail for eight rows at 148.1 mm pitch. Fit short rails only at the top of U01 and U05. Keep a full runner opposite each one.
 4. Enclose U01 and U05 between C01 and C02. Square the frame. Fit deep front corners and flat rear braces. Drive each front tab screw through the top or bottom, 30 mm from the front edge. Leave the crossing upright hole open.
 5. Slide U02 in from the front. Space it from U01 with both gauges. Remove them and fit four slotted tees. Use both horizontal holes and the edge tab on each.
 6. Slide U03 in from the front. Space it from U02 with both gauges. Remove them and fit four slotted tees. Use both horizontal holes and the edge tab on each.
@@ -51,37 +70,72 @@ Plate 6 holds the deep M7 Confirmat front corners and slotted tees. Plate 7 hold
 
 Per shelf | Individual file or item | Use
 ---:|---|---
-23 | [Left rail](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl) | 
-2 | [Width gauge](parts/oobb_part_organize_shelf_drawer_systempak_218_width_spacer/3dpr.stl) | 
-1 | [Height gauge](parts/oobb_part_organize_shelf_drawer_systempak_218_height_spacer/3dpr.stl) | 
-2 | [Lip test sample](parts/oobb_part_organize_shelf_drawer_systempak_218_lip_test/3dpr.stl) | Trial only
-2 | [M7 Confirmat front deep L](source_file/hardware/oobb_part_organize_shelf_bracket_corner_l_deep_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth.stl) | 
-12 | [M7 Confirmat long slotted T](source_file/hardware/oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_long_30_mm_offset_19_mm_depth.stl) | 
-2 | [M7 Confirmat front deep mirror](source_file/hardware/oobb_part_organize_shelf_bracket_corner_l_deep_mirror_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth.stl) | 
-60 | [M7 Confirmat adapter](source_file/hardware/oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat.stl) | 
-60 | [M7 Confirmat cap](source_file/hardware/oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat.stl) | 
-96 | 3.5 x 20 mm countersunk wood screw | Runner
+31 | [Left rail](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl) | —
+2 | [Width gauge](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_width_spacer/3dpr.stl) | —
+1 | [Height gauge](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_height_spacer/3dpr.stl) | —
+2 | [Lip test sample](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_lip_test/3dpr.stl) | Trial only
+2 | [M7 Confirmat front deep L](source_file/hardware/oobb_part_organize_shelf_bracket_corner_l_deep_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth.stl) | —
+12 | [M7 Confirmat long slotted T](source_file/hardware/oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_long_30_mm_offset_19_mm_depth.stl) | —
+2 | [M7 Confirmat front deep mirror](source_file/hardware/oobb_part_organize_shelf_bracket_corner_l_deep_mirror_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth.stl) | —
+60 | [M7 Confirmat adapter](source_file/hardware/oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat.stl) | —
+60 | [M7 Confirmat cap](source_file/hardware/oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat.stl) | —
+128 | 3.5 x 20 mm countersunk wood screw | Runner
 60 | 7 x 50 mm Confirmat screw | Bracket fixing, 4 mm hex key. Trial length
-24 | SystemPAK 218 | Clear, with lid
-23 | [Right rail](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/3dpr.stl) | 
-2 | [M7 Confirmat rear flat L](source_file/hardware/oobb_part_organize_shelf_bracket_rear_brace_l_flat_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth.stl) | 
-2 | [M7 Confirmat rear flat mirror](source_file/hardware/oobb_part_organize_shelf_bracket_rear_brace_l_flat_mirror_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth.stl) | 
+32 | SystemPAK 218 | Clear, with lid
+31 | [Right rail](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/3dpr.stl) | —
+2 | [M7 Confirmat rear flat L](source_file/hardware/oobb_part_organize_shelf_bracket_rear_brace_l_flat_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth.stl) | —
+2 | [M7 Confirmat rear flat mirror](source_file/hardware/oobb_part_organize_shelf_bracket_rear_brace_l_flat_mirror_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth.stl) | —
 1 | [Short left rail](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left_short/3dpr.stl) | Top outer upright only
 1 | [Short right rail](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right_short/3dpr.stl) | Top outer upright only
+1 | [Corner guide](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm/3dpr.stl) | Short tip for front L and T tabs.
+1 | [MDF edge guide](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_face_m14_5_mm/3dpr.stl) | Long tip for L and T arms
+1 | M14 x 1.5 / 5 mm bush | Steel drill bushing. https://www.aliexpress.com/item/1005013362189122.html
+
+## Assembly tools
+
+![Corner clamps and drill guides fitted to brackets](showcase/tool-overview.jpg)
+
+[Both drill guides (3MF)](output/drill_guides/working.3mf) · [18 mm edge guide (3MF)](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_face_m14_5_mm/working.3mf) · [Broad-face corner guide (3MF)](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm/working.3mf) · [M6 clamp (3MF)](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/working.3mf) · [Quick-Grip jaws (3MF)](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_irwin_medium_duty/working.3mf)
+
+[Drill guide contact sheet](showcase/guide-alignments.png) · [T tab end stops](showcase/guide-tee.png) · [Guided drilling positions (PDF)](showcase/guide-alignments.pdf) · [Both guides on the board](showcase/guide-fit.png) · [Locator cross-sections](showcase/guide-section.png) · [Tools in use](showcase/tool-overview.jpg)
 
 ## Individual designs
 
-[Half-height cabinet](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/README.md)
+[Fiesta DM183 optional label carrier and pull](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_carrier/README.md)
 
-<a href="parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/working.jpg" width="245" alt="Half-height cabinet"></a>
+<a href="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_carrier/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_carrier/working.jpg" width="245" alt="Fiesta DM183 optional label carrier and pull"></a>
 
-[Flat-print front and height gauge](parts/oobb_part_organize_shelf_drawer_systempak_218_height_spacer/README.md)
+[Fiesta DM183 tall half-sheet shelf](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/README.md)
 
-<a href="parts/oobb_part_organize_shelf_drawer_systempak_218_height_spacer/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_height_spacer/working.jpg" width="245" alt="Flat-print front and height gauge"></a>
+<a href="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/working.jpg" width="245" alt="Fiesta DM183 tall half-sheet shelf"></a>
 
-[Lip fit sample](parts/oobb_part_organize_shelf_drawer_systempak_218_lip_test/README.md)
+[Left Fiesta lip runner](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left/README.md)
 
-<a href="parts/oobb_part_organize_shelf_drawer_systempak_218_lip_test/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_lip_test/working.jpg" width="245" alt="Lip fit sample"></a>
+<a href="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left/working.jpg" width="245" alt="Left Fiesta lip runner"></a>
+
+[Right Fiesta lip runner](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right/README.md)
+
+<a href="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right/working.jpg" width="245" alt="Right Fiesta lip runner"></a>
+
+[Fiesta front and pitch gauge](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tool_height_spacer/README.md)
+
+<a href="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tool_height_spacer/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tool_height_spacer/working.jpg" width="245" alt="Fiesta front and pitch gauge"></a>
+
+[Fiesta rim fit sample](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tool_lip_test/README.md)
+
+<a href="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tool_lip_test/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tool_lip_test/working.jpg" width="245" alt="Fiesta rim fit sample"></a>
+
+[Fiesta bay spacing gauge](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tool_width_spacer/README.md)
+
+<a href="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tool_width_spacer/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tool_width_spacer/working.jpg" width="245" alt="Fiesta bay spacing gauge"></a>
+
+[Fiesta DM183 printable replacement tub](parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tub/README.md)
+
+<a href="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tub/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tub/working.jpg" width="245" alt="Fiesta DM183 printable replacement tub"></a>
+
+[SystemPAK 218 tall half-sheet shelf](parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/README.md)
+
+<a href="parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/working.jpg" width="245" alt="SystemPAK 218 tall half-sheet shelf"></a>
 
 [Left lip runner with under-lip stop](parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/README.md)
 
@@ -99,7 +153,31 @@ Per shelf | Individual file or item | Use
 
 <a href="parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right_short/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right_short/working.jpg" width="245" alt="Short right lip runner for the top outside corner"></a>
 
-[Bay width spacer](parts/oobb_part_organize_shelf_drawer_systempak_218_width_spacer/README.md)
+[Slide-on corner jaws for IRWIN Quick-Grip 300 mm Medium-Duty](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_irwin_medium_duty/README.md)
 
-<a href="parts/oobb_part_organize_shelf_drawer_systempak_218_width_spacer/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_width_spacer/working.jpg" width="245" alt="Bay width spacer"></a>
+<a href="parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_irwin_medium_duty/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_irwin_medium_duty/working.jpg" width="245" alt="Slide-on corner jaws for IRWIN Quick-Grip 300 mm Medium-Duty"></a>
+
+[Open corner clamp with two captive M6 drives](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/README.md)
+
+<a href="parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/working.jpg" width="245" alt="Open corner clamp with two captive M6 drives"></a>
+
+[Broad-face corner guide for the bracket edge tabs](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm/README.md)
+
+<a href="parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm/working.jpg" width="245" alt="Broad-face corner guide for the bracket edge tabs"></a>
+
+[Two-sided 18 mm MDF edge guide for the bracket face](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_face_m14_5_mm/README.md)
+
+<a href="parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_face_m14_5_mm/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_face_m14_5_mm/working.jpg" width="245" alt="Two-sided 18 mm MDF edge guide for the bracket face"></a>
+
+[Flat-print front and height gauge](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_height_spacer/README.md)
+
+<a href="parts/oobb_part_organize_shelf_drawer_systempak_218_tool_height_spacer/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_tool_height_spacer/working.jpg" width="245" alt="Flat-print front and height gauge"></a>
+
+[Lip fit sample](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_lip_test/README.md)
+
+<a href="parts/oobb_part_organize_shelf_drawer_systempak_218_tool_lip_test/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_tool_lip_test/working.jpg" width="245" alt="Lip fit sample"></a>
+
+[Bay width spacer](parts/oobb_part_organize_shelf_drawer_systempak_218_tool_width_spacer/README.md)
+
+<a href="parts/oobb_part_organize_shelf_drawer_systempak_218_tool_width_spacer/working.jpg"><img src="parts/oobb_part_organize_shelf_drawer_systempak_218_tool_width_spacer/working.jpg" width="245" alt="Bay width spacer"></a>
 <!-- oomp:readme:end -->

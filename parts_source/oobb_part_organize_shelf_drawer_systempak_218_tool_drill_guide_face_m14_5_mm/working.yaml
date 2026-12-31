@@ -1,0 +1,262 @@
+bracket_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+build_note: Print M14 opening down and locating tip up. Use the steel bush and clamp
+  securely before drilling. Physical fit remains untested.
+drill: &id003
+  alignment: Use the 3 mm tip on the 4 mm plate. Align the long cheeks with the horizontal
+    arm before pressing down.
+  archive: https://ro.pricearchive.org/aliexpress.com/item/1005013362189122
+  bearing_evidence: The front L and the T have matching 21.2 mm wide arms. The 21.7
+    mm channel clears each side by 0.25 mm. Fill both cheeks back to the transverse
+    arm, 30 mm minus half the arm width and clearance. Beyond the end step down to
+    18.5 mm for the board. The stop is 3.5 mm high on the 4 mm plate. Exclude both
+    triangular rear corner braces.
+  bearing_mm: 16
+  bed_relief_mm: 0.4
+  bit_clearance_mm: 5.6
+  bit_mm: 5
+  boss_mm: 70
+  edge_chamfer_mm: 1.5
+  edge_evidence: The front L bore is 30 mm from the end plus 4 mm of plate. Both T
+    tabs measure 81.2 mm across in the catalogue mesh. A 92 mm grip leaves a 44.5
+    mm flat radius after the bevel. At 45 degrees the pad returns around both exposed
+    ends while clearing both front L hands and MDF. Allow 0.25 mm per side and verify
+    on printed parts.
+  end_stop_mm: 3.5
+  evidence: AliExpress required browser verification. The archive for item 1005013362189122
+    identifies an M14 x 1.5 knurled steel guide. The requested M5 denotes a 5 mm bit
+    bore. The shaft length and head dimensions are unverified. Measure the threaded
+    length below the shoulder before use. Allow up to 16 mm. The runout and conical
+    transition follow that depth. Single-start right-hand metric thread with a trial
+    radial print allowance on both major and minor radii.
+  fence_clearance_mm: 0.25
+  fence_depth_mm: 5
+  fit_check: Test the steel insert by hand. Its shoulder must seat flat with no wobble
+    or bottoming. Check the bit clears all plastic and has enough length for the guide,
+    bracket and pilot depth. Test on scrap. Verify actual pilot diameter and depth
+    for the fastener and MDF.
+  fit_note: The 21.7 mm channel wraps both bracket walls. The 18.5 mm opening beyond
+    the arm locates on both sides of the 18 mm board. Press the U onto the end of
+    the arm with the tip centred.
+  flank_angle_deg: 60
+  illustrative_head_height_mm: 6
+  illustrative_head_mm: 20
+  instructions: &id001
+  - Print the complete long-tip cylinder with the M14 opening against the bed. Keep
+    supports out of the bore.
+  - Place both cheeks around the narrow board edge. Slide the stop against a front
+    L arm or either horizontal T arm. Exclude the triangular rear braces.
+  - Screw the steel bush in by hand. Check the shoulder seats and the bit clears the
+    plastic.
+  - Secure the work and guide before drilling. Test depth on scrap. Leave the crossing
+    upright hole empty.
+  knurl_count: 48
+  knurl_depth_mm: 0.85
+  knurl_rows: 5
+  lead_mm: 1.6
+  listing: https://www.aliexpress.com/item/1005013362189122.html
+  material: PLA, 0.4 mm nozzle, print with thread opening down and nub up
+  minimum_contact_mm2: 95
+  mode: face
+  nub_evidence: The catalogue bracket throat is 7.6 mm. The revised tip leaves 0.20
+    mm radial clearance and a 0.80 mm wall around the 5.6 mm bit passage. Verify free
+    seating in printed bores without forcing. The full flat cylinder carries the pressing
+    load.
+  nub_length_mm: 3
+  nub_mm: 7.2
+  pad_radius_mm: 0.6
+  press_note: Slide both cheeks of the 70 mm guide around the bracket on the narrow
+    edge of the MDF. The straight tip enters the bare bore while the disc bears on
+    the plate.
+  print_evidence: Print M14 opening down with a clear bore. Allow 0.4 mm radial and
+    axial relief at the first layers. A conical lead starts the internal thread above
+    the bed. At the blind end a 52 degree roof measured from horizontal closes down
+    to the bit clearance without a flat bridge. Do not add support in the threads.
+  quantity: 1
+  relief_mm: 1
+  roof_angle_deg: 52
+  safety: https://www.ccohs.ca/oshanswers/safety_haz/power_tools/drills.html
+  scope: Use the front L corners and the front and rear T brackets. Exclude the triangular
+    rear corner braces.
+  segments: 80
+  shoulder_height_mm: 27
+  steps: &id002
+  - - body
+  - []
+  - - bush
+  - []
+  stock_clearance_mm: 0.25
+  supported_brackets:
+  - corner
+  - corner_mirror
+  - tee
+  tee_end_check_mm: 9
+  tee_end_evidence: Check the two returns 9 mm from the bore towards the exposed edge,
+    within the straight end of the T tab. Require at least 2 mm of plastic beyond
+    each clearance gap.
+  tee_end_min_wall_mm: 2
+  tee_rotation_deg: 45
+  tee_span_mm: 81.2
+  thread_depth_mm: 16
+  thread_major_mm: 14
+  thread_pitch_mm: 1.5
+  thread_radial_allowance_mm: 0.22
+drill_source: oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm
+face: &id004
+  alignment: Use the 3 mm tip on the 4 mm plate. Align the long cheeks with the horizontal
+    arm before pressing down.
+  bearing_evidence: The front L and the T have matching 21.2 mm wide arms. The 21.7
+    mm channel clears each side by 0.25 mm. Fill both cheeks back to the transverse
+    arm, 30 mm minus half the arm width and clearance. Beyond the end step down to
+    18.5 mm for the board. The stop is 3.5 mm high on the 4 mm plate. Exclude both
+    triangular rear corner braces.
+  boss_mm: 70
+  end_stop_mm: 3.5
+  fence_depth_mm: 5
+  fit_note: The 21.7 mm channel wraps both bracket walls. The 18.5 mm opening beyond
+    the arm locates on both sides of the 18 mm board. Press the U onto the end of
+    the arm with the tip centred.
+  instructions: *id001
+  knurl_count: 48
+  mode: face
+  nub_length_mm: 3
+  press_note: Slide both cheeks of the 70 mm guide around the bracket on the narrow
+    edge of the MDF. The straight tip enters the bare bore while the disc bears on
+    the plate.
+  steps: *id002
+  stock_clearance_mm: 0.25
+hardware: &id005
+  bore_mm: 7.6
+  brace: oobb_part_organize_shelf_bracket_rear_brace_l_flat_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth
+  brace_depth_mm: 44
+  brace_mirror: oobb_part_organize_shelf_bracket_rear_brace_l_flat_mirror_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth
+  brace_offset_mm: 60
+  brace_reference: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5/blob/main/output/rear_braces.md
+  bracket_names:
+    brace: rear flat L
+    brace_mirror: rear flat mirror
+    corner: front deep L
+    corner_mirror: front deep mirror
+    tee: long slotted T
+  cap: oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat
+  cap_diameter_mm: 14
+  cap_fit_taper_mm: 0.075
+  cap_height_mm: 3.6
+  cap_roof_mm: 1
+  channel_mm: 18.2
+  corner: oobb_part_organize_shelf_bracket_corner_l_deep_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth
+  corner_mirror: oobb_part_organize_shelf_bracket_corner_l_deep_mirror_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth
+  cosmetic_source: https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/0a796c099cbdbc52c32564ef57ad13948472860a
+  countersink_deg: 120
+  evidence: Deep open L and mirror at the four front corners. The shelf repo deep_corner
+    design retains the 30 mm face pitch and 15 mm grip. The 4 mm face, 30 mm screw
+    setback and 10 mm tab margin give 44 mm overall. Check the top edge screw against
+    the upper runner fixing on U01 before drilling. Long slotted T brackets at all
+    six divider joints per face. The 18.2 mm channels grip both boards. The T edge
+    screw sits 7.5 mm in from the front or rear edge, centred on the 15 mm grip. Flat
+    reinforced L and mirror at the rear corners, following the local shelf repo (config/brackets/stock.yaml
+    and working_brackets.front_screws). Turn the two hands so the edge tab sits on
+    each horizontal cap. Edge screws enter through the top or bottom into the upright.
+    Omit the crossing 30 mm upright hole on every bracket. Use both horizontal holes
+    and the 60 mm upright hole on rear braces. Keep the existing flat Confirmat adapter
+    and cap on each used hole. The existing 50 mm reference screw is a trial size.
+    Check MDF pilots, seating and loaded clearances on scrap. Source meshes pinned
+    below.
+  fastener: M7 Confirmat
+  front_corner_depth_mm: 44
+  front_edge_setback_mm: 30
+  grip_mm: 15
+  hex_key_mm: 4
+  offset_mm: 30
+  plate_mm: 4
+  rear_edge_setback_mm: 30
+  runner_end_evidence: The two top outer rails stop at 179 mm, leaving 1 mm to the
+    standard 15 mm rear grip. Each uses the existing staggered screw pattern. Only
+    the opposing full rail stops the pot. Trial the centred top drawers for skew and
+    verify the lid clears the front L during travel.
+  runner_end_gap_mm: 1
+  screw: hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m7_diameter_50_mm_length
+  screw_diameter_mm: 7
+  screw_head_mm: 10
+  screw_length_mm: 50
+  screw_rim_mm: 0.6
+  screw_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/7df478f50cf92084d5dbda9fcf0860dd3f27233a
+  seat: oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat
+  seat_bore_mm: 7.4
+  seat_diameter_mm: 12
+  seat_height_mm: 2.6
+  seat_mouth_depth_mm: 0.8
+  seat_mouth_mm: 10.4
+  source: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5
+  source_sha256:
+    brace: b5bd733a0fb52bab40ca192b9fdc1bf9aecc7c4d178ad2d1eb5550f1468cbb4a
+    brace_mirror: 847da6a9a131b639ec8d5c134cb4faea6feaeef07d2728d4673325ea6bcb5242
+    cap: 51fb0326408e25d4d25177048ff6526aca9074039e1066abc1a17f8f855a47cd
+    corner: 6cd7998c53a3ca6a2ae28bad664a47f45b9caeddbb1c3ffa194ea20e5763f95b
+    corner_mirror: 7ef69a8e0d8821ac6377a83adb120cd61e4ce236107d33d60163c158eb1abfe5
+    screw: e77b4962b4530ecc2ed501878bce97e5176603c6c47589ab1bda537840441738
+    seat: 9c1c0bf4410da4f77d22e27e98234836f9979ed91eb710b3cc84f03154e9c573
+    tee: b8941eef117ea57eef11f917fc20aea2f05214820bc7050c8863894796a2d69f
+  tee: oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_long_30_mm_offset_19_mm_depth
+  tee_edge_setback_mm: 7.5
+  wall_mm: 1.5
+oobb_details:
+  bracket_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+  build_note: Print M14 opening down and locating tip up. Use the steel bush and clamp
+    securely before drilling. Physical fit remains untested.
+  drill: *id003
+  drill_source: oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm
+  face: *id004
+  hardware: *id005
+  oobb_type: drawer_drill_guide
+  printing: &id006
+    evidence: OOBB base P1S profile. Black PETG for rails and fit samples, teal PLA
+      brackets, sunflower PLA gauges, M7 Confirmat adapters and caps. Print in supplied
+      orientation. Verify lip fit, material creep and the flat gauge and raised fence
+      before production.
+    gap_mm: 4
+    include_fit_samples: true
+    pairs_per_plate: 8
+    printer: Bambu Lab P1S 0.4 nozzle
+    rail_zone_mm:
+    - 220
+    - 220
+    slots:
+      brackets: 2
+      cosmetics: 3
+      gauges: 3
+      rails: 4
+    template: source_file/print_profiles/default.3mf
+    usable_mm:
+    - 240
+    - 222
+  run_scad: true
+  run_solidcraft: false
+  stock_mm: 18
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: organize_shelf_drawer
+  taxonomy_4: systempak_218
+  taxonomy_5: tool
+  taxonomy_6: drill_guide_face_m14_5_mm
+  title: Two-sided 18 mm MDF edge guide for the bracket face
+oobb_type: drawer_drill_guide
+printing: *id006
+run_scad: true
+run_solidcraft: false
+stock_mm: 18
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+taxonomy_5: tool
+taxonomy_6: drill_guide_face_m14_5_mm
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+title: Two-sided 18 mm MDF edge guide for the bracket face

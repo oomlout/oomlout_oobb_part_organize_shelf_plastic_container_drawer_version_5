@@ -1,0 +1,7 @@
+// Dimensions in mm. Preview with F5. Set travel for the open position.
+travel = 0; // [0:0.5:175]
+explode = 0; // [0:0.1:1]
+show_stock = true;
+color("#292d33") translate(travel*[0, -1, 0]+explode*[0, 0, 95]) multmatrix([[1.0, 0.0, 0.0, 0.0], [0.0, 1.0, 0.0, 0.0], [0.0, 0.0, 1.0, 0.0], [0.0, 0.0, 0.0, 1.0]]) import("3dpr.stl",convexity=24);
+color("#292d33") translate(travel*[0, 0, 0]+explode*[0, 0, 0]) multmatrix([[0.0, 0.0, 1.0, -62.0], [1.0, 0.0, 0.0, -71.50548753795582], [0.0, 1.0, 0.0, 63.5], [0.0, 0.0, 0.0, 1.0]]) import("../oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left/3dpr.stl",convexity=24);
+color("#292d33") translate(travel*[0, 0, 0]+explode*[0, 0, 0]) multmatrix([[0.0, 0.0, -1.0, 62.0], [1.0, 0.0, 0.0, -71.50548753795582], [0.0, -1.0, 0.0, 72.5], [0.0, 0.0, 0.0, 1.0]]) import("../oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right/3dpr.stl",convexity=24);

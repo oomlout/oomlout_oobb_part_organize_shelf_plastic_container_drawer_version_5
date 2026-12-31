@@ -1,0 +1,16 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: fiesta_dm183
+taxonomy_5: runner_right
+run_scad: true
+run_solidcraft: false
+title: Right Fiesta lip runner
+oobb_type: drawer_runner
+hand: right
+hole_centres_from_front_mm:
+- 60
+- 135
+build_note: Use the same length at every level. Fit the stop towards the back. Measure screw positions from
+  the front MDF edge.
+runner_source: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left

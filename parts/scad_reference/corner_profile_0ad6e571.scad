@@ -1,0 +1,1 @@
+module corner_profile_0ad6e571() { hull() { translate([100,32.5,0]) cylinder(r=14.5,h=16); translate([32.5,100,0]) cylinder(r=14.5,h=16); } }

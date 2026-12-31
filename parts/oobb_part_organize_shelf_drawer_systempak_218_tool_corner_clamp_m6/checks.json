@@ -1,0 +1,632 @@
+{
+  "pieces": {
+    "cap": {
+      "file": "cap.stl",
+      "quantity": 2,
+      "dimensions_mm": [
+        32.0,
+        32.0,
+        3.0
+      ]
+    },
+    "frame": {
+      "file": "3dpr.stl",
+      "quantity": 1,
+      "dimensions_mm": [
+        180.5,
+        180.5,
+        52.0
+      ]
+    },
+    "keeper": {
+      "file": "keeper.stl",
+      "quantity": 2,
+      "dimensions_mm": [
+        32.0,
+        25.0,
+        4.5
+      ]
+    },
+    "shoe": {
+      "file": "shoe.stl",
+      "quantity": 2,
+      "dimensions_mm": [
+        32.0,
+        25.0,
+        17.5
+      ]
+    },
+    "wheel": {
+      "file": "wheel.stl",
+      "quantity": 2,
+      "dimensions_mm": [
+        32.0,
+        32.0,
+        13.0
+      ]
+    }
+  },
+  "grid": [
+    {
+      "region": "arm",
+      "centre_mm": [
+        112.5,
+        -18.5
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        120.0,
+        -18.5
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        127.5,
+        -18.5
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        112.5,
+        -11.0
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        120.0,
+        -11.0
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        127.5,
+        -11.0
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        112.5,
+        -3.5
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        120.0,
+        -3.5
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        127.5,
+        -3.5
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        112.5,
+        4.0
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        120.0,
+        4.0
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        127.5,
+        4.0
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        112.5,
+        11.5
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        120.0,
+        11.5
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        127.5,
+        11.5
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "fixed jaw",
+      "centre_mm": [
+        112.5,
+        32.5
+      ],
+      "hole": "m6",
+      "depth_mm": 52
+    },
+    {
+      "region": "fixed jaw",
+      "centre_mm": [
+        120.0,
+        32.5
+      ],
+      "hole": "m3",
+      "depth_mm": 52
+    },
+    {
+      "region": "fixed jaw",
+      "centre_mm": [
+        127.5,
+        32.5
+      ],
+      "hole": "m6",
+      "depth_mm": 52
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        -18.5,
+        112.5
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        -18.5,
+        120.0
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        -18.5,
+        127.5
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        -11.0,
+        112.5
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        -11.0,
+        120.0
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        -11.0,
+        127.5
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        -3.5,
+        112.5
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        -3.5,
+        120.0
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        -3.5,
+        127.5
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        4.0,
+        112.5
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        4.0,
+        120.0
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        4.0,
+        127.5
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        11.5,
+        112.5
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        11.5,
+        120.0
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "arm",
+      "centre_mm": [
+        11.5,
+        127.5
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "fixed jaw",
+      "centre_mm": [
+        32.5,
+        112.5
+      ],
+      "hole": "m6",
+      "depth_mm": 52
+    },
+    {
+      "region": "fixed jaw",
+      "centre_mm": [
+        32.5,
+        120.0
+      ],
+      "hole": "m3",
+      "depth_mm": 52
+    },
+    {
+      "region": "fixed jaw",
+      "centre_mm": [
+        32.5,
+        127.5
+      ],
+      "hole": "m6",
+      "depth_mm": 52
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        49.7335,
+        92.1599
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        55.0368,
+        97.4632
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        60.3401,
+        102.7665
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        55.0368,
+        86.8566
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        60.3401,
+        92.1599
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        65.6434,
+        97.4632
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        60.3401,
+        81.5533
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        65.6434,
+        86.8566
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        70.9467,
+        92.1599
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        65.6434,
+        76.25
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        70.9467,
+        81.5533
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        76.25,
+        86.8566
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        70.9467,
+        70.9467
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        76.25,
+        76.25
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        81.5533,
+        81.5533
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        76.25,
+        65.6434
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        81.5533,
+        70.9467
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        86.8566,
+        76.25
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        81.5533,
+        60.3401
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        86.8566,
+        65.6434
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        92.1599,
+        70.9467
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        86.8566,
+        55.0368
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        92.1599,
+        60.3401
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        97.4632,
+        65.6434
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        92.1599,
+        49.7335
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        97.4632,
+        55.0368
+      ],
+      "hole": "m3",
+      "depth_mm": 16
+    },
+    {
+      "region": "bridge",
+      "centre_mm": [
+        102.7665,
+        60.3401
+      ],
+      "hole": "m6",
+      "depth_mm": 16
+    }
+  ],
+  "hole_count": {
+    "m6": 26,
+    "m3": 37
+  },
+  "travel_mm": [
+    0,
+    1.5,
+    3
+  ],
+  "jam_seat_clearance_mm": 1.2,
+  "tip_gap_mm": 1.25,
+  "release_gap_mm": 0.0,
+  "maximum_opening_mm": 21,
+  "screw_withdrawal_mm": 4.2
+}

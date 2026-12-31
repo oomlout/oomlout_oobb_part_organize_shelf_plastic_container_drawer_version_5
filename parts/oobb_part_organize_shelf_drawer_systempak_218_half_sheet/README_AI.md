@@ -1,5 +1,5 @@
 <!-- oomp:readme:start -->
-# Half-height cabinet · AI notes
+# SystemPAK 218 tall half-sheet shelf · AI notes
 
 <!-- workshop:start -->
 ## Recreate this design
@@ -10,20 +10,20 @@ Full ID `oobb_part_organize_shelf_drawer_systempak_218_half_sheet`
 
 Input | Value
 ---|---
+`face_source` | `oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_face_m14_5_mm`
+`drill_source` | `oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm`
 `runner_source` | `oobb_part_organize_shelf_drawer_systempak_218_runner_left`
 `right_source` | `oobb_part_organize_shelf_drawer_systempak_218_runner_right`
 `short_left_source` | `oobb_part_organize_shelf_drawer_systempak_218_runner_left_short`
 `short_right_source` | `oobb_part_organize_shelf_drawer_systempak_218_runner_right_short`
-`gauge_source` | `oobb_part_organize_shelf_drawer_systempak_218_width_spacer`
-`jig_source` | `oobb_part_organize_shelf_drawer_systempak_218_height_spacer`
+`gauge_source` | `oobb_part_organize_shelf_drawer_systempak_218_tool_width_spacer`
+`jig_source` | `oobb_part_organize_shelf_drawer_systempak_218_tool_height_spacer`
 `sheet_fraction` | `1`
 `stock.material` | `MDF`
 `stock.sheet_mm` | `[1220, 2440]`
 `stock.kerf_mm` | `3`
 `stock.min_panel_mm` | `[500, 230]`
 `stock.max_panel_mm` | `[3300, 2160, 80]`
-`stock.approved_strip_mm` | `195`
-`stock.source` | `https://www.diy.com/services/timber-cutting`
 
 Inspect the resolved cabinet, its measured clearances and its bill of materials from the repository root.
 
@@ -47,7 +47,7 @@ print(d["layout"]["capacity"], check["clearance_mm"])
 
 Run `python working_oomp_populate.py` to resolve shared dimensions into `parts_source/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/working.yaml`. Check the `oobb_details` mapping, then run `python working_oomp.py` and `python action_make_all.py`. The project uses OOBB and OpenSCAD. Print the individual STLs in the exported orientations. Regenerate and validate the P1S plates in Bambu Studio with `python working_3mf.py --slice`. Check the file digest and slice results in `plates.yaml`. Physical print tests remain open.
 
-**Check the result** — Compare the selected design against its reference dimensions. Record outstanding fit checks in the source definition. The saw order covers two sets. Use four finished ends for two tops and two bottoms. Divide the wide K01 offcut into four equal pieces. Keep K02 as a spare. Check the intact tab, neck, lip and loaded slide. Verify actual MDF, edge fastenings, bracing and wall restraint. No load rating or tested print profile.
+**Check the result** — Compare the selected design against its reference dimensions. Record outstanding fit checks in the source definition. Use the full factory width for all uprights. Check the actual sheet width and kerf before cutting both 605 mm plates from one strip. Only 4 mm of waste remains after both cuts. Check the intact tab, neck, lip and loaded slide. Verify actual MDF, edge fastenings, bracing and wall restraint. No load rating or tested print profile.
 
 [Mesh and fit checks](checks.json) · [Assembly](assembly.scad)
 <!-- workshop:end -->
@@ -60,9 +60,13 @@ Edit the [source definition](../../config/part_details/oobb_part_organize_shelf_
 
 [Populated record](../../parts_source/oobb_part_organize_shelf_drawer_systempak_218_half_sheet/working.yaml) · [Generated record](working.yaml)
 
-[gauge_source](../../config/part_details/oobb_part_organize_shelf_drawer_systempak_218_width_spacer/working.yaml)
+[drill_source](../../config/part_details/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm/working.yaml)
 
-[jig_source](../../config/part_details/oobb_part_organize_shelf_drawer_systempak_218_height_spacer/working.yaml)
+[face_source](../../config/part_details/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_face_m14_5_mm/working.yaml)
+
+[gauge_source](../../config/part_details/oobb_part_organize_shelf_drawer_systempak_218_tool_width_spacer/working.yaml)
+
+[jig_source](../../config/part_details/oobb_part_organize_shelf_drawer_systempak_218_tool_height_spacer/working.yaml)
 
 [right_source](../../config/part_details/oobb_part_organize_shelf_drawer_systempak_218_runner_right/working.yaml)
 

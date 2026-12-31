@@ -11,11 +11,11 @@ Open a 3MF in Bambu Studio and select the listed plate.
 
 | Plate | Design | Pieces | Print notes |
 | --- | --- | --- | --- |
-| 1 | [Setting gauges](../../parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet) | 3 | Print flat with the front fence up. Check straightness and both cooled widths. |
-| 2 | [Rail pairs 01-06](../../parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet) | 14 | Test the two short samples first. |
-| 3 | [Rail pairs 07-12](../../parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet) | 12 | Fit the closer front hole on the left of each bay. |
-| 4 | [Rail pairs 13-18](../../parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet) | 12 | Fit the closer front hole on the left of each bay. |
-| 5 | [Rail pairs 19-24](../../parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet) | 12 | One short runner on each top outside wall. Keep a stopped rail opposite. |
+| 1 | [Setting gauges and drill guides](../../parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet) | 5 | M14 openings down. Locating tips and built-in stops up. |
+| 2 | [Rail pairs 01-08](../../parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet) | 18 | Test the two short samples first. |
+| 3 | [Rail pairs 09-16](../../parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet) | 16 | Fit the closer front hole on the left of each bay. |
+| 4 | [Rail pairs 17-24](../../parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet) | 16 | Fit the closer front hole on the left of each bay. |
+| 5 | [Rail pairs 25-32](../../parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet) | 16 | One short runner on each top outside wall. Keep a stopped rail opposite. |
 | 6 | [M7 Confirmat deep front corners and tees](../../parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet) | 10 | Deep corners and slotted divider tees for the front. |
 | 7 | [M7 Confirmat flat rear braces](../../parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet) | 4 | Unmodified flat triangular braces. Two of each hand. |
 | 8 | [M7 Confirmat rear slotted tees](../../parts/oobb_part_organize_shelf_drawer_systempak_218_half_sheet) | 6 | Rear divider joints. |

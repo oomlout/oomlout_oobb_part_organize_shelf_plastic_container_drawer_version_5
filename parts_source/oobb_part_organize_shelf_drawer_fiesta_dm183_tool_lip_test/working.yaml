@@ -1,0 +1,82 @@
+build_note: Check two test sections on scrap MDF at the measured opening. Try the
+  tub and carrier before printing all runners.
+gauge: &id001
+  corner_radius_mm: 4
+  evidence: (870 - 7 x 18) / 6. Print twice and check the cooled length. Use both
+    between bare MDF faces.
+  material: PLA or PETG
+  quantity: 2
+  rim_mm: 6
+  span_mm: 124
+  thickness_mm: 8
+  width_mm: 32
+  window_radius_mm: 6
+gauge_source: oobb_part_organize_shelf_drawer_fiesta_dm183_tool_width_spacer
+oobb_details:
+  build_note: Check two test sections on scrap MDF at the measured opening. Try the
+    tub and carrier before printing all runners.
+  gauge: *id001
+  gauge_source: oobb_part_organize_shelf_drawer_fiesta_dm183_tool_width_spacer
+  oobb_type: drawer_fiesta_test
+  quantity: 2
+  run_scad: true
+  run_solidcraft: false
+  runner: &id002
+    bore_mm: 3.5
+    corner_radius_mm: 2
+    evidence: Set back 16 mm to clear the 15 mm front grip. Stop below the lip on
+      the straight rear wall of the tapered OOMP tub. The 175 mm lid sits approximately
+      flush at the front with 20 mm behind it. The full 5 mm stop fits ahead of the
+      rear grip. Stagger both screw pairs and keep them beyond the Confirmat paths.
+    front_mm: 16
+    head_max_mm: 7.4
+    height_mm: 9
+    hole_axis_mm: 4.5
+    included_angle_deg: 90
+    material: PETG, prototype
+    projection_mm: 6
+    sample_length_mm: 34
+    screw_evidence: OOMP display mesh converted to mm, 20 mm overall with a 6.8 mm
+      head. Illustrative seating. Check the purchased head against the countersink.
+    screw_length_mm: 20
+    screw_mm: 3.5
+    screw_sha256: 0d102e51f1582fed42a7c23556ba2b1ec14001f6609b945eaea4e2cc4d24d279
+    screw_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_20_mm_length_screwtite_710fy
+    sink_mm: 7.8
+    stock_mm: 18
+    stop_drop_mm: 0.75
+    stop_face_mm: 169.9
+    stop_projection_mm: 25
+    stop_radius_mm: 1.5
+    stop_thickness_mm: 5
+    wood_screw: hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_20_mm_length_screwtite_710fy
+  runner_source: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: organize_shelf_drawer
+  taxonomy_4: fiesta_dm183
+  taxonomy_5: tool
+  taxonomy_6: lip_test
+  title: Fiesta rim fit sample
+oobb_type: drawer_fiesta_test
+quantity: 2
+run_scad: true
+run_solidcraft: false
+runner: *id002
+runner_source: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: fiesta_dm183
+taxonomy_5: tool
+taxonomy_6: lip_test
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+title: Fiesta rim fit sample

@@ -1,0 +1,21 @@
+{
+  "watertight": true,
+  "solids": 1,
+  "dimensions_mm": [
+    120.0,
+    175.0,
+    76.5
+  ],
+  "volume_mm3": 94999.56,
+  "open_capacity_ml": 1095.8,
+  "physical_fit_verified": false,
+  "centre_from_front_mm": {
+    "bare": 87.50549,
+    "carrier": 88.01183
+  },
+  "carrier_clearance_mm": [
+    0.6000000000000014,
+    0.5999999999999943
+  ],
+  "lip_support_mm": 4.0
+}

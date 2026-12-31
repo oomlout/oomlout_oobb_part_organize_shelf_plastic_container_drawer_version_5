@@ -93,8 +93,12 @@ oobb_details:
         material: PETG, prototype
         projection_mm: 6.375
         sample_length_mm: 34
+        screw_evidence: OOMP display mesh converted to mm, 20 mm overall with a 6.8
+            mm head. Illustrative seating. Check the purchased head against the countersink.
         screw_length_mm: 20
         screw_mm: 3.5
+        screw_sha256: 0d102e51f1582fed42a7c23556ba2b1ec14001f6609b945eaea4e2cc4d24d279
+        screw_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_20_mm_length_screwtite_710fy
         sink_mm: 7.8
         stock_mm: 18
         stop_drop_mm: 0.75
@@ -102,6 +106,7 @@ oobb_details:
         stop_projection_mm: 22
         stop_radius_mm: 1.5
         stop_thickness_mm: 6
+        wood_screw: hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_20_mm_length_screwtite_710fy
     taxonomy_1: oobb
     taxonomy_2: part
     taxonomy_3: organize_shelf_drawer
@@ -160,8 +165,13 @@ oomlout_ai_roboclick_1:
                     material: PETG, prototype
                     projection_mm: 6.375
                     sample_length_mm: 34
+                    screw_evidence: OOMP display mesh converted to mm, 20 mm overall
+                        with a 6.8 mm head. Illustrative seating. Check the purchased
+                        head against the countersink.
                     screw_length_mm: 20
                     screw_mm: 3.5
+                    screw_sha256: 0d102e51f1582fed42a7c23556ba2b1ec14001f6609b945eaea4e2cc4d24d279
+                    screw_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_20_mm_length_screwtite_710fy
                     sink_mm: 7.8
                     stock_mm: 18
                     stop_drop_mm: 0.75
@@ -169,6 +179,7 @@ oomlout_ai_roboclick_1:
                     stop_projection_mm: 22
                     stop_radius_mm: 1.5
                     stop_thickness_mm: 6
+                    wood_screw: hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_20_mm_length_screwtite_710fy
                 taxonomy_1: oobb
                 taxonomy_2: part
                 taxonomy_3: organize_shelf_drawer
@@ -204,7 +215,6 @@ oomlout_ai_roboclick_1:
     file_test: label_oomp.pdf
     retries_until_complete: 0
 oomp_key: oomp_oobb_part_organize_shelf_drawer_systempak_218_runner_left
-render_blender: true
 run_scad: true
 run_solidcraft: false
 runner: *id004

@@ -1,0 +1,40 @@
+{
+  "watertight": true,
+  "solids": 1,
+  "dimensions_mm": [
+    92.0,
+    92.0,
+    32.0
+  ],
+  "volume_mm3": 180068.92,
+  "tee_end_wall_mm": [
+    2.723,
+    2.723
+  ],
+  "clearance_mm": {
+    "nub_radial": 0.2,
+    "nub_floor": 0.25,
+    "bit_radial": 0.3,
+    "nub_wall": 0.8
+  },
+  "bed_opening_mm": 15.24,
+  "roof_angle_deg": 52,
+  "thread_diameters_mm": [
+    12.8162,
+    14.44
+  ],
+  "right_hand_pitch_mm": 1.5,
+  "physical_fit_verified": false,
+  "bearing_contact": {
+    "corner": {
+      "positions": 4,
+      "min_mm2": 122.47,
+      "max_mm2": 122.47
+    },
+    "tee": {
+      "positions": 12,
+      "min_mm2": 107.97,
+      "max_mm2": 107.97
+    }
+  }
+}

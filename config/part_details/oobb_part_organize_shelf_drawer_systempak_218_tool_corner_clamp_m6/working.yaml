@@ -1,0 +1,94 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+run_scad: true
+run_solidcraft: false
+oobb_type: drawer_corner_tool
+bracket_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+taxonomy_5: tool
+taxonomy_6: corner_clamp_m6
+title: Open corner clamp with two captive M6 drives
+tool:
+  kind: screw
+  source: https://github.com/oomlout/oomlout_oobb_holder_clamp_version_5/tree/main/parts/oobb_part_clamp_fancy_version_1
+  evidence: Use the original knurled wheel and cap from part_4 and part_5. The two locked 5.2 mm nuts
+    rotate in a captive round chamber as in that clamp. Here the chamber travels with a flat shoe.
+    A separate fixed nut in each tower feeds the bolt. Use a fully threaded hex bolt.
+  wheel_sha256: 9177abcc9d75765e793af099fd5ffa72d87f34d50e80ada8c7701ab1619a748a
+  cap_sha256: 1eb0573da6b76f84063509190068db4dd8e1eff401120d7732623d89993a779e
+  material: PLA, six walls. Bench prototype only. Check creep and layer adhesion before use.
+  walls: 6
+  pitch_mm: 15
+  axis_mm: 120
+  beam_mm: 29
+  web_mm: 16
+  wall_depth_mm: 52
+  jaw_axis_mm: 38
+  bridge_gap_mm: 6
+  jaw_width_mm: 21
+  back_mm: 46
+  radius_mm: 4
+  guide_radius_mm: 3.4
+  grid_radius_mm: 3.25
+  small_grid_radius_mm: 1.8
+  end_margin_mm: 6.5
+  diagonal_columns: 5
+  grid_evidence: OOBB basic 2 by 3 plate 3dpr.scad. Two M6 rows at 15 mm pitch with M3 midway on the 7.5 mm grid. Continue on the fixed jaws and rotate with the bridge. Leave the sliding nut towers solid around the M6 screw and slot.
+  travel_evidence: 46 mm outside reach less 21 mm tower, 17.5 mm shoe and 4.5 mm keeper gives 3 mm opening per jaw beyond the 18 mm board. The keeper meets the tower at full opening. Allow up to 1.2 mm screw take-up as the captive nuts transfer from the shoe to the keeper.
+  nut_slot_mm: 10.5
+  nut_depth_mm: 5.55
+  nut_flat_mm: 10
+  nut_thickness_mm: 5.2
+  jam_clearance_mm: 1.2
+  jam_radius_mm: 6.8
+  shoe_mm: 17.5
+  pad_width_mm: 32
+  pad_height_mm: 25
+  keeper_mm: 4.5
+  keeper_offset_mm: 11
+  keeper_seat_mm: 3.7
+  keeper_nut_flat_mm: 5.5
+  keeper_nut_thickness_mm: 2.4
+  keeper_bore_mm: 3.4
+  recess_mm: 0.6
+  countersink_mm: 6.4
+  tip_overrun_mm: 1.5
+  tip_well_mm: 2.75
+  wheel_mm: 13
+  wheel_head_mm: 4.4
+  wheel_cap_mm: 3
+  wheel_fixing_mm: 10.5
+  wheel_nut_floor_mm: 5.5
+  drive_pitch_mm: 1  # Standard coarse M6. Check before assembly.
+  drive_length_mm: 60
+  wheel_screw_mm: 12
+  keeper_screw_mm: 20
+  release_mm: 3
+  m6: hardware_nut_m6
+  m3: hardware_nut_m3
+  drive: hardware_set_screw_m6_60_mm_length
+  short: hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length
+  long: hardware_screw_countersunk_hex_head_black_m3_diameter_20_mm_length
+  hardware_evidence: Local OOMP hardware bolt and screw version 5 model_display.glb files converted from metres Y-up to mm Z-up. OOMP nut meshes measure 5.2 and 2.4 mm thick. Check the actual jam pair.
+  bolts_url: https://github.com/oomlout/oomp_hardware_bolt_version_5
+  screws_url: https://github.com/oomlout/oomp_hardware_screw_version_5
+  clearance_evidence: Move both drives from 111 to 120 mm to clear the 35 mm radius two-sided guide at the outer rear screw on each arm. The larger corner guide also clears the inner screw. Use before fitting dividers.
+  pad_evidence: Reduced height. The MDF starts 22 mm behind the bed face. Both pressure centres sit 16 mm in from the edge. The 25 mm contact pads leave 3.5 mm to the edge.
+  pieces:
+    frame: 1
+    shoe: 2
+    keeper: 2
+    wheel: 2
+    cap: 2
+  steps:
+    - [frame, tower]
+    - [wheel, wheel_nut, drive, cap, short]
+    - [keeper, keeper_nut, jam]
+    - [shoe, long]
+  instructions:
+    - Drop an M6 nut into each tower with a point down. Align the bores.
+    - Fit two M3 nuts and the fully threaded bolt in each wheel. Close with the cap and M3 x 12 screws. Wind through the tower nut.
+    - Load two M3 nuts in each keeper facing the tower. Slip it on. Lock the M6 pair together with thin spanners. Leave 1.5 mm of bolt tip beyond the pair.
+    - Enclose each pair in a shoe. Recess the M3 x 20 heads below the face. Check free rotation. Open each shoe up to 3 mm. Stop when the keeper touches the tower. Seat the 18 mm boards and tighten alternately by hand.
+build_note: Use for temporary positioning on 18 mm stock only. Check both screw tips clear the shoe floors and test the locked nuts and keeper travel on scrap. No load rating. Do not rely on printed clamps to support the cabinet.

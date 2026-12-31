@@ -1,0 +1,19 @@
+quantity,item,file,note
+56,Left rail,../oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left/3dpr.stl,
+2,Width gauge,../oobb_part_organize_shelf_drawer_fiesta_dm183_tool_width_spacer/3dpr.stl,
+1,Height gauge,../oobb_part_organize_shelf_drawer_fiesta_dm183_tool_height_spacer/3dpr.stl,
+2,Lip test sample,../oobb_part_organize_shelf_drawer_fiesta_dm183_tool_lip_test/3dpr.stl,Trial only
+2,M7 Confirmat front deep L,../../source_file/hardware/oobb_part_organize_shelf_bracket_corner_l_deep_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth.stl,
+12,M7 Confirmat long slotted T,../../source_file/hardware/oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_long_30_mm_offset_19_mm_depth.stl,
+2,M7 Confirmat front deep mirror,../../source_file/hardware/oobb_part_organize_shelf_bracket_corner_l_deep_mirror_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth.stl,
+60,M7 Confirmat adapter,../../source_file/hardware/oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat.stl,
+60,M7 Confirmat cap,../../source_file/hardware/oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat.stl,
+224,3.5 x 20 mm countersunk wood screw,,Runner
+60,7 x 50 mm Confirmat screw,,"Bracket fixing, 4 mm hex key. Trial length"
+56,Fiesta DM183,,"Clear, with lid"
+56,Right rail,../oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right/3dpr.stl,
+2,M7 Confirmat rear flat L,../../source_file/hardware/oobb_part_organize_shelf_bracket_rear_brace_l_flat_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth.stl,
+2,M7 Confirmat rear flat mirror,../../source_file/hardware/oobb_part_organize_shelf_bracket_rear_brace_l_flat_mirror_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth.stl,
+1,Corner guide,../oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm/3dpr.stl,Short tip for front L and T tabs.
+1,MDF edge guide,../oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_face_m14_5_mm/3dpr.stl,Long tip for L and T arms
+1,M14 x 1.5 / 5 mm bush,,Steel drill bushing. https://www.aliexpress.com/item/1005013362189122.html

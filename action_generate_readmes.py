@@ -40,33 +40,43 @@ def plain(value):
     return escape(" ".join(str(value).split())).replace("[", "&#91;").replace("]", "&#93;")
 
 
+def sheet_notes(data,prefix):
+    p,s = data["layout"],data["stock"]
+    count = 2*(p["bays"]+1)
+    saw = p["saw"]
+    store = sum(row["station"]==data["saw_guide"]["store"] for row in saw)
+    return (f'**One full sheet makes two matching cabinets.** Set the saw to {p["depth_mm"]} mm. '
+            f'Cut {count+2} strips across the {p["upright_mm"]} mm sheet width, allowing {s["kerf_mm"]} mm kerf each time. '
+            f'The first {count} are uprights. With the local strip agreement, request {store} cuts at '
+            f'[B&Q]({s["source"]}) and keep the {saw[store-1]["remainder_mm"]} mm remainder. '
+            f'Finish the last strip in the workshop. Set the saw to {p["width_mm"]} mm for two plates from each of the last two strips. '
+            f'Allow for a {p["strip_waste_mm"]} mm side offcut and two {p["plate_waste_mm"]} mm end trims. '
+            f'[Saw order]({prefix}saw.csv) | [Panel labels]({prefix}labels.pdf) | [Runner holes]({prefix}holes.csv)')
+
+
 def cabinet_notes(folder, prefix=""):
+
     data = yaml.safe_load((folder/"working.yaml").read_bytes())["oobb_details"]
     p = data["layout"]
-    saw = p["saw"]
-    n = p["bays"]+1
-    cap_blank = p["width_mm"]
-    start,end = p["offcut"][0],p["offcut"][-1]
     runner, jig, gauge = data["runner"],data["jig"],data["gauge"]
     gaps = json.loads((folder/"checks.json").read_bytes())["clearance_mm"]
     lines = []
-    lines.append(f'**{p["capacity"]} containers · {p["bays"]} bays × {p["rows"]} rows**  \n'
+    lines.append(f'**{p["capacity"]} containers · {p["bays"]} bays × {p["rows"]} rows**\n\n'
                  f'{p["width_mm"]} × {p["height_mm"]} × {p["depth_mm"]} mm MDF frame before brackets. '
                  f'Cut two {p["width_mm"]} mm caps and {p["bays"]+1} identical {p["upright_mm"]} mm uprights. '
                  f'All seven panels are {p["depth_mm"]} mm deep and {runner["stock_mm"]} mm thick.')
-    lines.append(f'**One full sheet makes two sets.** Set the saw to {p["depth_mm"]} mm for {n} full-length rips. '
-                 f'Set {p["upright_mm"]} mm for {2*n} crosscuts, two on each strip. The [saw order]({prefix}saw.csv) '
-                 f'allows {data["stock"]["kerf_mm"]} mm per cut. The agreed strips are narrower than '
-                 f'[B&Q’s published minimum]({data["stock"]["source"]}).')
-    lines.append(f'Each strip leaves a finished {cap_blank} × {p["depth_mm"]} mm panel. '
-                 'Use four for two tops and two bottoms. Keep K02 as a spare.')
-    lines.append(f'For cuts {start["step"]}–{end["step"]}, **set the workshop saw to {start["setting_mm"]} mm**. '
-                 f'Cut the {start["source_w_mm"]} × {start["span_mm"]} mm wide offcut into {len(p["offcut"])} equal pieces '
-                 f'of {start["setting_mm"]} × {start["span_mm"]} mm. The last cut leaves {end["remainder_mm"]} mm waste.')
+    lines.append(sheet_notes(data,prefix))
+    lines.append(f'For one cabinet, use {p["capacity"]-1} full rails per hand and one short rail per hand. Use {4*p["capacity"]} runner screws.')
     lines.append(f'**Print one shelf** with [working.3mf]({prefix}working.3mf) and the [plate list]({prefix}plates.yaml). '
                  'Reuse the gauges from plate 1 on the second cabinet. Repeat plates 2 to 9 without the two fit samples. '
                  'Use the supplied flat orientation and check the gauge after cooling.')
     lines.append(" · ".join(f'[Plate {i}]({prefix}print_plate_{i:02}.png)' for i in range(1,10)))
+    d = data["drill"]
+    tool = ("parts/" if prefix else "../")+data["drill_source"]
+    face_tool = ("parts/" if prefix else "../")+data["face_source"]
+    lines.append(f'Plate 1 includes the [corner guide]({tool}/README.md) and [two-sided guide]({face_tool}/README.md) with built-in fences. Print both cylinders M14 opening down. '
+                 f'Fit a [steel bush]({d["listing"]}) with a {d["bit_mm"]} mm bore and M{d["thread_major_mm"]} × {d["thread_pitch_mm"]} thread. '
+                 f'Use the short tip on front L and T tabs and the long tip on their arms. Exclude the triangular rear braces. Clamp the work and guide before drilling.')
     lines.append(f'The {data["container"]["deep_mm"]} mm pot sits flush with both MDF edges. '
                  f'The stops catch the body {runner["stop_drop_mm"]} mm below the lip. '
                  f'The left holes are at {data["left_holes_mm"]} mm and the right holes at {data["right_holes_mm"]} mm from the front.')
@@ -96,9 +106,26 @@ def cabinet_notes(folder, prefix=""):
                 path = (folder/row["file"]).resolve()
                 target = path.relative_to(folder.parents[1]).as_posix() if prefix else row["file"]
                 link = f'[{link}]({target})'
-            table.append(f'{row["quantity"]} | {link} | {row["note"]}')
+            table.append(f'{row["quantity"]} | {link} | {row["note"] or "—"}')
     lines.append("\n".join(table))
     return "\n\n".join(lines)
+
+
+def fiesta_notes(folder, prefix=""):
+    data = yaml.safe_load((folder/"working.yaml").read_bytes())["oobb_details"]
+    p,s = data["layout"],data["stock"]
+    return (f'## Fiesta DM183 · {p["bays"]} bays × {p["rows"]} rows\n\n'
+            f'{p["width_mm"]} × {p["height_mm"]} × {p["depth_mm"]} mm before brackets. '
+            f'Each shelf uses five {p["upright_mm"]} mm uprights and two {p["width_mm"]} mm panels. '
+            f'The layout uses {p["yield_percent"]}% of the {s["sheet_mm"][0]} x {s["sheet_mm"][1]} mm sheet.\n\n'
+            f'{sheet_notes(data,prefix)}\n\n'
+            f'Print {p["capacity"]} rails per hand for one shelf. Fit two screws per rail, {4*p["capacity"]} in total. '
+            f'Set the rail front {data["runner"]["front_mm"]} mm back. Use the {data["jig"]["pitch_mm"]} mm pitch gauge. '
+            f'Reuse the tools on plate 1 and repeat plates 2 to 9 for the second cabinet. '
+            f'The labelled carriers and printed tubs are optional. [Parts list]({prefix}bom.csv)\n\n'
+            f'[Print one shelf]({prefix}working.3mf) · [Cut sheet]({prefix}cutting.pdf) · '
+            f'[Assembly guide]({prefix}assembly_instructions.pdf) · [Offline viewer]({prefix}assembly_instructions.html)\n\n'
+            f'![Fiesta shelf with optional label carriers]({prefix}full_unit.jpg)')
 
 
 def part_pages(folder, source, data):
@@ -131,6 +158,14 @@ def part_pages(folder, source, data):
         for key, value in resolved.items():
             if key.endswith("_source") and isinstance(value,str):
                 tech.append(f'[{key}](../../config/part_details/{value}/working.yaml)')
+        if data["oobb_type"]=="drawer_fiesta_cabinet":
+            human.append(fiesta_notes(folder))
+            box = resolved["container"]
+            tech.extend([f'[OOMP moulding]({box["source"]}) · [Supplier]({box["listing"]})',box["profile_note"]])
+        if data["oobb_type"] in ("drawer_fiesta_carrier","drawer_fiesta_tub"):
+            human.append("[Print the tub and carrier on separate plates](../../output/fiesta_dm183_drawer/working.3mf)")
+            spec = data["tub"] if "tub" in data else data["carrier"]
+            tech.extend(spec[k] for k in spec if k.endswith("evidence"))
         if data["oobb_type"]=="drawer_cabinet":
             human.append(cabinet_notes(folder))
             box, hw = resolved["container"],resolved["hardware"]
@@ -139,6 +174,46 @@ def part_pages(folder, source, data):
                         f'[Adapters and caps]({hw["cosmetic_source"]}) · [Confirmat screws]({hw["screw_source"]}) · [Restraint guidance]({resolved["stock"]["anchorage_reference"]})')
             tech.append(box["profile_note"])
             tech.append(box["depth_evidence"])
+        if data.get("taxonomy_5")=="tool":
+            human.append(links(folder,[("Assembled OpenSCAD","assembled.scad"),("Cutaway","section.scad"),
+                ("T bracket","tee.scad"),("With drill guide","with_guide.scad"),("Exploded view","exploded.scad"),
+                ("Instructions","assembly_instructions.pdf"),("Offline viewer","assembly_instructions.html"),
+                ("Inventory","assembly/parts.csv"),("Print project","working.3mf")]))
+            tech.append("Preview assembled.scad with F5 from the project tree. Keep sibling parts and source_file in place. Run python action_make_all.py to rebuild the scenes.")
+            if "tool" in resolved or "drill" in resolved:
+                definition = resolved.get("tool",resolved.get("drill"))
+                printed = [(p.stem.replace("_"," ").title(),p.name) for p in sorted(folder.glob("*.stl"))
+                           if p.stem not in ("3dpr","pilot","bushing")]
+                human.append(links(folder,printed))
+                human.append("\n".join(f"{i}. {step}" for i,step in enumerate(definition["instructions"],1)))
+        if data["oobb_type"]=="drawer_corner_tool":
+            d = resolved["tool"]
+            human.append(d["material"])
+            tech.extend([d["evidence"],resolved["build_note"]])
+            if d["kind"]=="screw":
+                counts = json.loads((folder/"checks.json").read_bytes())["hole_count"]
+                human.append(f'{counts["m6"]} M6 and {counts["m3"]} M3 mounting holes. '
+                             f'Use the [centre coordinates in mm](checks.json) for matching parts.')
+                tech.extend([d["grid_evidence"],d["travel_evidence"]])
+            for key in ("source","pad_reference","bolts_url","screws_url","hardware_evidence","clearance_evidence"):
+                if key in d:
+                    tech.append(d[key])
+        if data["oobb_type"]=="drawer_drill_guide":
+            d = resolved["drill"]
+            human.append("[Alignment contact sheet](../../showcase/guide-alignments.png) | [Guided drilling positions (PDF)](../../showcase/guide-alignments.pdf) | [See how the stops fit the board](../../showcase/guide-fit.png) | [Compare the tips in section](../../showcase/guide-section.png)")
+            human.append(f'The straight {d["nub_mm"]} mm locator projects {d["nub_length_mm"]} mm from the flat seat. '
+                         'The bush and bit in the assembly are illustrations of purchased hardware.')
+            human.append(f'Buy one [knurled steel bushing]({d["listing"]}) with a **{d["bit_mm"]} mm bore** '
+                         f'and **M{d["thread_major_mm"]} × {d["thread_pitch_mm"]}** external thread. '
+                         f'Check the shank below the collar is at most {d["thread_depth_mm"]} mm long. '
+                         f'The steel bushing guides the bit. Never drill directly against the plastic.')
+            human.append(f'The {d["nub_mm"]} mm nub locates in the bare {resolved["hardware"]["bore_mm"]} mm countersunk hole. '
+                         f'{d["press_note"]} {d["fit_note"]} '
+                         f'{d["fit_check"]}')
+            tech.append(f'[Product archive]({d["archive"]}) · [Drill safety]({d["safety"]})')
+            tech.extend([d["evidence"],d["alignment"],d["nub_evidence"],d["bearing_evidence"],d["print_evidence"],resolved["build_note"]])
+            if d["mode"]=="edge":
+                tech.append(d["edge_evidence"])
         if data["oobb_type"]=="drawer_runner":
             rail = resolved["runner"]
             if resolved.get("short"):
@@ -225,9 +300,25 @@ def generate(root=ROOT, only=None, *, render=False):
     landing = root/"README.md"
     if landing.is_file() and START in landing.read_text(encoding="utf-8"):
         overview = []
+        project = yaml.safe_load((root/"working_ai.yaml").read_bytes())["project"] if (root/"working_ai.yaml").exists() else {}
+        def downloads(group):
+            if project.get(group):
+                from working_showcase import resolve_links
+                urls = resolve_links(project[group],project["featured"],root)
+                overview.append(" \u00b7 ".join(f"[{text}]({url})" for text,url in urls))
         for folder,title,hero in entries:
             if (folder/"bom.csv").exists() and (folder/"saw.csv").exists():
+                if folder.name.endswith("_fiesta_dm183_half_sheet"):
+                    overview.append(fiesta_notes(folder,"parts/"+folder.name+"/"))
+                    downloads("fiesta_downloads")
+                    continue
+                overview.append("## SystemPAK 218")
+                downloads("systempak_downloads")
                 overview.append(cabinet_notes(folder, "parts/"+folder.name+"/"))
+                if (root/"showcase/tool-overview.jpg").is_file():
+                    overview.append("## Assembly tools\n\n![Corner clamps and drill guides fitted to brackets](showcase/tool-overview.jpg)")
+                downloads("tool_downloads")
+                downloads("tool_views")
                 overview.append("## Individual designs")
         for folder, title, hero in entries:
             rel = "parts/"+quote(folder.name)+"/"

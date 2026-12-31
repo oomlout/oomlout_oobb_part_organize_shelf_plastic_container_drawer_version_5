@@ -2,6 +2,7 @@
 import argparse
 from collections import Counter
 import csv
+import json
 from pathlib import Path
 import sys
 from zipfile import ZipFile
@@ -10,8 +11,8 @@ import yaml
 
 ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT/"components/print_profiles"))
-from print_projects import publish_print_projects, slice_print_projects
-from project_summary import SummaryPlate, PLATES_PER_FILE
+from print_projects import publish_print_projects, slice_print_projects, file_hashes
+from project_summary import SummaryPlate, PLATES_PER_FILE, publish_summary
 
 
 def project(**kwargs):
@@ -28,7 +29,7 @@ def project(**kwargs):
     counts = Counter()
     plates = []
 
-    def plate(name, group, jobs, note):
+    def plate(name, group, jobs, note, *, layout=None, limit=width):
         rail = group=="rails"
         area = config["rail_zone_mm"] if rail else (width,height)
         x = y = high = sample_x = 0
@@ -39,6 +40,8 @@ def project(**kwargs):
             mesh = trimesh.load_mesh(path)
             if not mesh.is_volume or mesh.body_count != 1:
                 raise ValueError(f"Invalid physical component {role}")
+            if group=="gauges" and role in ("Height gauge","Width gauge"):
+                mesh.apply_transform([[0,-1,0,0],[1,0,0,0],[0,0,1,0],[0,0,0,1]])
             w,h,_ = mesh.extents
             for _ in range(quantity):
                 if rail:
@@ -57,9 +60,11 @@ def project(**kwargs):
                     copy.apply_translation([x,y,0]-copy.bounds[0])
                     pieces.append((f"{role} {counts[role]:02}",copy))
                     continue
-                if x+w>width:
+                if layout:
+                    x,y = layout[role][counts[role]]
+                elif x+w>limit:
                     x,y,high = 0,y+high+gap,0
-                if w>width or y+h>height:
+                if x+w>limit or y+h>height:
                     raise ValueError(f"Check packing on {name} at {role} ({y+h:g} mm)")
                 counts[role] += 1
                 copy = mesh.copy().apply_translation([x,y,0]-mesh.bounds[0])
@@ -70,8 +75,12 @@ def project(**kwargs):
                       source_stls=sorted(files),notes=note,keep_layout=True,
                       filaments=[config["slots"][group]]*len(pieces)))
 
-    plate("Setting gauges","gauges",[(key,expected[key]) for key in ("Height gauge","Width gauge")],
-          "Print flat with the front fence up. Check straightness and both cooled widths.")
+    # Both one-piece guides print on their threaded faces.
+    diameter = data["drill"]["boss_mm"]
+    gauges = {"Height gauge":[(0,0)],"Width gauge":[(27,28),(90,28)],
+              "Corner guide":[(width-diameter,0)],"MDF edge guide":[(153,diameter+gap)]}
+    plate("Setting gauges and drill guides","gauges",[(k,expected[k]) for k in gauges],
+          "M14 openings down. Locating tips and built-in stops up.",layout=gauges)
     pairs = config["pairs_per_plate"]
     total = expected["Left rail"]+expected["Short left rail"]
     for start in range(0,total,pairs):
@@ -102,19 +111,113 @@ def project(**kwargs):
     return plates
 
 
+def tool_project(**kwargs):
+    folder,data = kwargs["folder"],kwargs["data"]
+    template = ROOT/data["printing"]["template"]
+    plates = []
+    def add(name,positions,slot):
+        pieces,files = [],[]
+        for stem,locations in positions.items():
+            path = folder/(stem+".stl")
+            files.append(path.relative_to(ROOT).as_posix())
+            for i,(x,y) in enumerate(locations):
+                m = trimesh.load_mesh(path)
+                m.apply_translation([x,y,0]-m.bounds[0])
+                label = name if stem=="3dpr" else stem.replace("_"," ")
+                pieces.append((f"{label} {i+1}",m))
+        plates.append(SummaryPlate(part_id=folder.name,name=name,pieces=pieces,source_stls=files,
+            notes=data["build_note"],filaments=[slot]*len(pieces),keep_layout=True))
+    if data["oobb_type"]=="drawer_drill_guide":
+        positions = {"3dpr":[(0,0)]}
+        add(guide_label(data=data),positions,data["printing"]["slots"]["gauges"])
+    else:
+        tool = data["tool"]
+        if tool["kind"]=="quick":
+            add("Test pad slot",{"coupon":[(0,0)]},2)
+            add("Corner jaws",{"3dpr":[(0,0)],"inside":[(55,0)]},2)
+        else:
+            positions = {"3dpr":[(0,0)]}
+            for i,key in enumerate(("wheel","cap","keeper","shoe")):
+                positions[key]=[(186,40*i),(26+40*i,186)]
+            add("Corner frame",positions,2)
+        profile = ROOT/"build/drawer"/(folder.name+".3mf")
+        with ZipFile(template) as z, ZipFile(profile,"w") as out:
+            key = "Metadata/project_settings.config"
+            settings = json.loads(z.read(key))
+            settings["wall_loops"] = str(tool["walls"])
+            out.writestr(key,json.dumps(settings))
+        template = profile
+    tool_summary(folder=folder,template=template,plates=plates,title=data["title"])
+
+
+def guide_label(**kwargs):
+    data = kwargs.get("data",{})
+    drill = data["drill"]
+    # The original IDs describe the plastic bracket surface, not the MDF.
+    location = "Corner guide" if drill["mode"]=="edge" else "MDF edge guide"
+    return f'{location} {drill["boss_mm"]} mm'
+
+
+def drill_pair(**kwargs):
+    guides = kwargs["guides"]
+    folder = kwargs.get("folder",ROOT/"output/drill_guides")
+    files,pieces,slots = [],[],[]
+    for f,data in guides:
+        path = f/"3dpr.stl"
+        files.append(path.relative_to(ROOT).as_posix())
+        pieces.append((guide_label(data=data),trimesh.load_mesh(path)))
+        slots.append(data["printing"]["slots"]["gauges"])
+    plate = SummaryPlate(part_id="+".join(f.name for f,d in guides),name="Face and edge drill guides",
+                         pieces=pieces,source_stls=files,filaments=slots,
+                         notes="Print the two cylinders M14 openings down. Fit a steel bushing after printing.")
+    tool_summary(folder=folder,plates=[plate],template=ROOT/guides[0][1]["printing"]["template"],
+                 title="SystemPAK 218 drill guides")
+    return folder/"plates.yaml"
+
+
+def tool_summary(**kwargs):
+    folder = kwargs["folder"]
+    plates = kwargs["plates"]
+    template = kwargs["template"]
+    title = kwargs["title"]
+    index = folder/"plates.yaml"
+    previous = yaml.safe_load(index.read_bytes()) if index.exists() else {}
+    publish_summary(plates=plates,template=template,folder=folder,repo_root=ROOT,
+                    title=title,include_listing=False)
+    current = yaml.safe_load(index.read_bytes())
+    if previous.get("slice_validation") and file_hashes(previous)==file_hashes(current):
+        current["slice_validation"] = previous["slice_validation"]
+        index.write_text(yaml.safe_dump(current,sort_keys=False,allow_unicode=True),encoding="utf8")
+
+
 def main(**kwargs):
     selected = kwargs.get("filter","")
     slice_profiles = kwargs.get("slice_profiles",False)
     from working_drawer import records
     plates = []
-    for folder, data in records():
+    guides = []
+    parts = list(records())
+    for folder, data in parts:
+        if data["oobb_type"] in ("drawer_drill_guide","drawer_corner_tool") and selected in folder.name:
+            guides.append((folder,data))
         if data["oobb_type"]=="drawer_cabinet" and selected in folder.name:
             template = ROOT/data["printing"]["template"]
             plates.extend(project(folder=folder,data=data))
-    if not plates:
-        raise ValueError("Select a shelf ID")
-    indexes = publish_print_projects(plates=plates,repo_root=ROOT,template=template,
-                  title="SystemPAK 218 drawer shelf",full_catalogue=not selected)
+    indexes = []
+    if plates:
+        indexes.extend(publish_print_projects(plates=plates,repo_root=ROOT,template=template,
+                      title="SystemPAK 218 drawer shelf",full_catalogue=not selected))
+    # Offer a single-tool reprint without duplicating it in the combined shelf project.
+    for folder,data in guides:
+        tool_project(folder=folder,data=data)
+        indexes.append(folder/"plates.yaml")
+    pair = [(f,d) for f,d in guides if d["oobb_type"]=="drawer_drill_guide"]
+    if len(pair)==2:
+        indexes.append(drill_pair(guides=pair))
+    import working_fiesta_print
+    indexes.extend(working_fiesta_print.publish(parts=parts,filter=selected))
+    if not indexes:
+        raise ValueError("Select a shelf or drill guide ID")
     for index in indexes:
         if index.parent.parent.name!="parts":
             continue

@@ -1,0 +1,80 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+taxonomy_5: tool
+taxonomy_6: drill_guide_edge_m14_5_mm
+title: Broad-face corner guide for the bracket edge tabs
+oobb_type: drawer_drill_guide
+run_scad: true
+run_solidcraft: false
+bracket_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+drill:
+  quantity: 1
+  material: PLA, 0.4 mm nozzle, print with thread opening down and nub up
+  boss_mm: 92
+  edge_chamfer_mm: 1.5
+  press_note: The full 92 mm knurled cylinder sits flat on the bracket. Its integral fence takes the side load. Only the straight 7.2 mm tip enters the opening. Press the disc flat and clamp securely.
+  bearing_mm: 16
+  minimum_contact_mm2: 95
+  bearing_evidence: The bracket mouth measures 10 mm. Check the central 16 mm diameter of the continuous flat disc for contact outside the countersink. No separate printed insert.
+  edge_evidence: The front L bore is 30 mm from the end plus 4 mm of plate. Both T tabs measure 81.2 mm across in the catalogue mesh. A 92 mm grip leaves a 44.5 mm flat radius after the bevel. At 45 degrees the pad returns around both exposed ends while clearing both front L hands and MDF. Allow 0.25 mm per side and verify on printed parts.
+  pad_radius_mm: 0.6
+  shoulder_height_mm: 27
+  knurl_count: 64
+  knurl_rows: 5
+  knurl_depth_mm: 0.85
+  nub_mm: 7.2
+  nub_evidence: The catalogue bracket throat is 7.6 mm. The revised tip leaves 0.20 mm radial clearance and a 0.80 mm wall around the 5.6 mm bit passage. Verify free seating in printed bores without forcing. The full flat cylinder carries the pressing load.
+  nub_length_mm: 1.25
+  bit_clearance_mm: 5.6
+  thread_major_mm: 14
+  thread_pitch_mm: 1.5
+  thread_radial_allowance_mm: 0.22
+  thread_depth_mm: 16
+  lead_mm: 1.6
+  bed_relief_mm: 0.4
+  roof_angle_deg: 52
+  print_evidence: Print M14 opening down with a clear bore. Allow 0.4 mm radial and axial relief at the first layers. A conical lead starts the internal thread above the bed. At the blind end a 52 degree roof measured from horizontal closes down to the bit clearance without a flat bridge. Do not add support in the threads.
+  relief_mm: 1
+  flank_angle_deg: 60
+  segments: 80
+  bit_mm: 5
+  mode: edge
+  fence_clearance_mm: 0.25
+  fence_depth_mm: 5
+  tee_rotation_deg: 45
+  scope: Use the front L corners and the front and rear T brackets. Exclude the triangular rear corner braces.
+  supported_brackets: [corner, corner_mirror, tee]
+  tee_span_mm: 81.2
+  tee_end_min_wall_mm: 2
+  tee_end_check_mm: 9
+  tee_end_evidence: Check the two returns 9 mm from the bore towards the exposed edge, within the straight end of the T tab. Require at least 2 mm of plastic beyond each clearance gap.
+  steps:
+    - [body]
+    - []
+    - [bush]
+    - []
+  instructions:
+    - Print the complete short-tip cylinder with the M14 opening against the bed. Leave the threads free of supports.
+    - Wrap both edges of the front L. For a T, turn the pad diagonally outwards until both ends of the tab sit inside the stops. Leave rear corner braces out.
+    - Hand-fit the steel bush. Check the shoulder seats flat and the bit clears the plastic.
+    - Clamp the work and guide. Check pilot depth on scrap. Remove the guide before fitting the fixing.
+  fit_note: Seat both sides of a front L or both ends of a T tab between the 5 mm returns. Use a separate setup for triangular rear braces.
+  illustrative_head_mm: 20
+  illustrative_head_height_mm: 6
+  listing: https://www.aliexpress.com/item/1005013362189122.html
+  archive: https://ro.pricearchive.org/aliexpress.com/item/1005013362189122
+  safety: https://www.ccohs.ca/oshanswers/safety_haz/power_tools/drills.html
+  evidence: AliExpress required browser verification. The archive for item 1005013362189122
+    identifies an M14 x 1.5 knurled steel guide. The requested M5 denotes a 5 mm bit bore.
+    The shaft length and head dimensions are unverified. Measure the threaded length below
+    the shoulder before use. Allow up to 16 mm. The runout and conical transition follow that depth.
+    Single-start right-hand metric thread with a trial radial print allowance on both major and minor radii.
+  alignment: The straight tip projects 1.25 mm. Seat the disc flat over a front L or T tab. Check that both stops register without rocking.
+  fit_check: Test the steel insert by hand. Its shoulder must seat flat with no wobble or bottoming.
+    Check the bit clears all plastic and has enough length for the guide, bracket and pilot depth.
+    Test on scrap. Verify actual pilot diameter and depth for the fastener and MDF.
+build_note: Turn over after printing. Press the disc flat, then clamp the guide and
+  work securely before drilling. Keep hands clear of the bit. Use the metal bushing every time.
+  Remove the guide before installing the screws. No physical fit test yet.

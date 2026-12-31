@@ -4,17 +4,21 @@ max_plates_per_file: 9
 total_plates: 9
 files:
 - file: working.3mf
-  sha256: 69829db03a8084e8b718030fd507beca950f8a29da91d73cff13a912b7df6b62
+  sha256: 5b75ab776b0ca3cd46a6216c1bc065e9b8a9108b58ea8fa8253f3c4da0bcd169
   plates:
   - plate: 1
     catalogue_plate: 1
     part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
-    name: Setting gauges
+    name: Setting gauges and drill guides
     source_stls:
-    - parts/oobb_part_organize_shelf_drawer_systempak_218_height_spacer/3dpr.stl
-    - parts/oobb_part_organize_shelf_drawer_systempak_218_width_spacer/3dpr.stl
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm/3dpr.stl
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_face_m14_5_mm/3dpr.stl
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_tool_height_spacer/3dpr.stl
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_tool_width_spacer/3dpr.stl
     source_sha256:
-    - 5c3e3b17711c9ed47a574316edb464e7ef6b7549398ab8919af8271ef81b7aaf
+    - 560bbc319b3ed2caa1d21db42e670507a916582f83d2450a263ce81f47da8285
+    - e90814c6d582050d2a66bf2d1940f93bd93b283e6814a9da4d477c9305cabff1
+    - d160010cd049da3376eb63d98a704665baf8f8c388512cee46e56d1f1efdf94b
     - 491e54d439192941cdb2102844dae353ff19e7ef704549e4e35ff078937c93e9
     objects:
     - name: Height gauge 01
@@ -23,21 +27,24 @@ files:
       filament: 3
     - name: Width gauge 02
       filament: 3
-    printed_pieces: 3
-    notes: Print flat with the front fence up. Check straightness and both cooled
-      widths.
+    - name: Corner guide 01
+      filament: 3
+    - name: MDF edge guide 01
+      filament: 3
+    printed_pieces: 5
+    notes: M14 openings down. Locating tips and built-in stops up.
   - plate: 2
     catalogue_plate: 2
     part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
-    name: Rail pairs 01-06
+    name: Rail pairs 01-08
     source_stls:
-    - parts/oobb_part_organize_shelf_drawer_systempak_218_lip_test/3dpr.stl
     - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl
     - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/3dpr.stl
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_tool_lip_test/3dpr.stl
     source_sha256:
-    - b61fa1517caa1f28d762cb746c0675dc5bc22c6e4d975a6471f10569909a65f7
     - 6aa9f473026ad537d8fe3409ce51023c25fc9d7189388180f57a0068cf893452
     - 8a947692c81d30d789570267ea776d6c6c9512e3956ec2de9c41af150ca8cf45
+    - b61fa1517caa1f28d762cb746c0675dc5bc22c6e4d975a6471f10569909a65f7
     objects:
     - name: Left rail 01
       filament: 4
@@ -51,6 +58,10 @@ files:
       filament: 4
     - name: Left rail 06
       filament: 4
+    - name: Left rail 07
+      filament: 4
+    - name: Left rail 08
+      filament: 4
     - name: Right rail 01
       filament: 4
     - name: Right rail 02
@@ -63,16 +74,20 @@ files:
       filament: 4
     - name: Right rail 06
       filament: 4
+    - name: Right rail 07
+      filament: 4
+    - name: Right rail 08
+      filament: 4
     - name: Lip test sample 01
       filament: 4
     - name: Lip test sample 02
       filament: 4
-    printed_pieces: 14
+    printed_pieces: 18
     notes: Test the two short samples first.
   - plate: 3
     catalogue_plate: 3
     part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
-    name: Rail pairs 07-12
+    name: Rail pairs 09-16
     source_stls:
     - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl
     - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/3dpr.stl
@@ -80,10 +95,6 @@ files:
     - 6aa9f473026ad537d8fe3409ce51023c25fc9d7189388180f57a0068cf893452
     - 8a947692c81d30d789570267ea776d6c6c9512e3956ec2de9c41af150ca8cf45
     objects:
-    - name: Left rail 07
-      filament: 4
-    - name: Left rail 08
-      filament: 4
     - name: Left rail 09
       filament: 4
     - name: Left rail 10
@@ -92,9 +103,13 @@ files:
       filament: 4
     - name: Left rail 12
       filament: 4
-    - name: Right rail 07
+    - name: Left rail 13
       filament: 4
-    - name: Right rail 08
+    - name: Left rail 14
+      filament: 4
+    - name: Left rail 15
+      filament: 4
+    - name: Left rail 16
       filament: 4
     - name: Right rail 09
       filament: 4
@@ -104,31 +119,6 @@ files:
       filament: 4
     - name: Right rail 12
       filament: 4
-    printed_pieces: 12
-    notes: Fit the closer front hole on the left of each bay.
-  - plate: 4
-    catalogue_plate: 4
-    part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
-    name: Rail pairs 13-18
-    source_stls:
-    - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl
-    - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/3dpr.stl
-    source_sha256:
-    - 6aa9f473026ad537d8fe3409ce51023c25fc9d7189388180f57a0068cf893452
-    - 8a947692c81d30d789570267ea776d6c6c9512e3956ec2de9c41af150ca8cf45
-    objects:
-    - name: Left rail 13
-      filament: 4
-    - name: Left rail 14
-      filament: 4
-    - name: Left rail 15
-      filament: 4
-    - name: Left rail 16
-      filament: 4
-    - name: Left rail 17
-      filament: 4
-    - name: Left rail 18
-      filament: 4
     - name: Right rail 13
       filament: 4
     - name: Right rail 14
@@ -137,27 +127,23 @@ files:
       filament: 4
     - name: Right rail 16
       filament: 4
-    - name: Right rail 17
-      filament: 4
-    - name: Right rail 18
-      filament: 4
-    printed_pieces: 12
+    printed_pieces: 16
     notes: Fit the closer front hole on the left of each bay.
-  - plate: 5
-    catalogue_plate: 5
+  - plate: 4
+    catalogue_plate: 4
     part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
-    name: Rail pairs 19-24
+    name: Rail pairs 17-24
     source_stls:
     - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl
-    - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left_short/3dpr.stl
     - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/3dpr.stl
-    - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right_short/3dpr.stl
     source_sha256:
     - 6aa9f473026ad537d8fe3409ce51023c25fc9d7189388180f57a0068cf893452
-    - 243949d4f4f40372129bc81dfa59535bd22feb41dc4f29e9f9dd174b9573b844
     - 8a947692c81d30d789570267ea776d6c6c9512e3956ec2de9c41af150ca8cf45
-    - 20fee110c7215e5c9a50f862203934eaf6dbea8d227ea13ea05b719ddab5f737
     objects:
+    - name: Left rail 17
+      filament: 4
+    - name: Left rail 18
+      filament: 4
     - name: Left rail 19
       filament: 4
     - name: Left rail 20
@@ -167,6 +153,12 @@ files:
     - name: Left rail 22
       filament: 4
     - name: Left rail 23
+      filament: 4
+    - name: Left rail 24
+      filament: 4
+    - name: Right rail 17
+      filament: 4
+    - name: Right rail 18
       filament: 4
     - name: Right rail 19
       filament: 4
@@ -178,11 +170,58 @@ files:
       filament: 4
     - name: Right rail 23
       filament: 4
+    - name: Right rail 24
+      filament: 4
+    printed_pieces: 16
+    notes: Fit the closer front hole on the left of each bay.
+  - plate: 5
+    catalogue_plate: 5
+    part_id: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+    name: Rail pairs 25-32
+    source_stls:
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left/3dpr.stl
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_left_short/3dpr.stl
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right/3dpr.stl
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_runner_right_short/3dpr.stl
+    source_sha256:
+    - 6aa9f473026ad537d8fe3409ce51023c25fc9d7189388180f57a0068cf893452
+    - 243949d4f4f40372129bc81dfa59535bd22feb41dc4f29e9f9dd174b9573b844
+    - 8a947692c81d30d789570267ea776d6c6c9512e3956ec2de9c41af150ca8cf45
+    - 20fee110c7215e5c9a50f862203934eaf6dbea8d227ea13ea05b719ddab5f737
+    objects:
+    - name: Left rail 25
+      filament: 4
+    - name: Left rail 26
+      filament: 4
+    - name: Left rail 27
+      filament: 4
+    - name: Left rail 28
+      filament: 4
+    - name: Left rail 29
+      filament: 4
+    - name: Left rail 30
+      filament: 4
+    - name: Left rail 31
+      filament: 4
+    - name: Right rail 25
+      filament: 4
+    - name: Right rail 26
+      filament: 4
+    - name: Right rail 27
+      filament: 4
+    - name: Right rail 28
+      filament: 4
+    - name: Right rail 29
+      filament: 4
+    - name: Right rail 30
+      filament: 4
+    - name: Right rail 31
+      filament: 4
     - name: Short left rail 01
       filament: 4
     - name: Short right rail 01
       filament: 4
-    printed_pieces: 12
+    printed_pieces: 16
     notes: One short runner on each top outside wall. Keep a stopped rail opposite.
   - plate: 6
     catalogue_plate: 6
@@ -547,47 +586,47 @@ template: source_file/print_profiles/default.3mf
 template_sha256: 2dbe41cec9ed16e34dbe2c74a136f2b2d7bc7ec4a4ba0353d2cfd04c581c8d9e
 slice_validation:
 - file: working.3mf
-  sha256: 69829db03a8084e8b718030fd507beca950f8a29da91d73cff13a912b7df6b62
+  sha256: 5b75ab776b0ca3cd46a6216c1bc065e9b8a9108b58ea8fa8253f3c4da0bcd169
   slicer: Bambu Studio 02.09.02.65
   plates:
   - plate: 1
-    objects: 3
+    objects: 5
     filament_changes: 0
     filament_slots:
     - 3
-    gcode_bytes: 2455173
+    gcode_bytes: 9557547
     warnings: ''
     pause_after_mm: []
   - plate: 2
-    objects: 14
+    objects: 18
     filament_changes: 0
     filament_slots:
     - 4
-    gcode_bytes: 6223489
+    gcode_bytes: 8168927
     warnings: ''
     pause_after_mm: []
   - plate: 3
-    objects: 12
+    objects: 16
     filament_changes: 0
     filament_slots:
     - 4
-    gcode_bytes: 5972379
+    gcode_bytes: 7919298
     warnings: ''
     pause_after_mm: []
   - plate: 4
-    objects: 12
+    objects: 16
     filament_changes: 0
     filament_slots:
     - 4
-    gcode_bytes: 5973975
+    gcode_bytes: 7921514
     warnings: ''
     pause_after_mm: []
   - plate: 5
-    objects: 12
+    objects: 16
     filament_changes: 0
     filament_slots:
     - 4
-    gcode_bytes: 5741798
+    gcode_bytes: 7689295
     warnings: ''
     pause_after_mm: []
   - plate: 6
@@ -595,7 +634,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 5170695
+    gcode_bytes: 5170753
     warnings: ''
     pause_after_mm: []
   - plate: 7
@@ -603,7 +642,7 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 2
-    gcode_bytes: 2982064
+    gcode_bytes: 2982207
     warnings: ''
     pause_after_mm: []
   - plate: 8
@@ -619,6 +658,6 @@ slice_validation:
     filament_changes: 0
     filament_slots:
     - 3
-    gcode_bytes: 4640228
+    gcode_bytes: 4640552
     warnings: ''
     pause_after_mm: []

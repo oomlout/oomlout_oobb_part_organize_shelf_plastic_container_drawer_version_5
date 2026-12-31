@@ -1,0 +1,1 @@
+module corner_profile_96cd9761() { linear_extrude(height=25) polygon([[-24, 0], [24, 0], [24, -46], [0, -22], [-24, -46]]); }

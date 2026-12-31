@@ -1,0 +1,10 @@
+{
+  "watertight": true,
+  "solids": 1,
+  "dimensions_mm": [
+    180.0,
+    150.1,
+    13.0
+  ],
+  "volume_mm3": 54978.99
+}

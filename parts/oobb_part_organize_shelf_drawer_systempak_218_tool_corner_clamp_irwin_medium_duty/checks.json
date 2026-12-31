@@ -1,0 +1,38 @@
+{
+  "pieces": {
+    "coupon": {
+      "file": "coupon.stl",
+      "quantity": 1,
+      "dimensions_mm": [
+        38.0,
+        19.5,
+        8.0
+      ]
+    },
+    "inside": {
+      "file": "inside.stl",
+      "quantity": 1,
+      "dimensions_mm": [
+        38.0,
+        50.5,
+        25.0
+      ]
+    },
+    "outside": {
+      "file": "3dpr.stl",
+      "quantity": 1,
+      "dimensions_mm": [
+        48.0,
+        61.5,
+        25.0
+      ]
+    }
+  },
+  "travel_mm": [
+    0,
+    6.0,
+    12
+  ],
+  "pad_width_clearance_mm": 2.539999999999999,
+  "bar_to_brace_mm": 11
+}

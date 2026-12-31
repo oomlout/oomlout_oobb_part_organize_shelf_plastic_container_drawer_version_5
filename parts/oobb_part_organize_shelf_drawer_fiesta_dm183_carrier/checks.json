@@ -1,0 +1,41 @@
+{
+  "watertight": true,
+  "solids": 1,
+  "dimensions_mm": [
+    120.0,
+    211.5114,
+    71.0
+  ],
+  "volume_mm3": 84465.93,
+  "clearance_mm": {
+    "bare_lip_each_side": 2.75,
+    "neck_each_side": 1.0,
+    "lip_at_side_limit": 1.75,
+    "lid_to_grip_centred": 0.4,
+    "top_bare": 12.9,
+    "top_carrier": 9.3,
+    "bottom_bare": 13.4,
+    "between_bare": 8.9,
+    "mixed_clearance": 5.3,
+    "carrier_bearing": 4.0,
+    "aperture_each_side": 0.6,
+    "carrier_lip_each_side": 3.15,
+    "label_each_edge": 0.6,
+    "pull_depth": 20,
+    "front_grip": 1,
+    "rear_grip": 5.1,
+    "screw_tip": 4,
+    "opposing_screws": 11.5
+  },
+  "physical_fit_verified": false,
+  "label_mm": [
+    76.2,
+    50.8
+  ],
+  "slide_checked_mm": [
+    0,
+    1,
+    87.5,
+    176
+  ]
+}

@@ -1,0 +1,11 @@
+number,role,name,quantity,file,reference,code
+1,frame,Frame,1,3dpr.stl,https://github.com/oomlout/oomlout_oobb_part_organize_shelf_plastic_container_drawer_version_5/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/3dpr.stl,846tij_1
+2,wheel,Wheel,2,wheel.stl,https://github.com/oomlout/oomlout_oobb_part_organize_shelf_plastic_container_drawer_version_5/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/wheel.stl,846tij_2
+3,cap,Cap,2,cap.stl,https://github.com/oomlout/oomlout_oobb_part_organize_shelf_plastic_container_drawer_version_5/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/cap.stl,846tij_3
+4,keeper,Keeper,2,keeper.stl,https://github.com/oomlout/oomlout_oobb_part_organize_shelf_plastic_container_drawer_version_5/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/keeper.stl,846tij_4
+5,shoe,Shoe,2,shoe.stl,https://github.com/oomlout/oomlout_oobb_part_organize_shelf_plastic_container_drawer_version_5/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/shoe.stl,846tij_5
+6,m6,M6 nut,6,,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m6,hcpsye
+7,m3,M3 nut,8,,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_nut_m3,3vb5bz
+8,drive,M6 x 60 fully threaded hex bolt,2,,https://github.com/oomlout/oomp_hardware_bolt_version_5/tree/main/parts/hardware_set_screw_m6_60_mm_length,15ocpt
+9,short,M3 x 12 countersunk,4,,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length,1qf1ul
+10,long,M3 x 20 countersunk,4,,https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_countersunk_hex_head_black_m3_diameter_20_mm_length,7oupvw

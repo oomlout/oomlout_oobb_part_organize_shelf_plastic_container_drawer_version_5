@@ -1,0 +1,55 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+run_scad: true
+run_solidcraft: false
+oobb_type: drawer_corner_tool
+bracket_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+taxonomy_5: tool
+taxonomy_6: corner_clamp_irwin_medium_duty
+title: Slide-on corner jaws for IRWIN Quick-Grip 300 mm Medium-Duty
+tool:
+  kind: quick
+  source: https://www.irwin.de/uploads/eu/products/brochure/24_workholding.pdf
+  pad_reference: https://cults3d.com/en/3d-model/tool/pad-for-medium-size-clamps-for-irwin-quick-grip-and-for-dewalt
+  model: IRWIN Quick-Grip 300 mm / 12 inch Medium-Duty
+  throat_mm: 81
+  evidence: IRWIN specifies 81 mm throat. A third-party medium replacement pad lists a 27.46 x 42.486 x 9.801 mm envelope. This does not verify the actual pad, neck or shape. Trial slide dimensions include clearance. Test the small coupon before printing jaws. Keep stock pads installed.
+  material: PLA, six walls. No load rating. Hand snug on scrap only.
+  walls: 6
+  slot_width_mm: 30
+  slot_depth_mm: 11.5
+  neck_opening_mm: 25
+  cheek_mm: 4
+  stop_mm: 3
+  jaw_end_mm: 69
+  grip_gap_mm: 4
+  outside_half_mm: 24
+  inside_half_mm: 17.5
+  outside_back_mm: 22
+  inside_back_mm: 35
+  coupon_mm: 8
+  test_width_mm: 27.46
+  test_thickness_mm: 9.801
+  test_length_mm: 42.486
+  guide_hole_mm: 6.6
+  bar_width_mm: 6
+  bar_depth_mm: 19
+  bar_length_mm: 440
+  opening_mm: 300
+  pieces:
+    outside: 1
+    inside: 1
+    coupon: 1
+  steps:
+    - [coupon, clamp]
+    - [outside]
+    - [inside]
+    - []
+  instructions:
+    - Print the short slot coupon first. Slide it over each installed pad from the free end. Check both lips capture the rubber pad without pinching the rigid neck. Stop if loose or tight. Measure and update the slot dimensions before printing the jaws.
+    - Slide the concave jaw onto the outside pad to its stop. The V cradles the outside corner.
+    - Fit the convex jaw to the inside pad. Close along the 45 degree bisector.
+    - Position the rear brace first. Keep the bar outside the bracket face and the printed jaws beyond the grip tabs. Check both boards seat, the butt joint is closed and the corner is square. Apply light pressure only.
+build_note: The clamp, jaw neck and stock rubber pads have not been measured. Confirm bar clearance and pad retention before use. Release and reposition if the bar obstructs the drill. Never apply the full rated force of the clamp to these printed jaws.

@@ -37,55 +37,48 @@
   {
     "id": "page-06",
     "number": 6,
-    "label": "Sheet layout",
+    "label": "Cuts 1 to 4",
     "kind": "cut_sheet",
     "steps": []
   },
   {
     "id": "page-07",
     "number": 7,
-    "label": "Cuts 1 to 4",
+    "label": "Cuts 5 to 8",
     "kind": "cut_sheet",
     "steps": []
   },
   {
     "id": "page-08",
     "number": 8,
-    "label": "Cuts 5 to 8",
+    "label": "Cuts 9 to 12",
     "kind": "cut_sheet",
     "steps": []
   },
   {
     "id": "page-09",
     "number": 9,
-    "label": "Cuts 9 to 12",
+    "label": "Cuts 13 to 16",
     "kind": "cut_sheet",
     "steps": []
   },
   {
     "id": "page-10",
     "number": 10,
-    "label": "Cuts 13 to 19",
+    "label": "Upright spacing",
     "kind": "cut_sheet",
     "steps": []
   },
   {
     "id": "page-11",
     "number": 11,
-    "label": "Upright spacing",
+    "label": "Runner positions",
     "kind": "cut_sheet",
     "steps": []
   },
   {
     "id": "page-12",
     "number": 12,
-    "label": "Runner positions",
-    "kind": "cut_sheet",
-    "steps": []
-  },
-  {
-    "id": "page-13",
-    "number": 13,
     "label": "Assembly 1 to 4",
     "kind": "instructions",
     "steps": [
@@ -96,8 +89,8 @@
     ]
   },
   {
-    "id": "page-14",
-    "number": 14,
+    "id": "page-13",
+    "number": 13,
     "label": "Assembly 5 to 8",
     "kind": "instructions",
     "steps": [
@@ -108,10 +101,17 @@
     ]
   },
   {
-    "id": "page-15",
-    "number": 15,
+    "id": "page-14",
+    "number": 14,
     "label": "Finished shelf",
     "kind": "summary",
+    "steps": []
+  },
+  {
+    "id": "page-15",
+    "number": 15,
+    "label": "Spacer",
+    "kind": "spacer",
     "steps": []
   },
   {

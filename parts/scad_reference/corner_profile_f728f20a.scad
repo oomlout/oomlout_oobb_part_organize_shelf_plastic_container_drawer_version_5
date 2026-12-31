@@ -1,0 +1,1 @@
+module corner_profile_f728f20a() { linear_extrude(height=25) polygon([[-17.5, 0], [17.5, 0], [17.5, -17.5], [0, -35], [-17.5, -17.5]]); }

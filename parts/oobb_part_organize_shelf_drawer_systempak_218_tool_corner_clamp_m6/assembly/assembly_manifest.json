@@ -1,0 +1,93 @@
+{
+  "pages": [
+    {
+      "kind": "cover"
+    },
+    {
+      "kind": "details"
+    },
+    {
+      "kind": "parts"
+    },
+    {
+      "kind": "instructions",
+      "group": 0
+    },
+    {
+      "kind": "summary",
+      "number": 5
+    },
+    {
+      "kind": "spacer",
+      "title": "Build notes",
+      "ruling": "lines"
+    },
+    {
+      "kind": "spacer",
+      "title": "Sketches",
+      "ruling": "dots"
+    },
+    {
+      "kind": "back"
+    }
+  ],
+  "steps": [
+    [
+      [
+        "1",
+        1
+      ],
+      [
+        "6",
+        2
+      ]
+    ],
+    [
+      [
+        "2",
+        2
+      ],
+      [
+        "7",
+        4
+      ],
+      [
+        "8",
+        2
+      ],
+      [
+        "3",
+        2
+      ],
+      [
+        "9",
+        4
+      ]
+    ],
+    [
+      [
+        "4",
+        2
+      ],
+      [
+        "7",
+        4
+      ],
+      [
+        "6",
+        4
+      ]
+    ],
+    [
+      [
+        "5",
+        2
+      ],
+      [
+        "10",
+        4
+      ]
+    ]
+  ],
+  "parts_summary_page": 3
+}

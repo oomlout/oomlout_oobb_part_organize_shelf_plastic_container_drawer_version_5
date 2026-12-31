@@ -1,0 +1,21 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: fiesta_dm183
+taxonomy_5: tool
+taxonomy_6: width_spacer
+run_scad: true
+run_solidcraft: false
+title: Fiesta bay spacing gauge
+oobb_type: drawer_fiesta_width
+gauge:
+  span_mm: 124
+  width_mm: 32
+  thickness_mm: 8
+  rim_mm: 6
+  quantity: 2
+  material: PLA or PETG
+  evidence: (870 - 7 x 18) / 6. Print twice and check the cooled length. Use both between bare MDF faces.
+  corner_radius_mm: 4
+  window_radius_mm: 6
+build_note: (870 - 7 x 18) / 6. Print twice and check the cooled length. Use both between bare MDF faces.

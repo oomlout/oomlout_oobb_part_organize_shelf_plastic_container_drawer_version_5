@@ -1,0 +1,15 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: fiesta_dm183
+taxonomy_5: tool
+taxonomy_6: lip_test
+run_scad: true
+run_solidcraft: false
+title: Fiesta rim fit sample
+oobb_type: drawer_fiesta_test
+runner_source: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left
+gauge_source: oobb_part_organize_shelf_drawer_fiesta_dm183_tool_width_spacer
+quantity: 2
+build_note: Check two test sections on scrap MDF at the measured opening. Try the tub and carrier before
+  printing all runners.

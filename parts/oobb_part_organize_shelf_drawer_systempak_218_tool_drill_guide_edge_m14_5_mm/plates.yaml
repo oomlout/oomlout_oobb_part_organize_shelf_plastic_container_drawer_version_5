@@ -1,0 +1,54 @@
+project: Broad-face corner guide for the bracket edge tabs
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 09482de5a1c9d01ba5b6091b6a5e735b18151a82b8a676a2699adab5f8b3f9b9
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm
+    name: Corner guide 92 mm
+    source_stls:
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm/3dpr.stl
+    source_sha256:
+    - 560bbc319b3ed2caa1d21db42e670507a916582f83d2450a263ce81f47da8285
+    objects:
+    - name: Corner guide 92 mm 1
+      filament: 3
+    printed_pieces: 1
+    notes: Turn over after printing. Press the disc flat, then clamp the guide and
+      work securely before drilling. Keep hands clear of the bit. Use the metal bushing
+      every time. Remove the guide before installing the screws. No physical fit test
+      yet.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 3
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#FEC600'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 2
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+slice_validation:
+- file: working.3mf
+  sha256: 09482de5a1c9d01ba5b6091b6a5e735b18151a82b8a676a2699adab5f8b3f9b9
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 1
+    filament_changes: 0
+    filament_slots:
+    - 3
+    gcode_bytes: 4078888
+    warnings: ''
+    pause_after_mm: []

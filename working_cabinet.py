@@ -10,6 +10,7 @@ import shutil
 import numpy as np
 import trimesh
 from working_drawer import export_stl
+from working_drill_guide import check_installation
 
 ROOT = Path(__file__).resolve().parent
 BUILD = ROOT/"build"/"drawer"
@@ -68,22 +69,14 @@ def cut_list(**kwargs):
             origins[key] = x,y
             if not nxt and not key.startswith("K"):
                 unit,panel = key.split("-")
-                a,b = layout["finish_mm"].get(key,(w,h))
+                a,b = h,w
                 ddict_cuts.append(dict(piece=key,unit=unit,panel=panel,role=roles.get(panel,"Upright"),material=stock["material"],quantity=1,
                      length_mm=a,depth_mm=b,thickness_mm=runner["stock_mm"],x_mm=x,y_mm=y,
-                     blank_length_mm=w,blank_depth_mm=h))
+                     blank_length_mm=a,blank_depth_mm=b))
             if row["datum"]=="left":
                 x += w+row["kerf_mm"]
             else:
                 y += h+row["kerf_mm"]
-    for row in layout["offcut"]:
-        x,y = origins[row["source"]]
-        unit,panel = row["first"].split("-")
-        ddict_cuts.append(dict(piece=row["first"],unit=unit,panel=panel,role=row["operation"],
-            material=stock["material"],quantity=1,length_mm=row["setting_mm"],depth_mm=row["span_mm"],
-            thickness_mm=runner["stock_mm"],x_mm=x,y_mm=y,blank_length_mm=row["setting_mm"],
-            blank_depth_mm=row["span_mm"]))
-        origins[row["second"]] = x+row["setting_mm"]+row["kerf_mm"],y
     return ddict_cuts
 
 
@@ -169,6 +162,8 @@ def install(**kwargs):
                     add("seat",base @ pose(0,0,0,outward),HARDWARE/(hw["seat"]+".stl"))
                     add("screw",base @ pose(0,0,tip,outward),HARDWARE/(hw["screw"]+".stl"))
                     add("cap",base @ pose(0,0,-hw["cap_height_mm"]),HARDWARE/(hw["cap"]+".stl"))
+    model_dir = kwargs.get("model_dir",BUILD)
+    tub_centre = kwargs.get("tub_centre",d-tub["deep_mm"]/2)
     for bay,x in enumerate(plan["centres_mm"][:-1]):
         left = x+t/2
         for row,bearing in enumerate(plan["bearing_mm"]):
@@ -179,7 +174,7 @@ def install(**kwargs):
                 axes = [[0,0,sign],[1,0,0],[0,sign,0]]
                 placement = pose(edge,rail["front_mm"],origin,axes)
                 source = data["runner_source" if side=="left" else "right_source"]
-                if row==plan["rows"]-1 and ((bay==0 and side=="left") or (bay==plan["bays"]-1 and side=="right")):
+                if "short_left_source" in data and row==plan["rows"]-1 and ((bay==0 and side=="left") or (bay==plan["bays"]-1 and side=="right")):
                     source = data["short_"+side+"_source"]
                 add("rail",placement,ROOT/"parts"/source/"3dpr.stl",name=side)
                 for hole_number,hole in enumerate(data[side+"_holes_mm"],1):
@@ -188,10 +183,10 @@ def install(**kwargs):
                         upright_face="right" if sign==1 else "left",bay=bay+1,row=row+1,
                         runner=side,runner_id=source,hole_number=hole_number,from_front_mm=point[1],above_upright_bottom_mm=round(point[2]-t,5)))
             # Short end and intact pull tab face the front.
-            matrix = pose(left+gauge["span_mm"]/2,d-tub["deep_mm"]/2,
+            matrix = pose(left+gauge["span_mm"]/2,tub_centre,
                           t+bearing-tub["lip_height_mm"])
             for role in ("body","lid"):
-                add(role,matrix,BUILD/(role+".stl"),name=f"Bay {bay+1} row {row+1}")
+                add(role,matrix,model_dir/(role+".stl"),name=f"Bay {bay+1} row {row+1}")
     write_csv(folder/"holes.csv",ddict_holes)
     write_csv(folder/"brackets.csv",ddict_joints)
     (BUILD/(folder.name+".json")).write_text(json.dumps(ddict_items))
@@ -211,13 +206,14 @@ def install(**kwargs):
             path = ROOT/part["mesh"]
             if role in ("body","lid"):
                 path = folder/(role+".stl")
-                if not path.exists() or path.read_bytes() != (BUILD/path.name).read_bytes():
-                    shutil.copyfile(BUILD/path.name,path)
+                if path.parent!=model_dir and (not path.exists() or path.read_bytes() != (model_dir/path.name).read_bytes()):
+                    shutil.copyfile(model_dir/path.name,path)
             code += 'import("'+Path(os.path.relpath(path,folder)).as_posix()+'");'
         else:
             code += f'cube({part["size"]});'
         lines.append(code)
     (folder/"assembly.scad").write_text("\n".join(lines)+"\n")
+    (folder/"assembled.scad").write_text("include <assembly.scad>\n")
     return ddict_items
 
 
@@ -390,9 +386,10 @@ def build(**kwargs):
         meshes = container_mesh(**data)
         pieces = install(folder=folder,data=data)
         result = verify(data=data,items=pieces,meshes=meshes)
+        result["drill_guide_positions"] = check_installation(data=data,items=pieces,root=ROOT,build=BUILD)
         (folder/"checks.json").write_text(json.dumps(result,indent=2))
         cuts = cut_list(**data)
         write_csv(folder/"cut_list.csv",cuts)
-        write_csv(folder/"saw.csv",data["layout"]["saw"]+data["layout"]["offcut"])
+        write_csv(folder/"saw.csv",data["layout"]["saw"])
         print(folder.name, data["layout"]["capacity"],"positions")
 

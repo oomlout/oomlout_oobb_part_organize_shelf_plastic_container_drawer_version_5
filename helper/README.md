@@ -1,6 +1,6 @@
 # Project Base helpers
 
-14 helpers · 5 categories · 14 verified · 11 records
+14 helpers · 5 categories · 14 verified · 23 records
 
 [Open gallery](documentation.html) · [Agent guide](AGENTS.md) · [Machine index](documentation.json)
 
@@ -26,7 +26,7 @@ Search with `python action_helper.py search keyword` or trace a record with `pyt
 ## label
 
 - [label/drawer](label/drawer/reference.md) · [`helper/label/drawer/working.py`](label/drawer/working.py) · Verified · 2 matches · Print a drawer label at 38.1 × 25.4 mm or 76.2 × 50.8 mm with BIP39 and MD5-6.
-- [label/generic](label/generic/reference.md) · [`helper/label/generic/working.py`](label/generic/working.py) · Verified · 9 matches · Create a one-line identification label.
+- [label/generic](label/generic/reference.md) · [`helper/label/generic/working.py`](label/generic/working.py) · Verified · 21 matches · Create a one-line identification label.
 
 ## material
 

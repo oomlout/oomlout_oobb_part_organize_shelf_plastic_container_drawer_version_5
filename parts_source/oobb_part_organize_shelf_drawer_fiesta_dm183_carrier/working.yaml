@@ -1,0 +1,141 @@
+build_note: Optional single print, sliced separately from the shelf kit. Seat the
+  container from above. Check the collar with the lid on and off and try the handle
+  on a supported tub before use. Not load tested.
+carrier: &id001
+  band_mm: 3.6
+  colour_slot: 2
+  edge_evidence: R1.5 mm tangent rounds on the exposed fascia, pull, and finger opening.
+    Larger plan corners run smoothly into the tapered pull. Keep the pot opening,
+    rim seating plane, underside running surfaces and adhesive label datum square.
+    Dimensions refer to the finished solid. The 20 mm deep finger recess opens from
+    below. Check the first layer and rim registration on one physical print.
+  edge_radius_mm: 1.5
+  evidence: One piece with a continuous bearing ring. Opening clears the estimated
+    110 x 165 mm shoulder by 0.6 mm per straight side. Rounded aperture follows the
+    16 mm tub corners. The 3 x 2 inch adhesive label fits landscape on a recessed
+    flat. Allow 0.6 mm per edge. Print upside down with the top of the rim and finger
+    pull on the bed. The handle pulls the drawer horizontally. Support the tub from
+    below on removal.
+  example_label: M6 WASHERS
+  face_bottom_mm: 10
+  face_height_mm: 71
+  face_rear_inset_mm: 2
+  face_thickness_mm: 4
+  face_width_mm: 120
+  hand_depth_mm: 20
+  hand_radius_mm: 9
+  hand_roof_radius_mm: 3
+  hand_width_mm: 92
+  handle_depth_mm: 33
+  handle_drop_mm: 14
+  handle_evidence: Grip flares from a nominal 94 mm at the top to 112 mm at finger
+    level, before R1.5 rounds. The outer wall thickens from 5 to 9 mm over 14 mm.
+    The finger pocket stays 20 mm deep and 92 mm across. Print with the narrow side
+    on the bed.
+  handle_flare_mm: 4
+  handle_land_width_mm: 112
+  handle_radius_mm: 11
+  handle_thickness_mm: 4.6
+  handle_top_width_mm: 94
+  handle_wall_mm: 5
+  label_mm:
+  - 76.2
+  - 50.8
+  label_recess_mm:
+  - 77.4
+  - 52
+  - 0.6
+  label_start_mm: 16.5
+  label_thickness_mm: 0.18
+  material: Teal PLA prototype
+  opening_mm:
+  - 111.2
+  - 166.2
+  opening_radius_mm: 16.6
+  outer_mm:
+  - 120
+  - 175
+  outer_radius_mm: 20
+  seat_front_radius_mm: 14
+  seat_overlap_mm: 9
+container: &id002
+  across_mm: 120
+  brand: Fiesta
+  cad: source_file/fiesta_dm183/working.scad
+  capacity_ml: 1000
+  catalogue_id: packaging_takeaway_container_rectangle_1000_ml_capacity_175_mm_width_120_mm_height_77_mm_depth_fiesta_dm183
+  corner_radius_mm: 16
+  deep_mm: 175
+  high_mm: 77
+  lip_bearing_width_mm: 117.5
+  lip_height_mm: 72.5
+  listing: https://www.nisbets.co.uk/large-plastic-microwave-container/dm183
+  material: Clear polypropylene tub and lid
+  neck_width_mm: 110
+  profile_note: OOMP model with the original lid and tub rotated through 90 degrees
+    for short end entry. The listed closed envelope is 175 x 120 x 77 mm. The 5 mm
+    shoulder, 1.25 mm flange inset, taper, 16 mm corner radius and thin wall are catalogue
+    estimates. Verify lid, shoulder, seat and withdrawal with real tubs before batch
+    printing.
+  reference_depth_mm: 175
+  sha256: d291498cab0ceda026c5eab8ab675f2b2ea845422358ce9ebef4b2f00e418582
+  sku: DM183
+  source: https://github.com/oomlout/oomp_packaging_version_5/tree/611dbbe0427bf52afe7eeaad0b146fcedbc8905b/parts/packaging_takeaway_container_rectangle_1000_ml_capacity_175_mm_width_120_mm_height_77_mm_depth_fiesta_dm183
+container_source: oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet
+oobb_details:
+  build_note: Optional single print, sliced separately from the shelf kit. Seat the
+    container from above. Check the collar with the lid on and off and try the handle
+    on a supported tub before use. Not load tested.
+  carrier: *id001
+  container: *id002
+  container_source: oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet
+  oobb_type: drawer_fiesta_carrier
+  printing: &id003
+    evidence: P1S profile. Separate four PETG runner plates, one PLA tool plate, three
+      PLA bracket plates and one PLA cosmetics plate. Keep the optional collar separate.
+    gap_mm: 4
+    include_fit_samples: true
+    origin_mm:
+    - 20
+    - 16
+    printer: Bambu Lab P1S 0.4 nozzle
+    rail_columns: 6
+    rail_pitch_mm: 10.6
+    rail_rows: 21
+    slots:
+      brackets: 2
+      cosmetics: 3
+      gauges: 3
+      rails: 4
+    template: source_file/print_profiles/default.3mf
+    usable_mm:
+    - 240
+    - 222
+  run_scad: true
+  run_solidcraft: false
+  taxonomy_1: oobb
+  taxonomy_2: part
+  taxonomy_3: organize_shelf_drawer
+  taxonomy_4: fiesta_dm183
+  taxonomy_5: carrier
+  title: Fiesta DM183 optional label carrier and pull
+oobb_type: drawer_fiesta_carrier
+printing: *id003
+run_scad: true
+run_solidcraft: false
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: fiesta_dm183
+taxonomy_5: carrier
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+title: Fiesta DM183 optional label carrier and pull

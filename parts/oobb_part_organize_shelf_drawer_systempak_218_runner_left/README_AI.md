@@ -21,9 +21,9 @@ Input | Value
 `runner.hole_axis_mm` | `5`
 `runner.screw_mm` | `3.5`
 `runner.screw_length_mm` | `20`
-`runner.bore_mm` | `3.5`
-`runner.sink_mm` | `7.8`
-`runner.included_angle_deg` | `90`
+`runner.wood_screw` | `hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_20_mm_length_screwtite_710fy`
+`runner.screw_sha256` | `0d102e51f1582fed42a7c23556ba2b1ec14001f6609b945eaea4e2cc4d24d279`
+`runner.screw_evidence` | `OOMP display mesh converted to mm, 20 mm overall with a 6.8 mm head. Illustrative seating. Check the purchased head against the countersink.`
 
 Run this geometry check at the repository root with OpenSCAD on PATH.
 

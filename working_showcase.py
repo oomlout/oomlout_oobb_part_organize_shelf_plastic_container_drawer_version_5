@@ -213,7 +213,7 @@ def example(folder, brief, data, record, pieces, instructions):
                   'subprocess.run([sys.executable, "action_export_native.py", "--design", str(design),',
                   '                "--output", str(output / uuid4().hex)], check=True)']
         run = instructions["gearbox"]
-    elif data.get("oobb_type") == "drawer_cabinet":
+    elif data.get("oobb_type") in ("drawer_cabinet","drawer_fiesta_cabinet"):
         run = instructions["record"]
         lines += ["import csv, json, yaml",
                   'd = yaml.safe_load((part / "working.yaml").read_bytes())["oobb_details"]',

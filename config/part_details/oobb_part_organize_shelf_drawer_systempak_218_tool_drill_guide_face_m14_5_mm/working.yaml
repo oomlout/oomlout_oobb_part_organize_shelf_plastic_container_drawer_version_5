@@ -1,0 +1,35 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: systempak_218
+taxonomy_5: tool
+taxonomy_6: drill_guide_face_m14_5_mm
+title: Two-sided 18 mm MDF edge guide for the bracket face
+oobb_type: drawer_drill_guide
+run_scad: true
+run_solidcraft: false
+bracket_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+drill_source: oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm
+face:
+  mode: face
+  nub_length_mm: 3
+  boss_mm: 70
+  knurl_count: 48
+  fence_depth_mm: 5
+  end_stop_mm: 3.5
+  stock_clearance_mm: 0.25
+  press_note: Slide both cheeks of the 70 mm guide around the bracket on the narrow edge of the MDF. The straight tip enters the bare bore while the disc bears on the plate.
+  bearing_evidence: The front L and the T have matching 21.2 mm wide arms. The 21.7 mm channel clears each side by 0.25 mm. Fill both cheeks back to the transverse arm, 30 mm minus half the arm width and clearance. Beyond the end step down to 18.5 mm for the board. The stop is 3.5 mm high on the 4 mm plate. Exclude both triangular rear corner braces.
+  steps:
+    - [body]
+    - []
+    - [bush]
+    - []
+  instructions:
+    - Print the complete long-tip cylinder with the M14 opening against the bed. Keep supports out of the bore.
+    - Place both cheeks around the narrow board edge. Slide the stop against a front L arm or either horizontal T arm. Exclude the triangular rear braces.
+    - Screw the steel bush in by hand. Check the shoulder seats and the bit clears the plastic.
+    - Secure the work and guide before drilling. Test depth on scrap. Leave the crossing upright hole empty.
+  fit_note: The 21.7 mm channel wraps both bracket walls. The 18.5 mm opening beyond the arm locates on both sides of the 18 mm board. Press the U onto the end of the arm with the tip centred.
+  alignment: Use the 3 mm tip on the 4 mm plate. Align the long cheeks with the horizontal arm before pressing down.
+build_note: Print M14 opening down and locating tip up. Use the steel bush and clamp securely before drilling. Physical fit remains untested.

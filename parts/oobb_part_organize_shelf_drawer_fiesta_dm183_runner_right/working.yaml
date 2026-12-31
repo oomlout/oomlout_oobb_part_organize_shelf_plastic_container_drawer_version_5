@@ -1,0 +1,307 @@
+bip_39_2_word_array:
+- bid
+- cliff
+bip_39_2_word_no_space: bidcliff
+bip_39_2_word_space: bid cliff
+bip_39_2_word_underscore: bid_cliff
+bip_39_3_word_array:
+- bid
+- cliff
+- tank
+bip_39_3_word_no_space: bidclifftank
+bip_39_3_word_space: bid cliff tank
+bip_39_3_word_underscore: bid_cliff_tank
+bip_39_4_word_array:
+- bid
+- cliff
+- tank
+- swift
+bip_39_4_word_no_space: bidclifftankswift
+bip_39_4_word_space: bid cliff tank swift
+bip_39_4_word_underscore: bid_cliff_tank_swift
+bip_39_full_array:
+- bid
+- cliff
+- tank
+- swift
+- trumpet
+- smart
+- aisle
+- camera
+- easily
+- nice
+- beach
+- crane
+bip_39_full_no_space: bidclifftankswifttrumpetsmartaislecameraeasilynicebeachcrane
+bip_39_full_space: bid cliff tank swift trumpet smart aisle camera easily nice beach
+    crane
+bip_39_full_underscore: bid_cliff_tank_swift_trumpet_smart_aisle_camera_easily_nice_beach_crane
+build_note: Use the same length at every level. Fit the stop towards the back. Measure
+    screw positions from the front MDF edge.
+directory: parts/oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right
+hand: right
+hole_centres_from_front_mm: &id001
+- 60
+- 135
+id: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right
+id_no_class: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right
+id_no_size: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right
+id_no_type: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right
+md5: 16055f76edee99990169054592ac4d99
+md5_10: 16055f76ed
+md5_10_upper: 16055F76ED
+md5_5: '16055'
+md5_5_upper: '16055'
+md5_6: 16055f
+md5_6_alpha: uxjzro
+md5_6_alpha_legacy: uxjz
+md5_6_alpha_upper: UXJZRO
+md5_6_upper: 16055F
+name: Oobb Part Organize Shelf Drawer Fiesta Dm183 Runner Right
+name_no_class: Oobb Part Organize Shelf Drawer Fiesta Dm183 Runner Right
+name_no_size: Oobb Part Organize Shelf Drawer Fiesta Dm183 Runner Right
+name_no_type: Oobb Part Organize Shelf Drawer Fiesta Dm183 Runner Right
+name_proper: Oobb Part Organize Shelf Drawer Fiesta Dm183 Runner Right
+name_space: oobb part organize shelf drawer fiesta dm183 runner right
+name_upper: OOBB PART ORGANIZE SHELF DRAWER FIESTA DM183 RUNNER RIGHT
+oobb_details:
+    build_note: Use the same length at every level. Fit the stop towards the back.
+        Measure screw positions from the front MDF edge.
+    hand: right
+    hole_centres_from_front_mm: *id001
+    oobb_type: drawer_runner
+    run_scad: true
+    run_solidcraft: false
+    runner: &id004
+        bore_mm: 3.5
+        corner_radius_mm: 2
+        evidence: Set back 16 mm to clear the 15 mm front grip. Stop below the lip
+            on the straight rear wall of the tapered OOMP tub. The 175 mm lid sits
+            approximately flush at the front with 20 mm behind it. The full 5 mm stop
+            fits ahead of the rear grip. Stagger both screw pairs and keep them beyond
+            the Confirmat paths.
+        front_mm: 16
+        head_max_mm: 7.4
+        height_mm: 9
+        hole_axis_mm: 4.5
+        included_angle_deg: 90
+        material: PETG, prototype
+        projection_mm: 6
+        sample_length_mm: 34
+        screw_evidence: OOMP display mesh converted to mm, 20 mm overall with a 6.8
+            mm head. Illustrative seating. Check the purchased head against the countersink.
+        screw_length_mm: 20
+        screw_mm: 3.5
+        screw_sha256: 0d102e51f1582fed42a7c23556ba2b1ec14001f6609b945eaea4e2cc4d24d279
+        screw_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_20_mm_length_screwtite_710fy
+        sink_mm: 7.8
+        stock_mm: 18
+        stop_drop_mm: 0.75
+        stop_face_mm: 169.9
+        stop_projection_mm: 25
+        stop_radius_mm: 1.5
+        stop_thickness_mm: 5
+        wood_screw: hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_20_mm_length_screwtite_710fy
+    runner_source: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: organize_shelf_drawer
+    taxonomy_4: fiesta_dm183
+    taxonomy_5: runner_right
+    title: Right Fiesta lip runner
+oobb_type: drawer_runner
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: bid cliff tank swift
+            bip_39_4_word_underscore: bid_cliff_tank_swift
+            build_note: Use the same length at every level. Fit the stop towards the
+                back. Measure screw positions from the front MDF edge.
+            directory: parts\oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right
+            hand: right
+            hole_centres_from_front_mm: &id002
+            - 60
+            - 135
+            md5: 16055f76edee99990169054592ac4d99
+            md5_6_alpha: uxjzro
+            md5_6_alpha_legacy: uxjz
+            md5_6_alpha_upper: UXJZRO
+            name: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right
+            name_proper: Oobb Part Organize Shelf Drawer Fiesta Dm183 Runner Right
+            name_space: oobb part organize shelf drawer fiesta dm183 runner right
+            name_upper: OOBB PART ORGANIZE SHELF DRAWER FIESTA DM183 RUNNER RIGHT
+            oobb_details:
+                build_note: Use the same length at every level. Fit the stop towards
+                    the back. Measure screw positions from the front MDF edge.
+                hand: right
+                hole_centres_from_front_mm: *id002
+                oobb_type: drawer_runner
+                run_scad: true
+                run_solidcraft: false
+                runner: &id003
+                    bore_mm: 3.5
+                    corner_radius_mm: 2
+                    evidence: Set back 16 mm to clear the 15 mm front grip. Stop below
+                        the lip on the straight rear wall of the tapered OOMP tub.
+                        The 175 mm lid sits approximately flush at the front with
+                        20 mm behind it. The full 5 mm stop fits ahead of the rear
+                        grip. Stagger both screw pairs and keep them beyond the Confirmat
+                        paths.
+                    front_mm: 16
+                    head_max_mm: 7.4
+                    height_mm: 9
+                    hole_axis_mm: 4.5
+                    included_angle_deg: 90
+                    material: PETG, prototype
+                    projection_mm: 6
+                    sample_length_mm: 34
+                    screw_evidence: OOMP display mesh converted to mm, 20 mm overall
+                        with a 6.8 mm head. Illustrative seating. Check the purchased
+                        head against the countersink.
+                    screw_length_mm: 20
+                    screw_mm: 3.5
+                    screw_sha256: 0d102e51f1582fed42a7c23556ba2b1ec14001f6609b945eaea4e2cc4d24d279
+                    screw_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/main/parts/hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_20_mm_length_screwtite_710fy
+                    sink_mm: 7.8
+                    stock_mm: 18
+                    stop_drop_mm: 0.75
+                    stop_face_mm: 169.9
+                    stop_projection_mm: 25
+                    stop_radius_mm: 1.5
+                    stop_thickness_mm: 5
+                    wood_screw: hardware_screw_wood_pozidriv_net_coat_yellow_plated_m3_5_diameter_20_mm_length_screwtite_710fy
+                runner_source: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left
+                taxonomy_1: oobb
+                taxonomy_2: part
+                taxonomy_3: organize_shelf_drawer
+                taxonomy_4: fiesta_dm183
+                taxonomy_5: runner_right
+                title: Right Fiesta lip runner
+            oobb_type: drawer_runner
+            run_scad: true
+            run_solidcraft: false
+            runner: *id003
+            runner_source: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left
+            taxonomy_1: oobb
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: ''
+            taxonomy_15: ''
+            taxonomy_2: part
+            taxonomy_3: organize_shelf_drawer
+            taxonomy_4: fiesta_dm183
+            taxonomy_5: runner_right
+            taxonomy_6: ''
+            taxonomy_7: ''
+            taxonomy_8: ''
+            taxonomy_9: ''
+            title: Right Fiesta lip runner
+            url_chat: ''
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomlout_oobb_part_organize_shelf_plastic_container_drawer_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right
+run_scad: true
+run_solidcraft: false
+runner: *id004
+runner_source: oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: organize_shelf_drawer
+taxonomy_3_capital: Organize Shelf Drawer
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: or
+taxonomy_3_length_3: org
+taxonomy_3_length_4: orga
+taxonomy_3_length_5: organ
+taxonomy_3_upper: ORGANIZE_SHELF_DRAWER
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OR
+taxonomy_3_upper_length_3: ORG
+taxonomy_3_upper_length_4: ORGA
+taxonomy_3_upper_length_5: ORGAN
+taxonomy_4: fiesta_dm183
+taxonomy_4_capital: Fiesta Dm183
+taxonomy_4_first_letter: f
+taxonomy_4_first_letter_upper: F
+taxonomy_4_length_1: f
+taxonomy_4_length_2: fi
+taxonomy_4_length_3: fie
+taxonomy_4_length_4: fies
+taxonomy_4_length_5: fiest
+taxonomy_4_upper: FIESTA_DM183
+taxonomy_4_upper_length_1: F
+taxonomy_4_upper_length_2: FI
+taxonomy_4_upper_length_3: FIE
+taxonomy_4_upper_length_4: FIES
+taxonomy_4_upper_length_5: FIEST
+taxonomy_5: runner_right
+taxonomy_5_capital: Runner Right
+taxonomy_5_first_letter: r
+taxonomy_5_first_letter_upper: R
+taxonomy_5_length_1: r
+taxonomy_5_length_2: ru
+taxonomy_5_length_3: run
+taxonomy_5_length_4: runn
+taxonomy_5_length_5: runne
+taxonomy_5_upper: RUNNER_RIGHT
+taxonomy_5_upper_length_1: R
+taxonomy_5_upper_length_2: RU
+taxonomy_5_upper_length_3: RUN
+taxonomy_5_upper_length_4: RUNN
+taxonomy_5_upper_length_5: RUNNE
+taxonomy_6: ''
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+title: Right Fiesta lip runner
+url_chat: ''

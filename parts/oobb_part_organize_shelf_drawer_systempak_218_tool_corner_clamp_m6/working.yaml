@@ -1,0 +1,687 @@
+bip_39_2_word_array:
+- source
+- bring
+bip_39_2_word_no_space: sourcebring
+bip_39_2_word_space: source bring
+bip_39_2_word_underscore: source_bring
+bip_39_3_word_array:
+- source
+- bring
+- mushroom
+bip_39_3_word_no_space: sourcebringmushroom
+bip_39_3_word_space: source bring mushroom
+bip_39_3_word_underscore: source_bring_mushroom
+bip_39_4_word_array:
+- source
+- bring
+- mushroom
+- slide
+bip_39_4_word_no_space: sourcebringmushroomslide
+bip_39_4_word_space: source bring mushroom slide
+bip_39_4_word_underscore: source_bring_mushroom_slide
+bip_39_full_array:
+- source
+- bring
+- mushroom
+- slide
+- high
+- sketch
+- cloud
+- aim
+- brisk
+- bundle
+- camera
+- crazy
+bip_39_full_no_space: sourcebringmushroomslidehighsketchcloudaimbriskbundlecameracrazy
+bip_39_full_space: source bring mushroom slide high sketch cloud aim brisk bundle
+    camera crazy
+bip_39_full_underscore: source_bring_mushroom_slide_high_sketch_cloud_aim_brisk_bundle_camera_crazy
+bracket_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+build_note: Use for temporary positioning on 18 mm stock only. Check both screw tips
+    clear the shoe floors and test the locked nuts and keeper travel on scrap. No
+    load rating. Do not rely on printed clamps to support the cabinet.
+directory: parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6
+hardware: &id001
+    bore_mm: 7.6
+    brace: oobb_part_organize_shelf_bracket_rear_brace_l_flat_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth
+    brace_depth_mm: 44
+    brace_mirror: oobb_part_organize_shelf_bracket_rear_brace_l_flat_mirror_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth
+    brace_offset_mm: 60
+    brace_reference: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5/blob/main/output/rear_braces.md
+    bracket_names:
+        brace: rear flat L
+        brace_mirror: rear flat mirror
+        corner: front deep L
+        corner_mirror: front deep mirror
+        tee: long slotted T
+    cap: oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat
+    cap_diameter_mm: 14
+    cap_fit_taper_mm: 0.075
+    cap_height_mm: 3.6
+    cap_roof_mm: 1
+    channel_mm: 18.2
+    corner: oobb_part_organize_shelf_bracket_corner_l_deep_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth
+    corner_mirror: oobb_part_organize_shelf_bracket_corner_l_deep_mirror_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth
+    cosmetic_source: https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/0a796c099cbdbc52c32564ef57ad13948472860a
+    countersink_deg: 120
+    evidence: Deep open L and mirror at the four front corners. The shelf repo deep_corner
+        design retains the 30 mm face pitch and 15 mm grip. The 4 mm face, 30 mm screw
+        setback and 10 mm tab margin give 44 mm overall. Check the top edge screw
+        against the upper runner fixing on U01 before drilling. Long slotted T brackets
+        at all six divider joints per face. The 18.2 mm channels grip both boards.
+        The T edge screw sits 7.5 mm in from the front or rear edge, centred on the
+        15 mm grip. Flat reinforced L and mirror at the rear corners, following the
+        local shelf repo (config/brackets/stock.yaml and working_brackets.front_screws).
+        Turn the two hands so the edge tab sits on each horizontal cap. Edge screws
+        enter through the top or bottom into the upright. Omit the crossing 30 mm
+        upright hole on every bracket. Use both horizontal holes and the 60 mm upright
+        hole on rear braces. Keep the existing flat Confirmat adapter and cap on each
+        used hole. The existing 50 mm reference screw is a trial size. Check MDF pilots,
+        seating and loaded clearances on scrap. Source meshes pinned below.
+    fastener: M7 Confirmat
+    front_corner_depth_mm: 44
+    front_edge_setback_mm: 30
+    grip_mm: 15
+    hex_key_mm: 4
+    offset_mm: 30
+    plate_mm: 4
+    rear_edge_setback_mm: 30
+    runner_end_evidence: The two top outer rails stop at 179 mm, leaving 1 mm to the
+        standard 15 mm rear grip. Each uses the existing staggered screw pattern.
+        Only the opposing full rail stops the pot. Trial the centred top drawers for
+        skew and verify the lid clears the front L during travel.
+    runner_end_gap_mm: 1
+    screw: hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m7_diameter_50_mm_length
+    screw_diameter_mm: 7
+    screw_head_mm: 10
+    screw_length_mm: 50
+    screw_rim_mm: 0.6
+    screw_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/7df478f50cf92084d5dbda9fcf0860dd3f27233a
+    seat: oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat
+    seat_bore_mm: 7.4
+    seat_diameter_mm: 12
+    seat_height_mm: 2.6
+    seat_mouth_depth_mm: 0.8
+    seat_mouth_mm: 10.4
+    source: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5
+    source_sha256:
+        brace: b5bd733a0fb52bab40ca192b9fdc1bf9aecc7c4d178ad2d1eb5550f1468cbb4a
+        brace_mirror: 847da6a9a131b639ec8d5c134cb4faea6feaeef07d2728d4673325ea6bcb5242
+        cap: 51fb0326408e25d4d25177048ff6526aca9074039e1066abc1a17f8f855a47cd
+        corner: 6cd7998c53a3ca6a2ae28bad664a47f45b9caeddbb1c3ffa194ea20e5763f95b
+        corner_mirror: 7ef69a8e0d8821ac6377a83adb120cd61e4ce236107d33d60163c158eb1abfe5
+        screw: e77b4962b4530ecc2ed501878bce97e5176603c6c47589ab1bda537840441738
+        seat: 9c1c0bf4410da4f77d22e27e98234836f9979ed91eb710b3cc84f03154e9c573
+        tee: b8941eef117ea57eef11f917fc20aea2f05214820bc7050c8863894796a2d69f
+    tee: oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_long_30_mm_offset_19_mm_depth
+    tee_edge_setback_mm: 7.5
+    wall_mm: 1.5
+id: oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6
+id_no_class: oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6
+id_no_size: oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6
+id_no_type: oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6
+link_github: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6
+link_main: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6
+link_redirect: https://github.com/oomlout/oomlout_oomp_version_1_messy/tree/main/parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6
+md5: d003864765c6b9944af82a1c43c88299
+md5_10: d003864765
+md5_10_upper: D003864765
+md5_5: d0038
+md5_5_upper: D0038
+md5_6: d00386
+md5_6_alpha: 846tij
+md5_6_alpha_legacy: 846ti
+md5_6_alpha_upper: 846TIJ
+md5_6_upper: D00386
+name: Oobb Part Organize Shelf Drawer Systempak 218 Tool Corner Clamp M6
+name_no_class: Oobb Part Organize Shelf Drawer Systempak 218 Tool Corner Clamp M6
+name_no_size: Oobb Part Organize Shelf Drawer Systempak 218 Tool Corner Clamp M6
+name_no_type: Oobb Part Organize Shelf Drawer Systempak 218 Tool Corner Clamp M6
+name_proper: Oobb Part Organize Shelf Drawer Systempak 218 Tool Corner Clamp M6
+name_space: oobb part organize shelf drawer systempak 218 tool corner clamp m6
+name_upper: OOBB PART ORGANIZE SHELF DRAWER SYSTEMPAK 218 TOOL CORNER CLAMP M6
+oobb_details:
+    bracket_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+    build_note: Use for temporary positioning on 18 mm stock only. Check both screw
+        tips clear the shoe floors and test the locked nuts and keeper travel on scrap.
+        No load rating. Do not rely on printed clamps to support the cabinet.
+    hardware: *id001
+    oobb_type: drawer_corner_tool
+    printing: &id005
+        evidence: OOBB base P1S profile. Black PETG for rails and fit samples, teal
+            PLA brackets, sunflower PLA gauges, M7 Confirmat adapters and caps. Print
+            in supplied orientation. Verify lip fit, material creep and the flat gauge
+            and raised fence before production.
+        gap_mm: 4
+        include_fit_samples: true
+        pairs_per_plate: 8
+        printer: Bambu Lab P1S 0.4 nozzle
+        rail_zone_mm:
+        - 220
+        - 220
+        slots:
+            brackets: 2
+            cosmetics: 3
+            gauges: 3
+            rails: 4
+        template: source_file/print_profiles/default.3mf
+        usable_mm:
+        - 240
+        - 222
+    run_scad: true
+    run_solidcraft: false
+    stock_mm: 18
+    taxonomy_1: oobb
+    taxonomy_2: part
+    taxonomy_3: organize_shelf_drawer
+    taxonomy_4: systempak_218
+    taxonomy_5: tool
+    taxonomy_6: corner_clamp_m6
+    title: Open corner clamp with two captive M6 drives
+    tool: &id006
+        axis_mm: 120
+        back_mm: 46
+        beam_mm: 29
+        bolts_url: https://github.com/oomlout/oomp_hardware_bolt_version_5
+        bridge_gap_mm: 6
+        cap_sha256: 1eb0573da6b76f84063509190068db4dd8e1eff401120d7732623d89993a779e
+        clearance_evidence: Move both drives from 111 to 120 mm to clear the 35 mm
+            radius two-sided guide at the outer rear screw on each arm. The larger
+            corner guide also clears the inner screw. Use before fitting dividers.
+        countersink_mm: 6.4
+        diagonal_columns: 5
+        drive: hardware_set_screw_m6_60_mm_length
+        drive_length_mm: 60
+        drive_pitch_mm: 1
+        end_margin_mm: 6.5
+        evidence: Use the original knurled wheel and cap from part_4 and part_5. The
+            two locked 5.2 mm nuts rotate in a captive round chamber as in that clamp.
+            Here the chamber travels with a flat shoe. A separate fixed nut in each
+            tower feeds the bolt. Use a fully threaded hex bolt.
+        grid_evidence: OOBB basic 2 by 3 plate 3dpr.scad. Two M6 rows at 15 mm pitch
+            with M3 midway on the 7.5 mm grid. Continue on the fixed jaws and rotate
+            with the bridge. Leave the sliding nut towers solid around the M6 screw
+            and slot.
+        grid_radius_mm: 3.25
+        guide_radius_mm: 3.4
+        hardware_evidence: Local OOMP hardware bolt and screw version 5 model_display.glb
+            files converted from metres Y-up to mm Z-up. OOMP nut meshes measure 5.2
+            and 2.4 mm thick. Check the actual jam pair.
+        instructions:
+        - Drop an M6 nut into each tower with a point down. Align the bores.
+        - Fit two M3 nuts and the fully threaded bolt in each wheel. Close with the
+            cap and M3 x 12 screws. Wind through the tower nut.
+        - Load two M3 nuts in each keeper facing the tower. Slip it on. Lock the M6
+            pair together with thin spanners. Leave 1.5 mm of bolt tip beyond the
+            pair.
+        - Enclose each pair in a shoe. Recess the M3 x 20 heads below the face. Check
+            free rotation. Open each shoe up to 3 mm. Stop when the keeper touches
+            the tower. Seat the 18 mm boards and tighten alternately by hand.
+        jam_clearance_mm: 1.2
+        jam_radius_mm: 6.8
+        jaw_axis_mm: 38
+        jaw_width_mm: 21
+        keeper_bore_mm: 3.4
+        keeper_mm: 4.5
+        keeper_nut_flat_mm: 5.5
+        keeper_nut_thickness_mm: 2.4
+        keeper_offset_mm: 11
+        keeper_screw_mm: 20
+        keeper_seat_mm: 3.7
+        kind: screw
+        long: hardware_screw_countersunk_hex_head_black_m3_diameter_20_mm_length
+        m3: hardware_nut_m3
+        m6: hardware_nut_m6
+        material: PLA, six walls. Bench prototype only. Check creep and layer adhesion
+            before use.
+        nut_depth_mm: 5.55
+        nut_flat_mm: 10
+        nut_slot_mm: 10.5
+        nut_thickness_mm: 5.2
+        pad_evidence: Reduced height. The MDF starts 22 mm behind the bed face. Both
+            pressure centres sit 16 mm in from the edge. The 25 mm contact pads leave
+            3.5 mm to the edge.
+        pad_height_mm: 25
+        pad_width_mm: 32
+        pieces:
+            cap: 2
+            frame: 1
+            keeper: 2
+            shoe: 2
+            wheel: 2
+        pitch_mm: 15
+        radius_mm: 4
+        recess_mm: 0.6
+        release_mm: 3
+        screws_url: https://github.com/oomlout/oomp_hardware_screw_version_5
+        shoe_mm: 17.5
+        short: hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length
+        small_grid_radius_mm: 1.8
+        source: https://github.com/oomlout/oomlout_oobb_holder_clamp_version_5/tree/main/parts/oobb_part_clamp_fancy_version_1
+        steps:
+        -   - frame
+            - tower
+        -   - wheel
+            - wheel_nut
+            - drive
+            - cap
+            - short
+        -   - keeper
+            - keeper_nut
+            - jam
+        -   - shoe
+            - long
+        tip_overrun_mm: 1.5
+        tip_well_mm: 2.75
+        travel_evidence: 46 mm outside reach less 21 mm tower, 17.5 mm shoe and 4.5
+            mm keeper gives 3 mm opening per jaw beyond the 18 mm board. The keeper
+            meets the tower at full opening. Allow up to 1.2 mm screw take-up as the
+            captive nuts transfer from the shoe to the keeper.
+        wall_depth_mm: 52
+        walls: 6
+        web_mm: 16
+        wheel_cap_mm: 3
+        wheel_fixing_mm: 10.5
+        wheel_head_mm: 4.4
+        wheel_mm: 13
+        wheel_nut_floor_mm: 5.5
+        wheel_screw_mm: 12
+        wheel_sha256: 9177abcc9d75765e793af099fd5ffa72d87f34d50e80ada8c7701ab1619a748a
+oobb_type: drawer_corner_tool
+oomlout_ai_roboclick_1:
+    action_name: step_0_jinja_template_label_oomp.svg
+    actions:
+    -   command: text_jinja_template
+        convert_to_pdf: false
+        convert_to_png: false
+        dict_data:
+            bip_39_4_word_space: source bring mushroom slide
+            bip_39_4_word_underscore: source_bring_mushroom_slide
+            bracket_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+            build_note: Use for temporary positioning on 18 mm stock only. Check both
+                screw tips clear the shoe floors and test the locked nuts and keeper
+                travel on scrap. No load rating. Do not rely on printed clamps to
+                support the cabinet.
+            directory: parts\oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6
+            hardware: &id002
+                bore_mm: 7.6
+                brace: oobb_part_organize_shelf_bracket_rear_brace_l_flat_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth
+                brace_depth_mm: 44
+                brace_mirror: oobb_part_organize_shelf_bracket_rear_brace_l_flat_mirror_18_mm_stock_confirmat_m7_double_long_60_mm_offset_44_mm_depth
+                brace_offset_mm: 60
+                brace_reference: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5/blob/main/output/rear_braces.md
+                bracket_names:
+                    brace: rear flat L
+                    brace_mirror: rear flat mirror
+                    corner: front deep L
+                    corner_mirror: front deep mirror
+                    tee: long slotted T
+                cap: oobb_part_cosmetic_cap_m7_confirmat_14_mm_diameter_3_6_mm_depth_to_flat
+                cap_diameter_mm: 14
+                cap_fit_taper_mm: 0.075
+                cap_height_mm: 3.6
+                cap_roof_mm: 1
+                channel_mm: 18.2
+                corner: oobb_part_organize_shelf_bracket_corner_l_deep_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth
+                corner_mirror: oobb_part_organize_shelf_bracket_corner_l_deep_mirror_18_mm_stock_confirmat_m7_long_30_mm_offset_44_mm_depth
+                cosmetic_source: https://github.com/oomlout/oomlout_oobb_part_cosmetic_nut_screw_adapter_version_5/tree/0a796c099cbdbc52c32564ef57ad13948472860a
+                countersink_deg: 120
+                evidence: Deep open L and mirror at the four front corners. The shelf
+                    repo deep_corner design retains the 30 mm face pitch and 15 mm
+                    grip. The 4 mm face, 30 mm screw setback and 10 mm tab margin
+                    give 44 mm overall. Check the top edge screw against the upper
+                    runner fixing on U01 before drilling. Long slotted T brackets
+                    at all six divider joints per face. The 18.2 mm channels grip
+                    both boards. The T edge screw sits 7.5 mm in from the front or
+                    rear edge, centred on the 15 mm grip. Flat reinforced L and mirror
+                    at the rear corners, following the local shelf repo (config/brackets/stock.yaml
+                    and working_brackets.front_screws). Turn the two hands so the
+                    edge tab sits on each horizontal cap. Edge screws enter through
+                    the top or bottom into the upright. Omit the crossing 30 mm upright
+                    hole on every bracket. Use both horizontal holes and the 60 mm
+                    upright hole on rear braces. Keep the existing flat Confirmat
+                    adapter and cap on each used hole. The existing 50 mm reference
+                    screw is a trial size. Check MDF pilots, seating and loaded clearances
+                    on scrap. Source meshes pinned below.
+                fastener: M7 Confirmat
+                front_corner_depth_mm: 44
+                front_edge_setback_mm: 30
+                grip_mm: 15
+                hex_key_mm: 4
+                offset_mm: 30
+                plate_mm: 4
+                rear_edge_setback_mm: 30
+                runner_end_evidence: The two top outer rails stop at 179 mm, leaving
+                    1 mm to the standard 15 mm rear grip. Each uses the existing staggered
+                    screw pattern. Only the opposing full rail stops the pot. Trial
+                    the centred top drawers for skew and verify the lid clears the
+                    front L during travel.
+                runner_end_gap_mm: 1
+                screw: hardware_screw_wood_mdf_confirmat_hex_head_bright_zinc_plated_m7_diameter_50_mm_length
+                screw_diameter_mm: 7
+                screw_head_mm: 10
+                screw_length_mm: 50
+                screw_rim_mm: 0.6
+                screw_source: https://github.com/oomlout/oomp_hardware_screw_version_5/tree/7df478f50cf92084d5dbda9fcf0860dd3f27233a
+                seat: oobb_part_cosmetic_adapter_m7_confirmat_12_mm_diameter_2_6_mm_depth_to_flat
+                seat_bore_mm: 7.4
+                seat_diameter_mm: 12
+                seat_height_mm: 2.6
+                seat_mouth_depth_mm: 0.8
+                seat_mouth_mm: 10.4
+                source: https://github.com/oomlout/oomlout_oobb_part_organize_shelf_unit_version_5
+                source_sha256:
+                    brace: b5bd733a0fb52bab40ca192b9fdc1bf9aecc7c4d178ad2d1eb5550f1468cbb4a
+                    brace_mirror: 847da6a9a131b639ec8d5c134cb4faea6feaeef07d2728d4673325ea6bcb5242
+                    cap: 51fb0326408e25d4d25177048ff6526aca9074039e1066abc1a17f8f855a47cd
+                    corner: 6cd7998c53a3ca6a2ae28bad664a47f45b9caeddbb1c3ffa194ea20e5763f95b
+                    corner_mirror: 7ef69a8e0d8821ac6377a83adb120cd61e4ce236107d33d60163c158eb1abfe5
+                    screw: e77b4962b4530ecc2ed501878bce97e5176603c6c47589ab1bda537840441738
+                    seat: 9c1c0bf4410da4f77d22e27e98234836f9979ed91eb710b3cc84f03154e9c573
+                    tee: b8941eef117ea57eef11f917fc20aea2f05214820bc7050c8863894796a2d69f
+                tee: oobb_part_organize_shelf_bracket_tee_t_18_mm_stock_confirmat_m7_long_30_mm_offset_19_mm_depth
+                tee_edge_setback_mm: 7.5
+                wall_mm: 1.5
+            md5: d003864765c6b9944af82a1c43c88299
+            md5_6_alpha: 846tij
+            md5_6_alpha_legacy: 846ti
+            md5_6_alpha_upper: 846TIJ
+            name: oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6
+            name_proper: Oobb Part Organize Shelf Drawer Systempak 218 Tool Corner
+                Clamp M6
+            name_space: oobb part organize shelf drawer systempak 218 tool corner
+                clamp m6
+            name_upper: OOBB PART ORGANIZE SHELF DRAWER SYSTEMPAK 218 TOOL CORNER
+                CLAMP M6
+            oobb_details:
+                bracket_source: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
+                build_note: Use for temporary positioning on 18 mm stock only. Check
+                    both screw tips clear the shoe floors and test the locked nuts
+                    and keeper travel on scrap. No load rating. Do not rely on printed
+                    clamps to support the cabinet.
+                hardware: *id002
+                oobb_type: drawer_corner_tool
+                printing: &id003
+                    evidence: OOBB base P1S profile. Black PETG for rails and fit
+                        samples, teal PLA brackets, sunflower PLA gauges, M7 Confirmat
+                        adapters and caps. Print in supplied orientation. Verify lip
+                        fit, material creep and the flat gauge and raised fence before
+                        production.
+                    gap_mm: 4
+                    include_fit_samples: true
+                    pairs_per_plate: 8
+                    printer: Bambu Lab P1S 0.4 nozzle
+                    rail_zone_mm:
+                    - 220
+                    - 220
+                    slots:
+                        brackets: 2
+                        cosmetics: 3
+                        gauges: 3
+                        rails: 4
+                    template: source_file/print_profiles/default.3mf
+                    usable_mm:
+                    - 240
+                    - 222
+                run_scad: true
+                run_solidcraft: false
+                stock_mm: 18
+                taxonomy_1: oobb
+                taxonomy_2: part
+                taxonomy_3: organize_shelf_drawer
+                taxonomy_4: systempak_218
+                taxonomy_5: tool
+                taxonomy_6: corner_clamp_m6
+                title: Open corner clamp with two captive M6 drives
+                tool: &id004
+                    axis_mm: 120
+                    back_mm: 46
+                    beam_mm: 29
+                    bolts_url: https://github.com/oomlout/oomp_hardware_bolt_version_5
+                    bridge_gap_mm: 6
+                    cap_sha256: 1eb0573da6b76f84063509190068db4dd8e1eff401120d7732623d89993a779e
+                    clearance_evidence: Move both drives from 111 to 120 mm to clear
+                        the 35 mm radius two-sided guide at the outer rear screw on
+                        each arm. The larger corner guide also clears the inner screw.
+                        Use before fitting dividers.
+                    countersink_mm: 6.4
+                    diagonal_columns: 5
+                    drive: hardware_set_screw_m6_60_mm_length
+                    drive_length_mm: 60
+                    drive_pitch_mm: 1
+                    end_margin_mm: 6.5
+                    evidence: Use the original knurled wheel and cap from part_4 and
+                        part_5. The two locked 5.2 mm nuts rotate in a captive round
+                        chamber as in that clamp. Here the chamber travels with a
+                        flat shoe. A separate fixed nut in each tower feeds the bolt.
+                        Use a fully threaded hex bolt.
+                    grid_evidence: OOBB basic 2 by 3 plate 3dpr.scad. Two M6 rows
+                        at 15 mm pitch with M3 midway on the 7.5 mm grid. Continue
+                        on the fixed jaws and rotate with the bridge. Leave the sliding
+                        nut towers solid around the M6 screw and slot.
+                    grid_radius_mm: 3.25
+                    guide_radius_mm: 3.4
+                    hardware_evidence: Local OOMP hardware bolt and screw version
+                        5 model_display.glb files converted from metres Y-up to mm
+                        Z-up. OOMP nut meshes measure 5.2 and 2.4 mm thick. Check
+                        the actual jam pair.
+                    instructions:
+                    - Drop an M6 nut into each tower with a point down. Align the
+                        bores.
+                    - Fit two M3 nuts and the fully threaded bolt in each wheel. Close
+                        with the cap and M3 x 12 screws. Wind through the tower nut.
+                    - Load two M3 nuts in each keeper facing the tower. Slip it on.
+                        Lock the M6 pair together with thin spanners. Leave 1.5 mm
+                        of bolt tip beyond the pair.
+                    - Enclose each pair in a shoe. Recess the M3 x 20 heads below
+                        the face. Check free rotation. Open each shoe up to 3 mm.
+                        Stop when the keeper touches the tower. Seat the 18 mm boards
+                        and tighten alternately by hand.
+                    jam_clearance_mm: 1.2
+                    jam_radius_mm: 6.8
+                    jaw_axis_mm: 38
+                    jaw_width_mm: 21
+                    keeper_bore_mm: 3.4
+                    keeper_mm: 4.5
+                    keeper_nut_flat_mm: 5.5
+                    keeper_nut_thickness_mm: 2.4
+                    keeper_offset_mm: 11
+                    keeper_screw_mm: 20
+                    keeper_seat_mm: 3.7
+                    kind: screw
+                    long: hardware_screw_countersunk_hex_head_black_m3_diameter_20_mm_length
+                    m3: hardware_nut_m3
+                    m6: hardware_nut_m6
+                    material: PLA, six walls. Bench prototype only. Check creep and
+                        layer adhesion before use.
+                    nut_depth_mm: 5.55
+                    nut_flat_mm: 10
+                    nut_slot_mm: 10.5
+                    nut_thickness_mm: 5.2
+                    pad_evidence: Reduced height. The MDF starts 22 mm behind the
+                        bed face. Both pressure centres sit 16 mm in from the edge.
+                        The 25 mm contact pads leave 3.5 mm to the edge.
+                    pad_height_mm: 25
+                    pad_width_mm: 32
+                    pieces:
+                        cap: 2
+                        frame: 1
+                        keeper: 2
+                        shoe: 2
+                        wheel: 2
+                    pitch_mm: 15
+                    radius_mm: 4
+                    recess_mm: 0.6
+                    release_mm: 3
+                    screws_url: https://github.com/oomlout/oomp_hardware_screw_version_5
+                    shoe_mm: 17.5
+                    short: hardware_screw_countersunk_hex_head_black_m3_diameter_12_mm_length
+                    small_grid_radius_mm: 1.8
+                    source: https://github.com/oomlout/oomlout_oobb_holder_clamp_version_5/tree/main/parts/oobb_part_clamp_fancy_version_1
+                    steps:
+                    -   - frame
+                        - tower
+                    -   - wheel
+                        - wheel_nut
+                        - drive
+                        - cap
+                        - short
+                    -   - keeper
+                        - keeper_nut
+                        - jam
+                    -   - shoe
+                        - long
+                    tip_overrun_mm: 1.5
+                    tip_well_mm: 2.75
+                    travel_evidence: 46 mm outside reach less 21 mm tower, 17.5 mm
+                        shoe and 4.5 mm keeper gives 3 mm opening per jaw beyond the
+                        18 mm board. The keeper meets the tower at full opening. Allow
+                        up to 1.2 mm screw take-up as the captive nuts transfer from
+                        the shoe to the keeper.
+                    wall_depth_mm: 52
+                    walls: 6
+                    web_mm: 16
+                    wheel_cap_mm: 3
+                    wheel_fixing_mm: 10.5
+                    wheel_head_mm: 4.4
+                    wheel_mm: 13
+                    wheel_nut_floor_mm: 5.5
+                    wheel_screw_mm: 12
+                    wheel_sha256: 9177abcc9d75765e793af099fd5ffa72d87f34d50e80ada8c7701ab1619a748a
+            oobb_type: drawer_corner_tool
+            printing: *id003
+            run_scad: true
+            run_solidcraft: false
+            stock_mm: 18
+            taxonomy_1: oobb
+            taxonomy_10: ''
+            taxonomy_11: ''
+            taxonomy_12: ''
+            taxonomy_13: ''
+            taxonomy_14: ''
+            taxonomy_15: ''
+            taxonomy_2: part
+            taxonomy_3: organize_shelf_drawer
+            taxonomy_4: systempak_218
+            taxonomy_5: tool
+            taxonomy_6: corner_clamp_m6
+            taxonomy_7: ''
+            taxonomy_8: ''
+            taxonomy_9: ''
+            title: Open corner clamp with two captive M6 drives
+            tool: *id004
+            url_chat: ''
+        dict_data_files: {}
+        dict_data_files_exists: {}
+        file_output: label_oomp.svg
+        file_template: C:\gh\oomlout_oobb_part_organize_shelf_plastic_container_drawer_version_5\source_file\template_jinja\template_jinja_label_oomlout_76_2_mm_50_8_mm\working.svg.j2
+        search_and_replace: []
+    file_test: label_oomp.pdf
+    retries_until_complete: 0
+oomp_key: oomp_oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6
+printing: *id005
+run_scad: true
+run_solidcraft: false
+stock_mm: 18
+taxonomy_1: oobb
+taxonomy_10: ''
+taxonomy_11: ''
+taxonomy_12: ''
+taxonomy_13: ''
+taxonomy_14: ''
+taxonomy_15: ''
+taxonomy_1_capital: Oobb
+taxonomy_1_first_letter: o
+taxonomy_1_first_letter_upper: O
+taxonomy_1_length_1: o
+taxonomy_1_length_2: oo
+taxonomy_1_length_3: oob
+taxonomy_1_length_4: oobb
+taxonomy_1_length_5: oobb
+taxonomy_1_upper: OOBB
+taxonomy_1_upper_length_1: O
+taxonomy_1_upper_length_2: OO
+taxonomy_1_upper_length_3: OOB
+taxonomy_1_upper_length_4: OOBB
+taxonomy_1_upper_length_5: OOBB
+taxonomy_2: part
+taxonomy_2_capital: Part
+taxonomy_2_first_letter: p
+taxonomy_2_first_letter_upper: P
+taxonomy_2_length_1: p
+taxonomy_2_length_2: pa
+taxonomy_2_length_3: par
+taxonomy_2_length_4: part
+taxonomy_2_length_5: part
+taxonomy_2_upper: PART
+taxonomy_2_upper_length_1: P
+taxonomy_2_upper_length_2: PA
+taxonomy_2_upper_length_3: PAR
+taxonomy_2_upper_length_4: PART
+taxonomy_2_upper_length_5: PART
+taxonomy_3: organize_shelf_drawer
+taxonomy_3_capital: Organize Shelf Drawer
+taxonomy_3_first_letter: o
+taxonomy_3_first_letter_upper: O
+taxonomy_3_length_1: o
+taxonomy_3_length_2: or
+taxonomy_3_length_3: org
+taxonomy_3_length_4: orga
+taxonomy_3_length_5: organ
+taxonomy_3_upper: ORGANIZE_SHELF_DRAWER
+taxonomy_3_upper_length_1: O
+taxonomy_3_upper_length_2: OR
+taxonomy_3_upper_length_3: ORG
+taxonomy_3_upper_length_4: ORGA
+taxonomy_3_upper_length_5: ORGAN
+taxonomy_4: systempak_218
+taxonomy_4_capital: Systempak 218
+taxonomy_4_first_letter: s
+taxonomy_4_first_letter_upper: S
+taxonomy_4_length_1: s
+taxonomy_4_length_2: sy
+taxonomy_4_length_3: sys
+taxonomy_4_length_4: syst
+taxonomy_4_length_5: syste
+taxonomy_4_upper: SYSTEMPAK_218
+taxonomy_4_upper_length_1: S
+taxonomy_4_upper_length_2: SY
+taxonomy_4_upper_length_3: SYS
+taxonomy_4_upper_length_4: SYST
+taxonomy_4_upper_length_5: SYSTE
+taxonomy_5: tool
+taxonomy_5_capital: Tool
+taxonomy_5_first_letter: t
+taxonomy_5_first_letter_upper: T
+taxonomy_5_length_1: t
+taxonomy_5_length_2: to
+taxonomy_5_length_3: too
+taxonomy_5_length_4: tool
+taxonomy_5_length_5: tool
+taxonomy_5_upper: TOOL
+taxonomy_5_upper_length_1: T
+taxonomy_5_upper_length_2: TO
+taxonomy_5_upper_length_3: TOO
+taxonomy_5_upper_length_4: TOOL
+taxonomy_5_upper_length_5: TOOL
+taxonomy_6: corner_clamp_m6
+taxonomy_6_capital: Corner Clamp M6
+taxonomy_6_first_letter: c
+taxonomy_6_first_letter_upper: C
+taxonomy_6_length_1: c
+taxonomy_6_length_2: co
+taxonomy_6_length_3: cor
+taxonomy_6_length_4: corn
+taxonomy_6_length_5: corne
+taxonomy_6_upper: CORNER_CLAMP_M6
+taxonomy_6_upper_length_1: C
+taxonomy_6_upper_length_2: CO
+taxonomy_6_upper_length_3: COR
+taxonomy_6_upper_length_4: CORN
+taxonomy_6_upper_length_5: CORNE
+taxonomy_7: ''
+taxonomy_8: ''
+taxonomy_9: ''
+title: Open corner clamp with two captive M6 drives
+tool: *id006
+url_chat: ''

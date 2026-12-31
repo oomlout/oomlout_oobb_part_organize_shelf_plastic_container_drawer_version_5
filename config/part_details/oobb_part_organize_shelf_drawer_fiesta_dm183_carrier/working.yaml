@@ -1,0 +1,87 @@
+taxonomy_1: oobb
+taxonomy_2: part
+taxonomy_3: organize_shelf_drawer
+taxonomy_4: fiesta_dm183
+taxonomy_5: carrier
+run_scad: true
+run_solidcraft: false
+title: Fiesta DM183 optional label carrier and pull
+oobb_type: drawer_fiesta_carrier
+container_source: oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet
+carrier:
+  material: Teal PLA prototype
+  outer_mm:
+  - 120
+  - 175
+  outer_radius_mm: 20
+  opening_mm:
+  - 111.2
+  - 166.2
+  opening_radius_mm: 16.6
+  band_mm: 3.6
+  face_width_mm: 120
+  face_height_mm: 71
+  face_thickness_mm: 4
+  face_bottom_mm: 10
+  label_mm:
+  - 76.2
+  - 50.8
+  label_recess_mm:
+  - 77.4
+  - 52
+  - 0.6
+  label_start_mm: 16.5
+  label_thickness_mm: 0.18
+  handle_depth_mm: 33
+  handle_radius_mm: 11
+  handle_thickness_mm: 4.6
+  handle_drop_mm: 14
+  colour_slot: 2
+  example_label: M6 WASHERS
+  evidence: One piece with a continuous bearing ring. Opening clears the estimated 110 x 165 mm shoulder
+    by 0.6 mm per straight side. Rounded aperture follows the 16 mm tub corners. The 3 x 2 inch adhesive
+    label fits landscape on a recessed flat. Allow 0.6 mm per edge. Print upside down with the top of the
+    rim and finger pull on the bed. The handle pulls the drawer horizontally. Support the tub from below
+    on removal.
+  face_rear_inset_mm: 2
+  handle_wall_mm: 5
+  hand_width_mm: 92
+  hand_depth_mm: 20
+  hand_radius_mm: 9
+  edge_radius_mm: 1.5
+  hand_roof_radius_mm: 3
+  seat_overlap_mm: 9
+  seat_front_radius_mm: 14
+  edge_evidence: R1.5 mm tangent rounds on the exposed fascia, pull, and finger opening. Larger plan corners
+    run smoothly into the tapered pull. Keep the pot opening, rim seating plane, underside running surfaces
+    and adhesive label datum square. Dimensions refer to the finished solid. The 20 mm deep finger recess
+    opens from below. Check the first layer and rim registration on one physical print.
+  handle_top_width_mm: 94
+  handle_land_width_mm: 112
+  handle_flare_mm: 4
+  handle_evidence: Grip flares from a nominal 94 mm at the top to 112 mm at finger level, before R1.5 rounds.
+    The outer wall thickens from 5 to 9 mm over 14 mm. The finger pocket stays 20 mm deep and 92 mm across.
+    Print with the narrow side on the bed.
+printing:
+  template: source_file/print_profiles/default.3mf
+  printer: Bambu Lab P1S 0.4 nozzle
+  usable_mm:
+  - 240
+  - 222
+  gap_mm: 4
+  include_fit_samples: true
+  slots:
+    rails: 4
+    gauges: 3
+    brackets: 2
+    cosmetics: 3
+  evidence: P1S profile. Separate four PETG runner plates, one PLA tool plate, three PLA bracket plates and
+    one PLA cosmetics plate. Keep the optional collar separate.
+  rail_pitch_mm: 10.6
+  rail_rows: 21
+  rail_columns: 6
+  origin_mm:
+  - 20
+  - 16
+build_note: Optional single print, sliced separately from the shelf kit. Seat the container from above. Check
+  the collar with the lid on and off and try the handle on a supported tub before use. Not load tested.

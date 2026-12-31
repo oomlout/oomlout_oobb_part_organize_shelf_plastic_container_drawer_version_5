@@ -1,0 +1,17 @@
+datum,divide_mm,first,first_mm,first_next_step,kerf_mm,operation,other_mm,remainder_mm,second,second_next_step,setting_mm,sheet,source,source_h_mm,source_w_mm,span_mm,station,step,stock_mm
+left,2440,A-U01,195,,3,Full-width strip,1220,2242,R01,2,195,S01,S01,1220,2440,1220,B&Q,1,18
+left,2242,A-U02,195,,3,Full-width strip,1220,2044,R02,3,195,S01,R01,1220,2242,1220,B&Q,2,18
+left,2044,A-U03,195,,3,Full-width strip,1220,1846,R03,4,195,S01,R02,1220,2044,1220,B&Q,3,18
+left,1846,A-U04,195,,3,Full-width strip,1220,1648,R04,5,195,S01,R03,1220,1846,1220,B&Q,4,18
+left,1648,A-U05,195,,3,Full-width strip,1220,1450,R05,6,195,S01,R04,1220,1648,1220,B&Q,5,18
+left,1450,B-U01,195,,3,Full-width strip,1220,1252,R06,7,195,S01,R05,1220,1450,1220,B&Q,6,18
+left,1252,B-U02,195,,3,Full-width strip,1220,1054,R07,8,195,S01,R06,1220,1252,1220,B&Q,7,18
+left,1054,B-U03,195,,3,Full-width strip,1220,856,R08,9,195,S01,R07,1220,1054,1220,B&Q,8,18
+left,856,B-U04,195,,3,Full-width strip,1220,658,R09,10,195,S01,R08,1220,856,1220,B&Q,9,18
+left,658,B-U05,195,,3,Full-width strip,1220,460,R10,11,195,S01,R09,1220,658,1220,B&Q,10,18
+left,460,A-P,195,15,3,Full-width strip,1220,262,R11,12,195,S01,R10,1220,460,1220,B&Q,11,18
+left,262,B-P,195,13,3,Full-width strip,1220,64,K01,,195,S01,R11,1220,262,1220,Workshop,12,18
+bottom,1220,B-C01,586,,3,Bottom,195,631,B-R,14,586,S01,B-P,1220,195,195,Workshop,13,18
+bottom,631,B-C02,586,,3,Top,195,42,K03,,586,S01,B-R,631,195,195,Workshop,14,18
+bottom,1220,A-C01,586,,3,Bottom,195,631,A-R,16,586,S01,A-P,1220,195,195,Workshop,15,18
+bottom,631,A-C02,586,,3,Top,195,42,K02,,586,S01,A-R,631,195,195,Workshop,16,18

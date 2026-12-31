@@ -1,0 +1,77 @@
+project: Open corner clamp with two captive M6 drives
+source_paths_relative_to: repository root
+max_plates_per_file: 9
+total_plates: 1
+files:
+- file: working.3mf
+  sha256: 5470e8310c8c9ba9c04ab924d068a953ac8af5c7c5340058dba97d4a86ebeee0
+  plates:
+  - plate: 1
+    catalogue_plate: 1
+    part_id: oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6
+    name: Corner frame
+    source_stls:
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/3dpr.stl
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/wheel.stl
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/cap.stl
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/keeper.stl
+    - parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/shoe.stl
+    source_sha256:
+    - 89a4d77106e69460f903cb3cdae8f043717d77f4b2f9f4df20647405856a45db
+    - 677f02385dc359995332d96f8728f55fdec2cb768ee9af9058fe8478f52343e0
+    - 0811d2d5ac11714b8d77a210f79e73d5b02a4e49705ee42ffb52720dd44f0d49
+    - 9f1f9d6d504d68e69412bd1a5bb6238fb604db558b84bbfaa73ad358a80eab2f
+    - 22f73c07bebd889ca65850b9d87884ace76de4955f0df393a0c1d66becface43
+    objects:
+    - name: Corner frame 1
+      filament: 2
+    - name: wheel 1
+      filament: 2
+    - name: wheel 2
+      filament: 2
+    - name: cap 1
+      filament: 2
+    - name: cap 2
+      filament: 2
+    - name: keeper 1
+      filament: 2
+    - name: keeper 2
+      filament: 2
+    - name: shoe 1
+      filament: 2
+    - name: shoe 2
+      filament: 2
+    printed_pieces: 9
+    notes: Use for temporary positioning on 18 mm stock only. Check both screw tips
+      clear the shoe floors and test the locked nuts and keeper travel on scrap. No
+      load rating. Do not rely on printed clamps to support the cabinet.
+print_setup:
+  printer: Bambu Lab P1S
+  nozzle_diameter_mm: 0.4
+  filaments:
+  - slot: 2
+    material: PLA
+    preset: Bambu PLA Basic @BBL P1S 0.4 nozzle
+    colour: '#00B1B7'
+  print_settings:
+    process: oobb_base_layer_p1s
+    build_plate: Textured PEI Plate
+    layer_height_mm: 0.2
+    wall_loops: 6
+    infill_density: 30%
+    infill_pattern: tri-hexagon
+    supports_enabled: true
+    support_type: tree(auto)
+slice_validation:
+- file: working.3mf
+  sha256: 5470e8310c8c9ba9c04ab924d068a953ac8af5c7c5340058dba97d4a86ebeee0
+  slicer: Bambu Studio 02.09.02.65
+  plates:
+  - plate: 1
+    objects: 9
+    filament_changes: 0
+    filament_slots:
+    - 2
+    gcode_bytes: 35926001
+    warnings: ''
+    pause_after_mm: []

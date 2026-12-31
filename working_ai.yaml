@@ -1,28 +1,47 @@
 project:
-  title: SystemPAK 218 drawer shelf
+  title: SystemPAK 218 and Fiesta DM183 drawer shelves
   featured: oobb_part_organize_shelf_drawer_systempak_218_half_sheet
   guide_site: null
-  purpose: One full sheet of MDF makes two identical half-height cabinets for clear 2.2 litre tubs. Each tub slides in short end first and hangs from its long side lips. Print the fit samples and try one real tub before cutting the frame.
+  purpose: Choose the 56-drawer Fiesta DM183 shelf for one-litre tubs or the 32-drawer SystemPAK 218 shelf for 2.2-litre tubs. Each plan cuts two matching 1256 mm tall frames from a full sheet of MDF. Each print project supplies one frame. The tubs slide short end first on their long side lips. Try the fit samples with one real tub before cutting the frame.
   photo: null
   scene:
     image: showcase/in-use.jpg
     file: showcase/workshop.blend
-    alt: Half-height shelf with clear drawers and two tubs pulled forward
-    caption: Blender view of the installed runners and deep front corners. The clear tubs use the estimated OOMP moulding. Empty bays expose the runners.
+    alt: Eight rows of clear SystemPAK tubs on the left and fourteen rows of labelled Fiesta drawers on the right
+    caption: Both cabinets stand 1256 mm tall. The SystemPAK shelf on the left has a few empty bays to show the runners. The Fiesta shelf on the right uses the optional printed carriers. The labels are examples and the clear tubs use estimated OOMP profiles.
   check: Confirm the actual lip profile and screw fit. Brace the frame and secure it against tipping before loading.
   links:
-    - {label: Cut sheet (PDF), path: 'parts/{id}/cutting.pdf'}
-    - {label: Cut list (CSV), path: 'parts/{id}/cut_list.csv'}
-    - {label: Full assembly guide (PDF), path: 'parts/{id}/assembly_instructions.pdf'}
-    - {label: One shelf (3MF), path: 'parts/{id}/working.3mf'}
+    - {label: SystemPAK shelf (3MF), path: 'parts/{id}/working.3mf'}
+    - {label: SystemPAK assembly (PDF), path: 'parts/{id}/assembly_instructions.pdf'}
+    - {label: Fiesta shelf (3MF), path: parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/working.3mf}
+    - {label: Fiesta assembly and cuts (PDF), path: parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/assembly_instructions.pdf}
+    - {label: Rebuild, path: README_AI.md}
+  fiesta_downloads:
+    - {label: Fiesta cut sheet (PDF), path: parts/oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet/cutting.pdf}
+    - {label: Fiesta carrier (3MF), path: parts/oobb_part_organize_shelf_drawer_fiesta_dm183_carrier/working.3mf}
+    - {label: Printable tub (3MF), path: parts/oobb_part_organize_shelf_drawer_fiesta_dm183_tub/working.3mf}
+    - {label: Complete printed drawer (3MF), path: output/fiesta_dm183_drawer/working.3mf}
+  systempak_downloads:
+    - {label: SystemPAK cut sheet (PDF), path: 'parts/{id}/cutting.pdf'}
+    - {label: SystemPAK cut list (CSV), path: 'parts/{id}/cut_list.csv'}
     - {label: Print plates, path: 'parts/{id}/plates.yaml'}
-    - {label: Panel labels, path: 'parts/{id}/labels.pdf'}
     - {label: Rear brace view, path: 'parts/{id}/assembly/rear.png'}
     - {label: Loaded front view, path: showcase/spacing.jpg}
     - {label: Offline assembly guide (HTML), path: 'parts/{id}/assembly_instructions.html'}
-    - {label: Saw order, path: 'parts/{id}/saw.csv'}
     - {label: Bill of materials, path: 'parts/{id}/bom.csv'}
-    - {label: Rebuild, path: README_AI.md}
+  tool_downloads:
+    - {label: Both drill guides (3MF), path: output/drill_guides/working.3mf}
+    - {label: 18 mm edge guide (3MF), path: 'parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_face_m14_5_mm/working.3mf'}
+    - {label: Broad-face corner guide (3MF), path: 'parts/oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm/working.3mf'}
+    - {label: M6 clamp (3MF), path: 'parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6/working.3mf'}
+    - {label: Quick-Grip jaws (3MF), path: 'parts/oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_irwin_medium_duty/working.3mf'}
+  tool_views:
+    - {label: Drill guide contact sheet, path: showcase/guide-alignments.png}
+    - {label: T tab end stops, path: showcase/guide-tee.png}
+    - {label: Guided drilling positions (PDF), path: showcase/guide-alignments.pdf}
+    - {label: Both guides on the board, path: showcase/guide-fit.png}
+    - {label: Locator cross-sections, path: showcase/guide-section.png}
+    - {label: Tools in use, path: showcase/tool-overview.jpg}
   credits: []
   notice: AI-generated design and renders. Physical fit and load capacity are unverified.
 part:
@@ -32,7 +51,8 @@ part:
     - {label: Cut sheet (PDF), path: cutting.pdf, optional: true}
     - {label: Cut list (CSV), path: cut_list.csv, optional: true}
     - {label: Full assembly guide (PDF), path: assembly_instructions.pdf, optional: true}
-    - {label: One shelf (3MF), path: working.3mf, optional: true}
+    - {label: Print project (3MF), path: working.3mf, optional: true}
+    - {label: Installed view, path: installed.png, optional: true}
     - {label: Print plates, path: plates.yaml, optional: true}
     - {label: Panel labels, path: labels.pdf, optional: true}
     - {label: Offline assembly guide (HTML), path: assembly_instructions.html, optional: true}
@@ -56,16 +76,64 @@ ai:
     - {label: SCAD, path: 3dpr.scad, optional: true}
     - {label: Assembly, path: assembly.scad, optional: true}
 overrides:
+  oobb_part_organize_shelf_drawer_fiesta_dm183_half_sheet:
+    use: Hang the clear tubs directly on the paired runners or add the optional carrier. Fit the runners on the loose uprights first. Space the dividers with two width gauges.
+    check: Try the lip samples and one complete bay before printing in quantity. The shelf print project excludes the carrier and tub.
+    links:
+      - {label: Complete shelf, path: full_unit.jpg}
+      - {label: Labelled drawers, path: with_carriers.jpg}
+      - {label: Shelf with carrier, path: with_carrier.scad}
+  oobb_part_organize_shelf_drawer_fiesta_dm183_carrier:
+    use: Print the ring and flared pull as one piece with the narrow top against the bed. Lower a tub into the ring and apply a landscape adhesive label in the front recess.
+    check: Try a real lidded pot. Centre the lid and check it clears the grip. Support the base when removing the drawer.
+    links:
+      - {label: Empty carrier, path: empty.jpg}
+      - {label: Seat the tub, path: exploded.jpg}
+      - {label: On the runners, path: on_runners.scad}
+  oobb_part_organize_shelf_drawer_fiesta_dm183_tub:
+    use: Print an open bin for dry workshop parts. Print base down and remove the support under the flange. Run it directly on the rails or fit it into the matching carrier.
+    check: Test the bearing surfaces and try one empty drawer before loading it. No lid fit or liquid seal has been verified.
+    links:
+      - {label: With the pull, path: installed.jpg}
+      - {label: Bare tub on rails, path: bare_on_runners.scad}
+      - {label: With carrier on rails, path: carrier_on_runners.scad}
+  oobb_part_organize_shelf_drawer_fiesta_dm183_runner_left:
+    use: Fit on the left of the bay as seen from the front. Set the stop at the back.
+    check: Check that both screw heads sit flush and stagger the screws on the opposite face.
+  oobb_part_organize_shelf_drawer_fiesta_dm183_runner_right:
+    use: Fit on the right of the bay as seen from the front. Set the stop at the back.
+    check: Use the opposite screw pattern on the other face of an upright.
+  oobb_part_organize_shelf_drawer_fiesta_dm183_tool_height_spacer:
+    use: Hook the fence over the front edge. Start on the width gauge clamped flush at the bottom, then index each row from the runner below.
+    check: Check each bearing height against the runner schedule.
+  oobb_part_organize_shelf_drawer_fiesta_dm183_tool_width_spacer:
+    use: Print two. Position one near each end between the bare MDF faces. Clamp the divider square and withdraw both gauges before fitting the tees.
+    check: Measure both gauges after printing and check the bay width at both ends.
+  oobb_part_organize_shelf_drawer_fiesta_dm183_tool_lip_test:
+    use: Fit two samples on scrap uprights spaced with a width gauge. Try one real Fiesta tub.
+    check: Check the shoulder passes freely and both lips remain supported as the tub moves sideways.
+  oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_face_m14_5_mm:
+    use: Use the 70 mm disc for drilling into the 18 mm edge. Slide the U around both sides of the arm. The channel steps in to grip the board. Use the horizontal arms of the front L and both front and rear T brackets. Exclude the triangular rear braces. The fitted bush and bit are illustrative.
+    check: Use this longer nub on the 4 mm bracket face only. Secure the work and guide before drilling. Confirm fit on scrap.
+  oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_m6:
+    use: Use two fully threaded M6 × 60 mm bolts. Each jaw opens 3 mm beyond 18 mm stock. The arms, fixed jaws and diagonal carry the OOBB M6 and M3 pattern. Slide both boards into the low frame with the brace in place. Snug the two M6 wheels evenly and check the corner is square.
+    check: Test the captive nuts and free rotation of both shoes. Use light hand pressure only. Load capacity is unverified.
+  oobb_part_organize_shelf_drawer_systempak_218_tool_corner_clamp_irwin_medium_duty:
+    use: Slide the printed jaws over the stock pads of the 300 mm Medium-Duty Quick-Grip. The pad and bar in the illustration are approximate.
+    check: Print the plate 1 coupon first. Check retention on both pads and clearance for each jaw neck before printing plate 2.
+  oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm:
+    use: Use the 92 mm disc on the broad MDF face. Its 5 mm raised pad wraps the front L corner or both ends of a T tab. Point the pad outwards on a T. Exclude the triangular rear braces. The installed view shows the position before clamping. The steel bush is illustrative.
+    check: Press down on the round body to seat the guide. Clamp the work and guide securely. Test fit, pilot depth and bit clearance on scrap first. Keep hands away from the rotating bit.
   oobb_part_organize_shelf_drawer_systempak_218_half_sheet:
     use: The two caps enclose five identical uprights. Install the rails on loose boards and then use the two width gauges to place each divider.
-    check: The saw order covers two sets. Use four finished ends for two tops and two bottoms. Divide the wide K01 offcut into four equal pieces. Keep K02 as a spare.
-  oobb_part_organize_shelf_drawer_systempak_218_height_spacer:
+    check: Use the full factory width for all uprights. Check the actual sheet width and kerf before cutting both 605 mm plates from one strip. Only 4 mm of waste remains after both cuts.
+  oobb_part_organize_shelf_drawer_systempak_218_tool_height_spacer:
     use: Print flat with the fence up. Place the raised face against the board and turn end for end on the opposite face. Clamp a width gauge at the bottom as a ledge. Place the first runner on the upper arm and register its nose against the front fence. Move up one rail at a time.
     check: Check the long arms for bowing and compare the screw heights with the schedule.
-  oobb_part_organize_shelf_drawer_systempak_218_width_spacer:
+  oobb_part_organize_shelf_drawer_systempak_218_tool_width_spacer:
     use: Print two flat. After making the outer rectangle, rest one gauge low and the other high on the rails, between bare board faces. Clamp square, pull the gauges forwards and fit the slotted T brackets.
     check: Measure the finished spans after cooling.
-  oobb_part_organize_shelf_drawer_systempak_218_lip_test:
+  oobb_part_organize_shelf_drawer_systempak_218_tool_lip_test:
     use: Print two samples. Mount on parallel scraps at the design spacing. Support the tub and slide the whole rim through.
     check: Confirm that both shoulders bear continuously and the front tamper tab clears.
   oobb_part_organize_shelf_drawer_systempak_218_runner_left:

@@ -5,14 +5,16 @@ taxonomy_4: systempak_218
 taxonomy_5: half_sheet
 run_scad: true
 run_solidcraft: false
-title: Half-height cabinet
+title: SystemPAK 218 tall half-sheet shelf
 oobb_type: drawer_cabinet
+face_source: oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_face_m14_5_mm
+drill_source: oobb_part_organize_shelf_drawer_systempak_218_tool_drill_guide_edge_m14_5_mm
 runner_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left
 right_source: oobb_part_organize_shelf_drawer_systempak_218_runner_right
 short_left_source: oobb_part_organize_shelf_drawer_systempak_218_runner_left_short
 short_right_source: oobb_part_organize_shelf_drawer_systempak_218_runner_right_short
-gauge_source: oobb_part_organize_shelf_drawer_systempak_218_width_spacer
-jig_source: oobb_part_organize_shelf_drawer_systempak_218_height_spacer
+gauge_source: oobb_part_organize_shelf_drawer_systempak_218_tool_width_spacer
+jig_source: oobb_part_organize_shelf_drawer_systempak_218_tool_height_spacer
 sheet_fraction: 1
 stock:
   material: MDF
@@ -29,18 +31,18 @@ stock:
   - 80
   approved_strip_mm: 195
   source: https://www.diy.com/services/timber-cutting
-  evidence: The published B&Q minimum remains 500 × 230 mm. The builder confirmed 195 mm
-    strips locally. Cut five full-length strips first, then crosscut two uprights per strip.
-    Each strip yields two 914.5 mm uprights and an exact 605 mm remainder with two 3 mm kerfs.
-    The builder selected half-millimetre uprights for this exact fit. Verify actual length and kerf.
-    Use four remainders for two tops and two bottoms. Save the fifth as K02. Divide the 230 mm
-    wide offcut into four equal workshop pieces.
+  evidence: Two identical cabinets from one full sheet. The factory width gives the upright height.
+    The published minimum panel is 500 x 230 mm. The local shop has agreed to long 195 mm strips.
+    Stop after eleven strips with 262 mm still to cut. Finish the last strip and all plates in the workshop.
+    Allow 3 mm for every saw pass. Two 605 mm panels leave 4 mm after both kerfs. Verify actual stock first.
+  bays: 4
+  rows: 8
   min_bracket_gap_mm: 3
   anchorage_reference: https://professionals.lincolnshire.gov.uk/downloads/file/1071/hsb152-fitted-fixed-and-fastened
   depth_mm: 195
   cap_mm: 605
-  upright_mm: 914.5
-  upright_increment_mm: 0.5
+  upright_mm: 1220
+  upright_increment_mm: 5
   preferred_increment_mm: 5
 container:
   sku: '218'
@@ -147,7 +149,7 @@ printing:
   - 240
   - 222
   gap_mm: 4
-  pairs_per_plate: 6
+  pairs_per_plate: 8
   include_fit_samples: true
   slots:
     rails: 4
@@ -169,14 +171,7 @@ saw_guide:
     C01: Bottom
     C02: Top
   finishing_station: Workshop
-  wide_offcut:
-    source: K01
-    quantity: 4
-    evidence: Divide the 2440 × 230 mm offcut into four equal pieces. The largest 5 mm setting that
-      fits is 605 mm. Use four cuts at 3 mm kerf and leave 8 mm waste. K02 is the separate spare.
-  note: Rip the five long strips first. Then crosscut each twice at the upright setting.
-    The 605 mm remainders are finished panels. Keep K02 as a spare. Set the workshop saw to
-    605 mm for cuts 16 to 19 on the wide K01 offcut only.
+  note: Cut twelve 195 mm strips first. Keep ten uprights full length. Cut two 605 mm plates each from strips 11 and 12.
 assembly_steps:
 - action: test
   text: Check the lip on two test pieces. Clamp the width gauge to the bottom of a loose upright as a ledge.
@@ -184,7 +179,7 @@ assembly_steps:
   text: Hook the gauge over the front. Fit the left runner flush at the front of U01, stop at the rear.
     Seat both screws in their countersinks.
 - action: repeat
-  text: Remove the ledge. Rest the gauge on the last rail and repeat up each working face. Fit short rails only at the
+  text: Remove the ledge. Index from the last rail for eight rows at 148.1 mm pitch. Fit short rails only at the
     top of U01 and U05. Keep a full runner opposite each one.
 - action: frame
   text: Enclose U01 and U05 between C01 and C02. Square the frame. Fit deep front corners and flat rear braces.
